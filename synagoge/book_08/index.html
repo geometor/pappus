@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=0b57331d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=f442dd77" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
@@ -138,7 +138,7 @@
       <div class="content body book-content folio-book-page" role="main">
         <section class="level-1" id="book-viii-architectonic-mechanics-inscribed-hexagons">
         <span id="synagoge-b8-en"></span><h1>Book VIII · Architectonic Mechanics &amp; Inscribed Hexagons<a class="headerlink" href="#book-viii-architectonic-mechanics-inscribed-hexagons" title="Link to this heading">¶</a></h1>
-        <p class="rubric"><em>Μαθηματικὴ Συναγωγή</em> Η΄ — <a class="person-ref" id="occ-person-pappus-1" href="../people/pappus.html#person-pappus" data-person="pappus" title="Pappus of Alexandria (fl. c. 320–340 CE) — Alexandrian geometer &amp; author of the Synagoge (Mathematical Collection)">Pappus of Alexandria</a>, ed. <a class="citation-ref" id="occ-cite-hultsch-1878-1" href="../bibliography.html#cite-hultsch-1878" data-cite="hultsch:1878" title="Pappus of Alexandria (ed. Friedrich Hultsch) — Pappi Alexandrini Collectionis quae supersunt, Vol. III (Book VIII &amp; Index Graecitatis) (Berlin: Weidmann, 1878 (pp. 1022–1289))">Friedrich Hultsch</a> (Vol. III, pp. 1022–1102)</p>
+        <p class="rubric"><em>Μαθηματικὴ Συναγωγή</em> Η΄ — <a class="person-ref" id="occ-person-pappus-1" href="../people/pappus.html" data-person="pappus" title="Pappus (Πάππος ὁ Ἀλεξανδρεύς): Pappus of Alexandria (Πάππος ὁ Ἀλεξανδρεύς) — fl. c. 320–340 CE">Pappus of Alexandria</a>, ed. <a class="citation-ref" id="occ-cite-hultsch-1878-1" href="../bibliography.html#cite-hultsch-1878" data-cite="hultsch:1878" title="Bibliography — Primary Editions &amp; Sources: Critical register of 100% public-domain primary editions, Renaissance and modern translations, classical treatises summarized in the…">Friedrich Hultsch</a> (Vol. III, pp. 1022–1102)</p>
         <span class="folio-anchor" id="folio-0031" data-folio="0031" data-page="1022"></span><div class="admonition note">
         <p class="admonition-title">Note</p>
         <p><strong>Edition Track (English)</strong>: Complete critical English edition of Book VIII’s mechanical and instrumental treatises: the Preface to Hermodorus, Center of Gravity &amp; Triangle Medians (Prop. 1), Cyclic Centroid Invariance (Prop. 2), Similar Centroid Triangles (Prop. 3), the Inclined Plane (Prop. 9), Hero’s <em>Baroulkos</em> gear train (Props. 10–11), Single-Compass Constructions, and Seven Congruent Regular Hexagons in a Circle (Prop. 23). Switch tracks above for <strong>Greek (Hultsch 1878)</strong>, <strong>Summary</strong>, or <strong>Notes</strong>.</p>
@@ -148,174 +148,288 @@
         <div class="line"><strong>ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Η΄</strong></div>
         <div class="line"><em>PAPPI ALEXANDRINI COLLECTIONIS LIBER OCTAVUS</em></div>
         <div class="line"><br /></div>
-        <div class="line"><strong>Author</strong>: <a class="person-ref" id="occ-person-pappus-2" href="../people/pappus.html#person-pappus" data-person="pappus" title="Pappus of Alexandria (fl. c. 320–340 CE) — Alexandrian geometer &amp; author of the Synagoge (Mathematical Collection)">Pappus of Alexandria</a> (fl. c. 320–340 CE)</div>
-        <div class="line"><strong>Addressee</strong>: <a class="person-ref" id="occ-person-hermodorus-1" href="../people/hermodorus.html#person-hermodorus" data-person="hermodorus" title="Hermodorus (fl. c. 340 CE) — Son of Pappus &amp; dedicatee of Synagoge Books VII and VIII">Hermodorus</a></div>
-        <div class="line"><strong>Critical Greek Edition</strong>: <a class="citation-ref" id="occ-cite-hultsch-1878-2" href="../bibliography.html#cite-hultsch-1878" data-cite="hultsch:1878" title="Pappus of Alexandria (ed. Friedrich Hultsch) — Pappi Alexandrini Collectionis quae supersunt, Vol. III (Book VIII &amp; Index Graecitatis) (Berlin: Weidmann, 1878 (pp. 1022–1289))">Friedrich Hultsch</a> (Vol. III, Berlin: Weidmann, 1878, pp. 1022–1174)</div>
-        <div class="line"><strong>Latin Editio Princeps</strong>: <a class="citation-ref" id="occ-cite-commandino-1588-1" href="../bibliography.html#cite-commandino-1588" data-cite="commandino:1588" title="Federico Commandino (trans.) — Pappi Alexandrini Mathematicae Collectiones a Federico Commandino Urbinate in Latinum conversae et commentariis illustratae (Pesaro (Pisauri): Hieronymus Concordia, 1588 (reissued Venice 1589, Bologna 1660))">Federico Commandino</a> (Pesaro, 1588)</div>
+        <div class="line"><strong>Author</strong>: <a class="person-ref" id="occ-person-pappus-2" href="../people/pappus.html" data-person="pappus" title="Pappus (Πάππος ὁ Ἀλεξανδρεύς): Pappus of Alexandria (Πάππος ὁ Ἀλεξανδρεύς) — fl. c. 320–340 CE">Pappus of Alexandria</a> (fl. c. 320–340 CE)</div>
+        <div class="line"><strong>Addressee</strong>: <a class="person-ref" id="occ-person-hermodorus-1" href="../people/hermodorus.html" data-person="hermodorus" title="Hermodorus (Ἑρμόδωρος): Hermodorus (Ἑρμόδωρος) — fl. c. 340 CE">Hermodorus</a></div>
+        <div class="line"><strong>Critical Greek Edition</strong>: <a class="citation-ref" id="occ-cite-hultsch-1878-2" href="../bibliography.html#cite-hultsch-1878" data-cite="hultsch:1878" title="Bibliography — Primary Editions &amp; Sources: Critical register of 100% public-domain primary editions, Renaissance and modern translations, classical treatises summarized in the…">Friedrich Hultsch</a> (Vol. III, Berlin: Weidmann, 1878, pp. 1022–1174)</div>
+        <div class="line"><strong>Latin Editio Princeps</strong>: <a class="citation-ref" id="occ-cite-commandino-1588-1" href="../bibliography.html#cite-commandino-1588" data-cite="commandino:1588" title="Bibliography — Primary Editions &amp; Sources: Critical register of 100% public-domain primary editions, Renaissance and modern translations, classical treatises summarized in the…">Federico Commandino</a> (Pesaro, 1588)</div>
         </div>
         </div>
         <blockquote class="epigraph">
         <div><p>“The science of mechanics, my son Hermodorus, being serviceable for many great matters in human life, has rightly been deemed worthy of the highest esteem by philosophers, and is zealously pursued by nearly all who devote themselves to mathematical learning.”</p>
-        <p class="attribution">—<a class="person-ref" id="occ-person-pappus-3" href="../people/pappus.html#person-pappus" data-person="pappus" title="Pappus of Alexandria (fl. c. 320–340 CE) — Alexandrian geometer &amp; author of the Synagoge (Mathematical Collection)">Pappus of Alexandria</a>, <em>Synagoge</em> Book VIII, Chapter 1</p>
+        <p class="attribution">—<a class="person-ref" id="occ-person-pappus-3" href="../people/pappus.html" data-person="pappus" title="Pappus (Πάππος ὁ Ἀλεξανδρεύς): Pappus of Alexandria (Πάππος ὁ Ἀλεξανδρεύς) — fl. c. 320–340 CE">Pappus of Alexandria</a>, <em>Synagoge</em> Book VIII, Chapter 1</p>
         </div></blockquote>
         <hr class="docutils" />
         <section class="level-2" id="table-of-contents">
         <h2>Table of Contents<a class="headerlink" href="#table-of-contents" title="Link to this heading">¶</a></h2>
             <section class="collection ">
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="preface_mechanics/index.html">Preface to Hermodorus: Architectonic Mechanics</a></h2>
-                      <p>Pappus’s architectural prologue on the rational vs. manual division of mechanics, the defense of Archimedean mechanics by Carpus of Antioch, and the classification of machine-makers.</p>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="preface_mechanics/el.html">Greek (Hultsch 1876)</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="preface_mechanics/index.html">English</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="preface_mechanics/summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="preface_mechanics/notes.html">Notes</a>
-                    </nav>
-                  </section>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/preface_mechanics/index"
+                 data-card-type="section"
+                 data-title="Preface to Hermodorus: Architectonic Mechanics"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Preface to Hermodorus: Architectonic Mechanics Pappus’s architectural prologue on the rational vs. manual division of mechanics, the defense of Archimedean mechanics by Carpus of Antioch, and the classification of machine-makers.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="preface_mechanics/index.html">Preface to Hermodorus: Architectonic Mechanics</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <figure>
-                    <a href="center_of_gravity/index.html" aria-label="Archival woodcut plate 0045.g1 — Triangle medians and center of gravity diagram (Hultsch III, p. 1036)">
-                      <img src="center_of_gravity/0045.g1_300w_3e493b10.webp" alt="Archival woodcut plate 0045.g1 — Triangle medians and center of gravity diagram (Hultsch III, p. 1036)" loading="lazy" decoding="async">
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="center_of_gravity/index.html">Center of Gravity and Proposition 1: Triangle Medians</a></h2>
-                      <p>Pappus’s purely geometric suspension definition of the center of gravity (Ch. 5) and Proposition 1 proving centroid properties via triangle medians.</p>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="center_of_gravity/el.html">Greek (Hultsch 1876)</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="center_of_gravity/index.html">English</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="center_of_gravity/summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="center_of_gravity/notes.html">Notes</a>
-                    </nav>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Pappus’s architectural prologue on the rational vs. manual division of mechanics, the defense of Archimedean mechanics by Carpus of Antioch, and the classification of machine-makers.</p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="preface_mechanics/el.html">Greek (Hultsch 1876)</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="preface_mechanics/index.html">English</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="preface_mechanics/summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="preface_mechanics/notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/center_of_gravity/index"
+                 data-card-type="section"
+                 data-title="Center of Gravity and Proposition 1: Triangle Medians"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Center of Gravity and Proposition 1: Triangle Medians Pappus’s purely geometric suspension definition of the center of gravity (Ch. 5) and Proposition 1 proving centroid properties via triangle medians.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="center_of_gravity/index.html" aria-label="Archival woodcut plate 0045.g1 — Triangle medians and center of gravity diagram (Hultsch III, p. 1036)">
+                <img src="center_of_gravity/0045.g1_300w_3e493b10.webp" alt="Archival woodcut plate 0045.g1 — Triangle medians and center of gravity diagram (Hultsch III, p. 1036)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="center_of_gravity/index.html">Center of Gravity and Proposition 1: Triangle Medians</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <figure>
-                    <a href="prop_02_cyclic_centroid/index.html" aria-label="Archival woodcut plate 0048.g1 — Cyclic triangle centroid invariance diagram (Hultsch III, p. 1039)">
-                      <img src="prop_02_cyclic_centroid/0048.g1_300w_c962c9bb.webp" alt="Archival woodcut plate 0048.g1 — Cyclic triangle centroid invariance diagram (Hultsch III, p. 1039)" loading="lazy" decoding="async">
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="prop_02_cyclic_centroid/index.html">Proposition 2: Cyclic Triangle Centroid Invariance</a></h2>
-                      <p>Proof that subdividing the three sides of any triangle in the same cyclic ratio produces an inscribed triangle sharing the identical center of gravity.</p>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="prop_02_cyclic_centroid/el.html">Greek (Hultsch 1876)</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_02_cyclic_centroid/index.html">English</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_02_cyclic_centroid/summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_02_cyclic_centroid/notes.html">Notes</a>
-                    </nav>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Pappus’s purely geometric suspension definition of the center of gravity (Ch. 5) and Proposition 1 proving centroid properties via triangle medians.</p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="center_of_gravity/el.html">Greek (Hultsch 1876)</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="center_of_gravity/index.html">English</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="center_of_gravity/summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="center_of_gravity/notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/prop_02_cyclic_centroid/index"
+                 data-card-type="section"
+                 data-title="Proposition 2: Cyclic Triangle Centroid Invariance"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 2: Cyclic Triangle Centroid Invariance Proof that subdividing the three sides of any triangle in the same cyclic ratio produces an inscribed triangle sharing the identical center of gravity.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="prop_02_cyclic_centroid/index.html" aria-label="Archival woodcut plate 0048.g1 — Cyclic triangle centroid invariance diagram (Hultsch III, p. 1039)">
+                <img src="prop_02_cyclic_centroid/0048.g1_300w_c962c9bb.webp" alt="Archival woodcut plate 0048.g1 — Cyclic triangle centroid invariance diagram (Hultsch III, p. 1039)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_02_cyclic_centroid/index.html">Proposition 2: Cyclic Triangle Centroid Invariance</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <figure>
-                    <a href="prop_03_similar_centroid/index.html" aria-label="Archival woodcut plate 0049.g1 — Similar triangles centroid proportionality (Hultsch III, p. 1040)">
-                      <img src="prop_03_similar_centroid/0049.g1_300w_c4581b2e.webp" alt="Archival woodcut plate 0049.g1 — Similar triangles centroid proportionality (Hultsch III, p. 1040)" loading="lazy" decoding="async">
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="prop_03_similar_centroid/index.html">Proposition 3: Similar Centroid Triangles</a></h2>
-                      <div class="enunciation"><strong>11. (V)</strong> The remaining one of the deferred theorems. Let <span class="geom-ref" data-ref="0049.g1:/ A B /" title="/ A B /">ΑΒ</span> be parallel to <span class="geom-ref" data-ref="0049.g1:/ D G /" title="/ D G /">ΓΔ</span>, and as ΑΖ is to ΖΒ, so ΓΘ to ΘΔ, and let <span class="geom-ref" data-ref="0049.g1:/ A G /" title="/ A G /">ΑΓ</span> and <span class="geom-ref" data-ref="0049.g1:/ B D /" title="/ B D /">ΒΔ</span> be joined cutting one another at point <span class="geom-ref" data-ref="0049.g1:E" title="E">Ε</span>; [to prove] that the line through <span class="geom-ref" data-ref="0049.g1:Z" title="Z">Ζ</span>, <span class="geom-ref" data-ref="0049.g1:E" title="E">Ε</span>, <span class="geom-ref" data-ref="0049.g1:T" title="T">Θ</span> is straight.</div>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="prop_03_similar_centroid/el.html">Greek (Hultsch 1876)</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_03_similar_centroid/index.html">English</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_03_similar_centroid/summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_03_similar_centroid/notes.html">Notes</a>
-                    </nav>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Proof that subdividing the three sides of any triangle in the same cyclic ratio produces an inscribed triangle sharing the identical center of gravity.</p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="prop_02_cyclic_centroid/el.html">Greek (Hultsch 1876)</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_02_cyclic_centroid/index.html">English</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_02_cyclic_centroid/summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_02_cyclic_centroid/notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/prop_03_similar_centroid/index"
+                 data-card-type="section"
+                 data-title="Proposition 3: Similar Centroid Triangles"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 3: Similar Centroid Triangles 11. (V) The remaining one of the deferred theorems. Let ΑΒ be parallel to ΓΔ, and as ΑΖ is to ΖΒ, so ΓΘ to ΘΔ, and let ΑΓ and ΒΔ be joined cutting one another at point Ε; [to prove] that the line through Ζ, Ε, Θ is straight.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="prop_03_similar_centroid/index.html" aria-label="Archival woodcut plate 0049.g1 — Similar triangles centroid proportionality (Hultsch III, p. 1040)">
+                <img src="prop_03_similar_centroid/0049.g1_300w_c4581b2e.webp" alt="Archival woodcut plate 0049.g1 — Similar triangles centroid proportionality (Hultsch III, p. 1040)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_03_similar_centroid/index.html">Proposition 3: Similar Centroid Triangles</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <figure>
-                    <a href="prop_09_inclined_plane/index.html" aria-label="Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)">
-                      <img src="prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp" alt="Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)" loading="lazy" decoding="async">
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="prop_09_inclined_plane/index.html">Proposition 9: Equilibrium on the Inclined Plane</a></h2>
-                      <div class="enunciation"><strong>17 (Prop. 9).</strong> Given a weight drawn by a given power in a plane parallel to the horizon, and another plane being supposed inclined to the underlying plane at a given angle, to find the power by which the weight shall be drawn in the inclined plane.</div>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="prop_09_inclined_plane/el.html">Greek (Hultsch 1876)</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_09_inclined_plane/index.html">English</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_09_inclined_plane/summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_09_inclined_plane/notes.html">Notes</a>
-                    </nav>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>11. (V)</strong> The remaining one of the deferred theorems. Let <span class="geom-ref" data-ref="0049.g1:/ A B /" title="/ A B /">ΑΒ</span> be parallel to <span class="geom-ref" data-ref="0049.g1:/ D G /" title="/ D G /">ΓΔ</span>, and as ΑΖ is to ΖΒ, so ΓΘ to ΘΔ, and let <span class="geom-ref" data-ref="0049.g1:/ A G /" title="/ A G /">ΑΓ</span> and <span class="geom-ref" data-ref="0049.g1:/ B D /" title="/ B D /">ΒΔ</span> be joined cutting one another at point <span class="geom-ref" data-ref="0049.g1:E" title="E">Ε</span>; [to prove] that the line through <span class="geom-ref" data-ref="0049.g1:Z" title="Z">Ζ</span>, <span class="geom-ref" data-ref="0049.g1:E" title="E">Ε</span>, <span class="geom-ref" data-ref="0049.g1:T" title="T">Θ</span> is straight.</p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="prop_03_similar_centroid/el.html">Greek (Hultsch 1876)</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_03_similar_centroid/index.html">English</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_03_similar_centroid/summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_03_similar_centroid/notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/prop_09_inclined_plane/index"
+                 data-card-type="section"
+                 data-title="Proposition 9: Equilibrium on the Inclined Plane"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 9: Equilibrium on the Inclined Plane 17 (Prop. 9). Given a weight drawn by a given power in a plane parallel to the horizon, and another plane being supposed inclined to the underlying plane at a given angle, to find the power by which the weight shall be drawn in the…">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="prop_09_inclined_plane/index.html" aria-label="Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)">
+                <img src="prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp" alt="Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_09_inclined_plane/index.html">Proposition 9: Equilibrium on the Inclined Plane</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <figure>
-                    <a href="prop_10_baroulkos/index.html" aria-label="Archival woodcut plate 0071.g1 — Hero's Baroulkos compound cogwheel train perspective engraving (Hultsch III, p. 1062)">
-                      <img src="prop_10_baroulkos/0071.g1_300w_27f1440a.webp" alt="Archival woodcut plate 0071.g1 — Hero's Baroulkos compound cogwheel train perspective engraving (Hultsch III, p. 1062)" loading="lazy" decoding="async">
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="prop_10_baroulkos/index.html">Propositions 10–11: Archimedes’s Lever Saying and Hero’s Baroulkos</a></h2>
-                      <div class="enunciation"><strong>19 (Prop. 11).</strong> To the same theory belongs also the moving of a given weight by a given power; for this is said to be a mechanical discovery of <span class="person-ref" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BCE) — Geometer &amp; mechanician of Syracuse">Archimedes</span>, upon which he is said to have uttered the saying: <em>“Give me,”</em> says he, <em>“where to stand, and I will move the earth.”</em></div>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="prop_10_baroulkos/el.html">Greek (Hultsch 1876)</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_10_baroulkos/index.html">English</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_10_baroulkos/summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_10_baroulkos/notes.html">Notes</a>
-                    </nav>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>17 (Prop. 9).</strong> Given a weight drawn by a given power in a plane parallel to the horizon, and another plane being supposed inclined to the underlying plane at a given angle, to find the power by which the weight shall be drawn in the inclined plane.</p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="prop_09_inclined_plane/el.html">Greek (Hultsch 1876)</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_09_inclined_plane/index.html">English</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_09_inclined_plane/summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_09_inclined_plane/notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/prop_10_baroulkos/index"
+                 data-card-type="section"
+                 data-title="Propositions 10–11: Archimedes’s Lever Saying and Hero’s Baroulkos"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Propositions 10–11: Archimedes’s Lever Saying and Hero’s Baroulkos 19 (Prop. 11). To the same theory belongs also the moving of a given weight by a given power; for this is said to be a mechanical discovery of Archimedes, upon which he is said to have uttered the saying: “Give me,” says he, “where to…">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="prop_10_baroulkos/index.html" aria-label="Archival woodcut plate 0071.g1 — Hero&#39;s Baroulkos compound cogwheel train perspective engraving (Hultsch III, p. 1062)">
+                <img src="prop_10_baroulkos/0071.g1_300w_27f1440a.webp" alt="Archival woodcut plate 0071.g1 — Hero&#39;s Baroulkos compound cogwheel train perspective engraving (Hultsch III, p. 1062)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_10_baroulkos/index.html">Propositions 10–11: Archimedes’s Lever Saying and Hero’s Baroulkos</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <figure>
-                    <a href="heni_diastemati/index.html" aria-label="Archival woodcut plate 0083.g1 — Elliptical cylindrical sections for broken-column reconstruction (Hultsch III, p. 1074)">
-                      <img src="heni_diastemati/0083.g1_300w_96f01aa9.webp" alt="Archival woodcut plate 0083.g1 — Elliptical cylindrical sections for broken-column reconstruction (Hultsch III, p. 1074)" loading="lazy" decoding="async">
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="heni_diastemati/index.html">Single-Compass Constructions and Five-Point Conics</a></h2>
-                      <p>Instrumental geometry in Book VIII: restoring cylinder diameters (Prop. 13), five-point conics on cylindrical sections (Prop. 14), and constructions executed with a single fixed compass opening (heni diastemati).</p>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="heni_diastemati/el.html">Greek (Hultsch 1876)</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="heni_diastemati/index.html">English</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="heni_diastemati/summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="heni_diastemati/notes.html">Notes</a>
-                    </nav>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>19 (Prop. 11).</strong> To the same theory belongs also the moving of a given weight by a given power; for this is said to be a mechanical discovery of <span class="person-ref" data-person="archimedes" title="Archimedes of Syracuse (c. 287–212 BCE) — Geometer &amp; mechanician of Syracuse">Archimedes</span>, upon which he is said to have uttered the saying: <em>“Give me,”</em> says he, <em>“where to stand, and I will move the earth.”</em></p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="prop_10_baroulkos/el.html">Greek (Hultsch 1876)</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_10_baroulkos/index.html">English</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_10_baroulkos/summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_10_baroulkos/notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/heni_diastemati/index"
+                 data-card-type="section"
+                 data-title="Single-Compass Constructions and Five-Point Conics"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Single-Compass Constructions and Five-Point Conics Instrumental geometry in Book VIII: restoring cylinder diameters (Prop. 13), five-point conics on cylindrical sections (Prop. 14), and constructions executed with a single fixed compass opening (heni diastemati).">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="heni_diastemati/index.html" aria-label="Archival woodcut plate 0083.g1 — Elliptical cylindrical sections for broken-column reconstruction (Hultsch III, p. 1074)">
+                <img src="heni_diastemati/0083.g1_300w_96f01aa9.webp" alt="Archival woodcut plate 0083.g1 — Elliptical cylindrical sections for broken-column reconstruction (Hultsch III, p. 1074)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="heni_diastemati/index.html">Single-Compass Constructions and Five-Point Conics</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <figure class="excerpt-svg">
-                    <a href="prop_23_seven_hexagons/index.html" aria-label="Synagoge Book VIII Proposition 23 — Seven Congruent Regular Hexagons Inscribed in a Given Circle (R = s_6 * sqrt(7))">
-                      <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" data-graphic-id="g1" role="img" aria-label="Synagoge V.1 &amp; VIII.23 — Honeycomb Isoperimetry (P = 12) and Seven Inscribed Hexagons" width="760" height="460" data-svg-scope="s-595d02c4">
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Instrumental geometry in Book VIII: restoring cylinder diameters (Prop. 13), five-point conics on cylindrical sections (Prop. 14), and constructions executed with a single fixed compass opening (heni diastemati).</p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="heni_diastemati/el.html">Greek (Hultsch 1876)</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="heni_diastemati/index.html">English</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="heni_diastemati/summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="heni_diastemati/notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/prop_23_seven_hexagons/index"
+                 data-card-type="section"
+                 data-title="Proposition 23: Seven Congruent Regular Hexagons Inscribed in a Circle"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Proposition 23: Seven Congruent Regular Hexagons Inscribed in a Circle Proposition 23: geometric analysis and synthesis inscribing seven congruent regular hexagons in a circle with exact circumradius relation R^2 = 7 s_6^2.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="prop_23_seven_hexagons/index.html" aria-label="Synagoge Book VIII Proposition 23 — Seven Congruent Regular Hexagons Inscribed in a Given Circle (R = s_6 * sqrt(7))">
+                <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" data-graphic-id="g1" role="img" aria-label="Synagoge V.1 &amp; VIII.23 — Honeycomb Isoperimetry (P = 12) and Seven Inscribed Hexagons" width="760" height="460" data-svg-scope="s-595d02c4">
           <style>
             svg[data-svg-scope="s-595d02c4"] { --svg-bg: #fafaf9; --ink: #1c1917; --label-halo: rgba(250, 250, 249, 0.92); --carrier: #475569; --conic: #0284c7; --cross: #0e7490; --quad: #4338ca; --pappus-even: #d97706; --pappus-odd: #db2777; --steiner: #7c3aed; --harmonic: #059669; --golden: #b45309; --pt-given: #0f172a; --pt-a: #0369a1; --pt-b: #0f766e; --pt-meet-even: #d97706; --pt-meet-odd: #db2777; --pt-steiner: #7c3aed; --pt-harmonic: #059669; --tri-square: #d97706; --tri-circle: #0284c7; --tri-diamond: #db2777; font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif }
             body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-595d02c4"] { --svg-bg: #141417; --ink: #f4f4f5; --label-halo: rgba(20, 20, 23, 0.92); --carrier: #94a3b8; --conic: #38bdf8; --cross: #38bdf8; --quad: #818cf8; --pappus-even: #fbbf24; --pappus-odd: #f472b6; --steiner: #c084fc; --harmonic: #34d399; --golden: #facc15; --pt-given: #e2e8f0; --pt-a: #38bdf8; --pt-b: #2dd4bf; --pt-meet-even: #fbbf24; --pt-meet-odd: #f472b6; --pt-steiner: #c084fc; --pt-harmonic: #34d399; --tri-square: #fbbf24; --tri-circle: #38bdf8; --tri-diamond: #f472b6 }
@@ -422,53 +536,89 @@
             </g>
           </g>
         </svg>
-                    </a>
-                  </figure>
-                  <section>
-                    <h2><a href="prop_23_seven_hexagons/index.html">Proposition 23: Seven Congruent Regular Hexagons Inscribed in a Circle</a></h2>
-                      <p>Proposition 23: geometric analysis and synthesis inscribing seven congruent regular hexagons in a circle with exact circumradius relation R^2 = 7 s_6^2.</p>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="prop_23_seven_hexagons/el.html">Greek (Hultsch 1876)</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_23_seven_hexagons/index.html">English</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_23_seven_hexagons/summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="prop_23_seven_hexagons/notes.html">Notes</a>
-                    </nav>
-                  </section>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="prop_23_seven_hexagons/index.html">Proposition 23: Seven Congruent Regular Hexagons Inscribed in a Circle</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="summary.html">Book VIII · Analytical Summary & Invariant Audit</a></h2>
-                      <p><strong>Architectonic Division (*Hultsch III pp. 1022–1028*)</strong>: Mechanics unifies theoretical geometry (<em>λογικόν</em>) and manual fabrication (<em>χειρουργικόν</em>).</p>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="">Overview</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="notes.html">Notes</a>
-                    </nav>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Proposition 23: geometric analysis and synthesis inscribing seven congruent regular hexagons in a circle with exact circumradius relation R^2 = 7 s_6^2.</p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="prop_23_seven_hexagons/el.html">Greek (Hultsch 1876)</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_23_seven_hexagons/index.html">English</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_23_seven_hexagons/summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="prop_23_seven_hexagons/notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/summary"
+                 data-card-type="section"
+                 data-title="Book VIII · Analytical Summary &amp; Invariant Audit"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book VIII · Analytical Summary &amp; Invariant Audit Architectonic Division (Hultsch III pp. 1022–1028): Mechanics unifies theoretical geometry (λογικόν) and manual fabrication (χειρουργικόν).">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="summary.html">Book VIII · Analytical Summary & Invariant Audit</a></h2>
                 </div>
-              </article>
-              <article class="excerpt">
-                <div class="content">
-                  <section>
-                    <h2><a href="notes.html">Book VIII · Philological & Mathematical Notes</a></h2>
-                      <p>Pappus’s <strong>Proposition 9</strong> is antiquity’s sole surviving geometric derivation of inclined-plane equilibrium, directly stimulating Guido Ubaldo del Monte and Galileo after <span class="citation-ref" data-cite="commandino:1588" title="Federico Commandino (trans.) — Pappi Alexandrini Mathematicae Collectiones a Federico Commandino Urbinate in Latinum conversae et commentariis illustratae (Pesaro (Pisauri): Hieronymus Concordia, 1588 (reissued Venice 1589, Bologna 1660))">Commandino's 1588 Latin edition</span>.</p>
-                    <nav class="excerpt-tracks" aria-label="Tracks">
-                      <a class="excerpt-track-link" href="">Overview</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="summary.html">Summary</a>
-                      <span class="excerpt-track-sep">&middot;</span>
-                      <a class="excerpt-track-link" href="notes.html">Notes</a>
-                    </nav>
-                  </section>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p><strong>Architectonic Division (*Hultsch III pp. 1022–1028*)</strong>: Mechanics unifies theoretical geometry (<em>λογικόν</em>) and manual fabrication (<em>χειρουργικόν</em>).</p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="">Overview</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="synagoge/book_08/notes"
+                 data-card-type="section"
+                 data-title="Book VIII · Philological &amp; Mathematical Notes"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Book VIII · Philological &amp; Mathematical Notes Pappus’s Proposition 9 is antiquity’s sole surviving geometric derivation of inclined-plane equilibrium, directly stimulating Guido Ubaldo del Monte and Galileo after Commandino’s 1588 Latin edition.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="notes.html">Book VIII · Philological & Mathematical Notes</a></h2>
                 </div>
-              </article>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Pappus’s <strong>Proposition 9</strong> is antiquity’s sole surviving geometric derivation of inclined-plane equilibrium, directly stimulating Guido Ubaldo del Monte and Galileo after <span class="citation-ref" data-cite="commandino:1588" title="Federico Commandino (trans.) — Pappi Alexandrini Mathematicae Collectiones a Federico Commandino Urbinate in Latinum conversae et commentariis illustratae (Pesaro (Pisauri): Hieronymus Concordia, 1588 (reissued Venice 1589, Bologna 1660))">Commandino's 1588 Latin edition</span>.</p>
+              </div>
+              <nav class="excerpt-tracks" aria-label="Tracks">
+                <a class="excerpt-track-link" href="">Overview</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="summary.html">Summary</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="notes.html">Notes</a>
+              </nav>
+            </section>
+          </div>
+        </article>
             </section><div class="toctree-wrapper compound">
         </div>
         </section>
@@ -561,7 +711,6 @@
       <ul>
         <li><a href="../../usage/index.html"  >Usage</a></li>
         <li><a href="../../changelog.html"  >Changelog</a></li>
-        <li><a href="../../refs/index.html"  >References</a></li>
         <li><a href="https://github.com/geometor/pappus" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://github.com/geometor/pappus/issues" target="_blank" rel="noopener">Support</a></li>
       </ul>
@@ -579,7 +728,7 @@
   <script src="../../_static/documentation_options.js?v=6ffd866b"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../../_static/js/geometor_interactive.js?v=219c1955"></script>
   <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>

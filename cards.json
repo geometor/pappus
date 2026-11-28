@@ -1,0 +1,3001 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "pappus",
+    "repo_name": "pappus",
+    "title": "Pappus of Alexandria",
+    "base_url": "https://geometor.github.io/pappus",
+    "github_url": "https://github.com/geometor/pappus",
+    "emblem": "https://geometor.github.io/pappus/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/pappus/about/",
+      "description": "geometor.pappus establishes a definitive Digital Scriptorium edition and symbolic computational synthesis of Pappus of Alexandria’s (c. 340 CE) Synagoge (Μαθηματικὴ Συναγωγή, Mathematical Collection). Compiled during the twilight of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "About",
+      "labels": [
+        "about",
+        "about-index"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "Changelog",
+      "url": "https://geometor.github.io/pappus/changelog.html",
+      "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Changelog"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/pappus/demos/",
+      "description": "Nine standalone runnable scripts in demos/ showcase every layer of geometor.pappus—spanning both the projective Pappus–Steiner–Pascal canon and Books III, IV, V, and VIII of the Synagoge—with formatted Rich terminal tables and 100% exact…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Pappus of Alexandria",
+      "url": "https://geometor.github.io/pappus/",
+      "description": "Pappus of Alexandria (fl. c. 320–340 CE) stood at the twilight of ancient Greek mathematics and gathered its greatest analytical treasures into his eight-book Synagoge. This archive unites a bilingual critical edition of Books III, IV, V…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Pappus of Alexandria Medallion"
+    },
+    "log/22.356-152519": {
+      "id": "log/22.356-152519",
+      "docname": "log/22.356-152519",
+      "type": "log",
+      "title": "Welcome",
+      "url": "https://geometor.github.io/pappus/log/22.356-152519.html",
+      "description": "Initial repository scaffold for GEOMETOR Pappus projective geometry investigations.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Welcome",
+      "facets": {
+        "date": "2022-12-22"
+      }
+    },
+    "log/26.315-modernize-pappus/index": {
+      "id": "log/26.315-modernize-pappus/index",
+      "docname": "log/26.315-modernize-pappus/index",
+      "type": "log",
+      "title": "2026 Modernization: Pappus, Pascal’s Hexagrammum Mysticum & Interactive Dossiers",
+      "url": "https://geometor.github.io/pappus/log/26.315-modernize-pappus/",
+      "description": "Complete 2026 GEOMETOR modernization—Pappus’s Hexagon, Pascal’s 60-line Hexagrammum Mysticum, Steiner Star points, divine golden sections, CLI, 59-test suite, and 18 interactive SVG theorem figures.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "2026 Modernization: Pappus, Pascal’s Hexagrammum Mysticum & Interactive Dossiers",
+      "facets": {
+        "date": "2026-11-11"
+      }
+    },
+    "log/26.316-synagoge-codex/index": {
+      "id": "log/26.316-synagoge-codex/index",
+      "docname": "log/26.316-synagoge-codex/index",
+      "type": "log",
+      "title": "Synagoge Multi-Track Book Codex & Books III–VIII Symbolic Constructions (v0.2.0)",
+      "url": "https://geometor.github.io/pappus/log/26.316-synagoge-codex/",
+      "description": "Added the 5-unit, 4-track Synagoge Multi-Track Book Codex (Books III, IV, V, VII & VIII) from Hultsch’s 1876–1878 Greek edition alongside exact SymPy / geometor.model constructions, 24 interactive SVGs, 9 standalone demos, and full…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Synagoge Multi-Track Book Codex & Books III–VIII Symbolic Constructions (v0.2.0)",
+      "facets": {
+        "date": "2026-11-12"
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/pappus/log/",
+      "description": "Chronological research and development log for geometor.pappus.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/geometor/pappus/__main__/index": {
+      "id": "modules/api/geometor/pappus/__main__/index",
+      "docname": "modules/api/geometor/pappus/__main__/index",
+      "type": "article",
+      "title": "geometor.pappus.__main__",
+      "url": "https://geometor.github.io/pappus/modules/api/geometor/pappus/__main__/",
+      "description": "Command-line interface for geometor.pappus.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "geometor.pappus.__main__"
+    },
+    "modules/api/geometor/pappus/constructions/index": {
+      "id": "modules/api/geometor/pappus/constructions/index",
+      "docname": "modules/api/geometor/pappus/constructions/index",
+      "type": "article",
+      "title": "geometor.pappus.constructions",
+      "url": "https://geometor.github.io/pappus/modules/api/geometor/pappus/constructions/",
+      "description": "Symbolic DAG constructions for Pappus’s Hexagon Theorem, Steiner’s six-line configuration, and harmonic conjugates.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "geometor.pappus.constructions"
+    },
+    "modules/api/geometor/pappus/pascal/index": {
+      "id": "modules/api/geometor/pappus/pascal/index",
+      "docname": "modules/api/geometor/pappus/pascal/index",
+      "type": "article",
+      "title": "geometor.pappus.pascal",
+      "url": "https://geometor.github.io/pappus/modules/api/geometor/pappus/pascal/",
+      "description": "Symbolic DAG constructions and combinatorics for Blaise Pascal’s Hexagrammum Mysticum (1640).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "geometor.pappus.pascal"
+    },
+    "modules/api/geometor/pappus/projective/index": {
+      "id": "modules/api/geometor/pappus/projective/index",
+      "docname": "modules/api/geometor/pappus/projective/index",
+      "type": "article",
+      "title": "geometor.pappus.projective",
+      "url": "https://geometor.github.io/pappus/modules/api/geometor/pappus/projective/",
+      "description": "Exact symbolic projective invariants, cross-ratios, and harmonic/golden range scanners.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "geometor.pappus.projective"
+    },
+    "modules/api/geometor/pappus/render/index": {
+      "id": "modules/api/geometor/pappus/render/index",
+      "docname": "modules/api/geometor/pappus/render/index",
+      "type": "article",
+      "title": "geometor.pappus.render",
+      "url": "https://geometor.github.io/pappus/modules/api/geometor/pappus/render/",
+      "description": "Publication-grade interactive SVG renderer for exact projective constructions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "geometor.pappus.render"
+    },
+    "modules/api/geometor/pappus/sphinx_ext/index": {
+      "id": "modules/api/geometor/pappus/sphinx_ext/index",
+      "docname": "modules/api/geometor/pappus/sphinx_ext/index",
+      "type": "article",
+      "title": "geometor.pappus.sphinx_ext",
+      "url": "https://geometor.github.io/pappus/modules/api/geometor/pappus/sphinx_ext/",
+      "description": "Sphinx extension for Pappus of Alexandria’s Synagoge Multi-Track Book Codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "geometor.pappus.sphinx_ext"
+    },
+    "modules/api/geometor/pappus/synagoge_demos/index": {
+      "id": "modules/api/geometor/pappus/synagoge_demos/index",
+      "docname": "modules/api/geometor/pappus/synagoge_demos/index",
+      "type": "article",
+      "title": "geometor.pappus.synagoge_demos",
+      "url": "https://geometor.github.io/pappus/modules/api/geometor/pappus/synagoge_demos/",
+      "description": "Exact symbolic Synagoge constructions for Books III, IV, and V of Pappus of Alexandria.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "geometor.pappus.synagoge_demos"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/pappus/modules/",
+      "description": "Pappus of Alexandria’s Synagoge (Mathematical Collection) and symbolic projective geometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "sources/hultsch-1877-pappus-vol2": {
+      "id": "sources/hultsch-1877-pappus-vol2",
+      "docname": "sources/hultsch-1877-pappus-vol2",
+      "type": "source_record",
+      "title": "Pappi Alexandrini Collectionis quae supersunt — Vol. II (Books VI–VII, 1877)",
+      "url": "https://geometor.github.io/pappus/sources/hultsch-1877-pappus-vol2.html",
+      "description": "Hultsch critical Greek/Latin edition of Pappus Synagoge Vol. II (445 pp.).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Pappi Alexandrini Collectionis quae supersunt — Vol. II (Books VI–VII, 1877)",
+      "facets": {
+        "author": "Friedrich Hultsch (ed.)",
+        "year": "1877",
+        "year_sort": 1877,
+        "year_display": "1877",
+        "era": "Google Books",
+        "site_url": "https://books.google.com/books?q=Pappi+Alexandrini+Collectionis+Hultsch+1877",
+        "languages": [
+          "Greek",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "source-hultsch-1877-pappus-vol2"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/pappus/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "synagoge/bibliography": {
+      "id": "synagoge/bibliography",
+      "docname": "synagoge/bibliography",
+      "type": "apparatus",
+      "title": "Bibliography — Primary Editions & Sources",
+      "url": "https://geometor.github.io/pappus/synagoge/bibliography.html",
+      "description": "Critical register of 100% public-domain primary editions, Renaissance and modern translations, classical treatises summarized in the Synagoge, and projective descendants. Every :cite: reference in the Codex resolves directly to its anchor…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Bibliography — Primary Editions & Sources",
+      "labels": [
+        "codex-bibliography",
+        "bibliography",
+        "cite-hultsch-1876",
+        "cite-hultsch-1877",
+        "cite-hultsch-1878",
+        "cite-commandino-1588",
+        "cite-heath-1921",
+        "cite-heath-1926",
+        "cite-euclid-elements",
+        "cite-euclid-data",
+        "cite-euclid-porisms",
+        "cite-euclid-surface-loci",
+        "cite-apollonius-conics",
+        "cite-apollonius-cutting-off-ratio",
+        "cite-aristaeus-solid-loci",
+        "cite-archimedes-method-spirals",
+        "cite-nicomachus-introductio",
+        "cite-zenodorus-isoperimetric",
+        "cite-heron-mechanica",
+        "cite-proclus-in-euclidem",
+        "cite-descartes-geometrie",
+        "cite-pascal-essai-coniques",
+        "cite-steiner-1832",
+        "cite-hilbert-1899"
+      ]
+    },
+    "synagoge/book_03/cube_duplication/el": {
+      "id": "synagoge/book_03/cube_duplication/el",
+      "docname": "synagoge/book_03/cube_duplication/el",
+      "type": "section",
+      "title": "Τῶν δύο μέσων ἀνάλογον εὕρεσις · Ἐρατοσθένης, Νικομήδης, Ἥρων καὶ Πάππος",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/cube_duplication/el.html",
+      "description": "22. Ἐκθησόμεθα οὖν τέσσαρας αὐτοῦ κατασκευὰς μετά τινος ἐμῆς ἐπεξεργασίας, ὧν πρώτην μὲν τὴν Ἐρατοσθένειον, δευτέραν δὲ τὴν τῶν περὶ Νικομήδη, τρίτην δὲ τὴν τῶν περὶ Ἥρωνα μάλιστα πρὸς τὰς χειρουργίας ἁρμόζουσαν τοῖς ἀρχιτεκτονεῖν…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Τῶν δύο μέσων ἀνάλογον εὕρεσις · Ἐρατοσθένης, Νικομήδης, Ἥρων καὶ Πάππος"
+    },
+    "synagoge/book_03/cube_duplication/index": {
+      "id": "synagoge/book_03/cube_duplication/index",
+      "docname": "synagoge/book_03/cube_duplication/index",
+      "type": "section",
+      "title": "Four Constructions for Two Mean Proportionals",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/cube_duplication/",
+      "description": "Pappus’s complete presentation of four instrumental constructions for inserting two mean proportionals: Eratosthenes’s mesolabe, Nicomedes’s conchoid, Hero’s rule, and Pappus’s own semicircle method.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Four Constructions for Two Mean Proportionals"
+    },
+    "synagoge/book_03/cube_duplication/notes": {
+      "id": "synagoge/book_03/cube_duplication/notes",
+      "docname": "synagoge/book_03/cube_duplication/notes",
+      "type": "section",
+      "title": "Cube Duplication · Instrumental History Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/cube_duplication/notes.html",
+      "description": "Pappus preserves Eratosthenes’s famous method alongside Hero’s and Nicomedes’s constructions, noting explicitly that although these constructions use sliding rules and pivoted gauges rather than compasses and straightedges, they achieve…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Cube Duplication · Instrumental History Notes"
+    },
+    "synagoge/book_03/cube_duplication/summary": {
+      "id": "synagoge/book_03/cube_duplication/summary",
+      "docname": "synagoge/book_03/cube_duplication/summary",
+      "type": "section",
+      "title": "Cube Duplication · Summary of Mechanical Methods",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/cube_duplication/summary.html",
+      "description": "Inserting x, y in continued proportion a : x = x : y = y : b reduces cube duplication (b = 2a \\implies x^3 = 2a^3) to an algebraic degree-3 problem:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Cube Duplication · Summary of Mechanical Methods"
+    },
+    "synagoge/book_03/golden_means/el": {
+      "id": "synagoge/book_03/golden_means/el",
+      "docname": "synagoge/book_03/golden_means/el",
+      "type": "section",
+      "title": "Ἡ τοῦ χρυσοῦ λόγου ἰδιότης ἐν τῷ ἡμικυκλίῳ",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/golden_means/el.html",
+      "description": "Ἐὰν αἱ AD, DC εὐθεῖαι λόγον ἔχωσιν ὃν ἔχει ἡ μονὰς πρὸς τὸ τοῦ χρυσοῦ λόγου τετράγωνον (a = 1, b = \\phi^2), ἔσται ἡ μὲν γεωμετρικὴ μέση DB αὐτὸς ὁ χρυσοῦς λόγος \\phi, ἡ δὲ ἀριθμητικὴ μέση OB ἴση τῇ \\frac{\\phi + 2}{2}, ἡ δὲ ἁρμονικὴ BF ἴση…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means_golden.svg",
+      "image_alt": "Πάππου Συναγωγῆς Γ΄ — Ὁ χρυσοῦς λόγος ἐν τῷ ἡμικυκλίῳ"
+    },
+    "synagoge/book_03/golden_means/index": {
+      "id": "synagoge/book_03/golden_means/index",
+      "docname": "synagoge/book_03/golden_means/index",
+      "type": "section",
+      "title": "Golden-Section Specialization in Q(phi)",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/golden_means/",
+      "description": "Algebraic closure and geometric properties of Pappus’s semicircle means when diameter segments stand in the ratio of the square of the golden ratio (a = 1, b = phi^2).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means_golden.svg",
+      "image_alt": "Synagoge Book III Semicircle Means over Q(phi) with a = 1 and b = phi^2",
+      "labels": [
+        "sec-b3-en-golden-semicircle"
+      ]
+    },
+    "synagoge/book_03/golden_means/notes": {
+      "id": "synagoge/book_03/golden_means/notes",
+      "docname": "synagoge/book_03/golden_means/notes",
+      "type": "section",
+      "title": "Golden Means · Historical Commentary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/golden_means/notes.html",
+      "description": "The extreme and mean ratio (Euclid Elements VI.def.3) appears naturally in the regular pentagon (Elements IV.10–11) and the Platonic solids (Elements XIII.13–18). In the GEOMETOR platform, this golden specialization provides a direct…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means_golden.svg",
+      "image_alt": "Πάππου Συναγωγῆς Γ΄ — Ὁ χρυσοῦς λόγος ἐν τῷ ἡμικυκλίῳ"
+    },
+    "synagoge/book_03/golden_means/summary": {
+      "id": "synagoge/book_03/golden_means/summary",
+      "docname": "synagoge/book_03/golden_means/summary",
+      "type": "section",
+      "title": "Golden Means · Algebraic Invariants & SymPy Closure",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/golden_means/summary.html",
+      "description": "In geometor.pappus.construct_three_means() with parameters a = 1 and b = \\phi^2:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means_golden.svg",
+      "image_alt": "Πάππου Συναγωγῆς Γ΄ — Ὁ χρυσοῦς λόγος ἐν τῷ ἡμικυκλίῳ"
+    },
+    "synagoge/book_03/index": {
+      "id": "synagoge/book_03/index",
+      "docname": "synagoge/book_03/index",
+      "type": "section",
+      "title": "Book III · Problem Hierarchy & The Three Means",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/",
+      "subtitle": "Pappus of Alexandria · Synagoge III (ed. Hultsch I, pp. 30–84; App. IV, pp. 1212–1222)",
+      "description": "Address to Pandrosion, distinction between theorem and problem, threefold classification of geometric loci (plane, solid, linear), Delian cube duplication, classical medieties, and the unified semicircle construction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means.svg",
+      "image_alt": "Πάππου Συναγωγῆς Γ΄ — Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "year_sort": 340,
+        "year_display": "c. 340 CE"
+      },
+      "labels": [
+        "synagoge-b3-en"
+      ]
+    },
+    "synagoge/book_03/locus_hierarchy/el": {
+      "id": "synagoge/book_03/locus_hierarchy/el",
+      "docname": "synagoge/book_03/locus_hierarchy/el",
+      "type": "section",
+      "title": "Διαίρεσις τῶν τριῶν γενῶν · Ἐπίπεδα, Στερεὰ καὶ Γραμμικά",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/locus_hierarchy/el.html",
+      "description": "20. Τῶν ἐν γεωμετρίᾳ προβλημάτων οἱ παλαιοὶ τρία γένη φασὶν εἶναι, καὶ τὰ μὲν αὐτῶν ἐπίπεδα καλεῖσθαι, τὰ δὲ στερεά, τὰ δὲ γραμμικά. τὰ μὲν οὖν διʼ εὐθείας καὶ κύκλου περιφερείας δυνάμενα λύεσθαι λέγοιτο ἂν εἰκότως ἐπίπεδα· καὶ γὰρ αἱ…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Διαίρεσις τῶν τριῶν γενῶν · Ἐπίπεδα, Στερεὰ καὶ Γραμμικά"
+    },
+    "synagoge/book_03/locus_hierarchy/index": {
+      "id": "synagoge/book_03/locus_hierarchy/index",
+      "docname": "synagoge/book_03/locus_hierarchy/index",
+      "type": "section",
+      "title": "The Threefold Hierarchy of Loci: Plane, Solid, and Linear",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/locus_hierarchy/",
+      "description": "Pappus’s authoritative taxonomy dividing all geometric problems into plane (line and circle), solid (conic sections), and linear (higher curves), and prohibiting cross-genus solutions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "The Threefold Hierarchy of Loci: Plane, Solid, and Linear"
+    },
+    "synagoge/book_03/locus_hierarchy/notes": {
+      "id": "synagoge/book_03/locus_hierarchy/notes",
+      "docname": "synagoge/book_03/locus_hierarchy/notes",
+      "type": "section",
+      "title": "Threefold Hierarchy of Loci · Epistemological Commentary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/locus_hierarchy/notes.html",
+      "description": "Pappus’s warning against solving a problem out of an alien genus (ἐξ ἀνοικείου γένους) anticipates modern Galois field-extension classification: plane problems correspond to quadratic tower extensions \\mathbb{Q}(\\sqrt{\\cdot}), whereas…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Threefold Hierarchy of Loci · Epistemological Commentary"
+    },
+    "synagoge/book_03/locus_hierarchy/summary": {
+      "id": "synagoge/book_03/locus_hierarchy/summary",
+      "docname": "synagoge/book_03/locus_hierarchy/summary",
+      "type": "section",
+      "title": "Threefold Hierarchy of Loci · Summary Table",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/locus_hierarchy/summary.html",
+      "description": "Instruments / Curves",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Threefold Hierarchy of Loci · Summary Table"
+    },
+    "synagoge/book_03/medieties_definitions/el": {
+      "id": "synagoge/book_03/medieties_definitions/el",
+      "docname": "synagoge/book_03/medieties_definitions/el",
+      "type": "section",
+      "title": "Περὶ τῶν τριῶν πρώτων μεσοτήτων · Ὅροι",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/medieties_definitions/el.html",
+      "description": "28. Τὸ δὲ δεύτερον τῶν προβλημάτων ἦν τόδε. Ἐν ἡμικυκλίῳ τὰς τρεῖς μεσότητας λαβεῖν ἄλλος τις ἔφασκεν, καὶ ἡμικύκλιον τὸ ΑΒΓ ἐκθέμενος, οὗ κέντρον τὸ Ε, καὶ τυχὸν σημεῖον ἐπὶ τῆς ΑΓ λαβὼν τὸ Δ, καὶ ἀπʼ αὐτοῦ πρὸς ὀρθὰς ἀγαγὼν τῇ ΕΓ τὴν…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Περὶ τῶν τριῶν πρώτων μεσοτήτων · Ὅροι"
+    },
+    "synagoge/book_03/medieties_definitions/index": {
+      "id": "synagoge/book_03/medieties_definitions/index",
+      "docname": "synagoge/book_03/medieties_definitions/index",
+      "type": "section",
+      "title": "Critique of the Semicircle Claim and Definitions of the Three Medieties",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/medieties_definitions/",
+      "description": "Pappus’s critique of an incomplete semicircle construction of the three means, followed by his formal definitions of the arithmetic, geometric, and harmonic medieties.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Critique of the Semicircle Claim and Definitions of the Three Medieties"
+    },
+    "synagoge/book_03/medieties_definitions/notes": {
+      "id": "synagoge/book_03/medieties_definitions/notes",
+      "docname": "synagoge/book_03/medieties_definitions/notes",
+      "type": "section",
+      "title": "Definitions of the Three Medieties · Neo-Pythagorean Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/medieties_definitions/notes.html",
+      "description": "As Nicomachus of Gerasa records in his Introduction to Arithmetic (II.22–28), the early Pythagoreans recognized only these three medieties (calling the harmonic the sub-contrary mean in music theory), before later geometers cataloged all…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Definitions of the Three Medieties · Neo-Pythagorean Notes"
+    },
+    "synagoge/book_03/medieties_definitions/summary": {
+      "id": "synagoge/book_03/medieties_definitions/summary",
+      "docname": "synagoge/book_03/medieties_definitions/summary",
+      "type": "section",
+      "title": "Definitions of the Three Medieties · Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/medieties_definitions/summary.html",
+      "description": "Arithmetic: \\frac{a - A}{A - b} = \\frac{a}{a} \\implies A = \\frac{a + b}{2}.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Definitions of the Three Medieties · Summary"
+    },
+    "synagoge/book_03/notes": {
+      "id": "synagoge/book_03/notes",
+      "docname": "synagoge/book_03/notes",
+      "type": "section",
+      "title": "Book III · Philological & Mathematical Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/notes.html",
+      "description": "In Codex Vaticanus Graecus 218 (the 10th-century archetype from which all extant manuscripts of the Synagoge descend), the opening vocative of Book III reads ὦ κρατίστη Πανδροσίων (“O most noble Pandrosion”). In his 1588 Latin editio…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Book III · Philological & Mathematical Notes",
+      "labels": [
+        "synagoge-b3-notes"
+      ]
+    },
+    "synagoge/book_03/preface/el": {
+      "id": "synagoge/book_03/preface/el",
+      "docname": "synagoge/book_03/preface/el",
+      "type": "section",
+      "title": "Προοίμιον πρὸς Πανδροσίονα · Θεώρημα, Πρόβλημα καὶ Διορισμός",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/preface/el.html",
+      "description": "ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Γ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Προοίμιον πρὸς Πανδροσίονα · Θεώρημα, Πρόβλημα καὶ Διορισμός",
+      "labels": [
+        "sec-b3-el-pandrosion-hierarchy"
+      ]
+    },
+    "synagoge/book_03/preface/index": {
+      "id": "synagoge/book_03/preface/index",
+      "docname": "synagoge/book_03/preface/index",
+      "type": "section",
+      "title": "Address to Pandrosion: Theorem, Problem, and Diorismos",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/preface/",
+      "description": "Pappus’s methodological prologue to Pandrosion distinguishing theorems from problems, introducing the diorismos, and critiquing attempted plane solutions to solid problems.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Address to Pandrosion: Theorem, Problem, and Diorismos",
+      "labels": [
+        "sec-b3-en-pandrosion-hierarchy"
+      ]
+    },
+    "synagoge/book_03/preface/notes": {
+      "id": "synagoge/book_03/preface/notes",
+      "docname": "synagoge/book_03/preface/notes",
+      "type": "section",
+      "title": "Address to Pandrosion · Philological & Textual Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/preface/notes.html",
+      "description": "The addressee of Book III, Pandrosion, is addressed in Codex Vaticanus Graecus 218 (f. 1r) as ὦ κρατίστη Πανδροσίων. Federico Commandino emended κρατίστη to masculine κράτιστε, whereas Friedrich Hultsch restored the manuscript’s feminine…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Address to Pandrosion · Philological & Textual Notes"
+    },
+    "synagoge/book_03/preface/summary": {
+      "id": "synagoge/book_03/preface/summary",
+      "docname": "synagoge/book_03/preface/summary",
+      "type": "section",
+      "title": "Address to Pandrosion · Methodological Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/preface/summary.html",
+      "description": "Theorem (θεώρημα): Demonstrates a necessary consequence from given hypotheses.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Address to Pandrosion · Methodological Summary"
+    },
+    "synagoge/book_03/prop_01_three_means/el": {
+      "id": "synagoge/book_03/prop_01_three_means/el",
+      "docname": "synagoge/book_03/prop_01_three_means/el",
+      "type": "section",
+      "title": "Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/prop_01_three_means/el.html",
+      "description": "31. Ἔστω δὴ πρῶτον δοθεισῶν τῶν ΑΒ ΒΓ μέσην εὑρεῖν κατὰ τὴν γεωμετρικὴν ἀναλογίαν. Ἤχθω πρὸς ὀρθὰς ἡ ΓΔ, καὶ δίχα τετμήσθω ἡ ΑΒ τῷ Ε, καὶ περὶ κέντρον τὸ Ε διὰ τοῦ Β περιφέρεια γραφεῖσα τεμνέτω τὴν πρὸς ὀρθὰς κατὰ τὸ Δ, καὶ τῇ τὰ Β Δ…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means.svg",
+      "image_alt": "Πάππου Συναγωγῆς Γ΄ — Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ",
+      "labels": [
+        "sec-b3-el-semicircle-means"
+      ]
+    },
+    "synagoge/book_03/prop_01_three_means/index": {
+      "id": "synagoge/book_03/prop_01_three_means/index",
+      "docname": "synagoge/book_03/prop_01_three_means/index",
+      "type": "section",
+      "title": "Three Classical Means in a Single Semicircle",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/prop_01_three_means/",
+      "description": "Pappus’s preliminary geometric-mean lemmas, minimal integer ratios, and unified semicircle construction exhibiting the arithmetic, geometric, and harmonic means together.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means.svg",
+      "image_alt": "Synagoge Book III — Arithmetic, Geometric, and Harmonic Means in One Semicircle",
+      "labels": [
+        "sec-b3-en-semicircle-means"
+      ]
+    },
+    "synagoge/book_03/prop_01_three_means/notes": {
+      "id": "synagoge/book_03/prop_01_three_means/notes",
+      "docname": "synagoge/book_03/prop_01_three_means/notes",
+      "type": "section",
+      "title": "The Three Means · Philological & Cross-Corpus Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/prop_01_three_means/notes.html",
+      "description": "As Nicomachus of Gerasa records in his Introduction to Arithmetic (II.22–28), the early Pythagoreans recognized only three means: arithmetic, geometric, and harmonic. Eudoxus and later geometers expanded this to ten medieties.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means.svg",
+      "image_alt": "Πάππου Συναγωγῆς Γ΄ — Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ"
+    },
+    "synagoge/book_03/prop_01_three_means/summary": {
+      "id": "synagoge/book_03/prop_01_three_means/summary",
+      "docname": "synagoge/book_03/prop_01_three_means/summary",
+      "type": "section",
+      "title": "The Three Means · Symbolic Invariants & Algebraic Decomposition",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/prop_01_three_means/summary.html",
+      "description": "Given: Two unequal straight line segments AD = a and DC = b (a < b) placed contiguously along a common diameter AC = a + b.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means.svg",
+      "image_alt": "Πάππου Συναγωγῆς Γ΄ — Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ"
+    },
+    "synagoge/book_03/summary": {
+      "id": "synagoge/book_03/summary",
+      "docname": "synagoge/book_03/summary",
+      "type": "section",
+      "title": "Book III · Analytical Summary & Invariant Audit",
+      "url": "https://geometor.github.io/pappus/synagoge/book_03/summary.html",
+      "description": "Theorem vs. Problem: A theorem demonstrates a necessary consequence of given hypotheses; a problem constructs a sought figure subject to a diorismos specifying existence and multiplicity.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Book III · Analytical Summary & Invariant Audit",
+      "labels": [
+        "synagoge-b3-summary"
+      ]
+    },
+    "synagoge/book_04/index": {
+      "id": "synagoge/book_04/index",
+      "docname": "synagoge/book_04/index",
+      "type": "section",
+      "title": "Book IV · Generalized Area Theorem & The Arbelos Circle Chain",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/",
+      "subtitle": "Pappus of Alexandria · Synagoge IV (ed. Hultsch I, pp. 176–232; App. IV, pp. 1223–1230)",
+      "description": "Pappus’s parallelogram generalization of the Pythagorean theorem on arbitrary triangles and the five-proposition arbelos tangent circle chain establishing y_n = n d_n.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1_300w_9af84232.webp",
+      "image_alt": "Archival woodcut plate 0242.g1 — Angle trisection chord and conchoid auxiliary diagram (Hultsch III, p. 1230)",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "year_sort": 340,
+        "year_display": "c. 340 CE"
+      },
+      "labels": [
+        "synagoge-b4-en"
+      ]
+    },
+    "synagoge/book_04/notes": {
+      "id": "synagoge/book_04/notes",
+      "docname": "synagoge/book_04/notes",
+      "type": "section",
+      "title": "Book IV · Philological & Mathematical Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/notes.html",
+      "description": "In Codex Vaticanus Graecus 218, Book IV begins abruptly with Proposition 1 without an address to Hermodorus or Pandrosion. Philologists (Hultsch 1876, Vol. I, p. 176) conclude that the introductory folio was lost prior to the 10th century.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1_300w_9af84232.webp",
+      "image_alt": "Archival woodcut plate 0242.g1 — Angle trisection chord and conchoid auxiliary diagram (Hultsch III, p. 1230)",
+      "labels": [
+        "synagoge-b4-notes"
+      ]
+    },
+    "synagoge/book_04/prop_01_area_theorem/el": {
+      "id": "synagoge/book_04/prop_01_area_theorem/el",
+      "docname": "synagoge/book_04/prop_01_area_theorem/el",
+      "type": "section",
+      "title": "Πρότασις α΄ · Καθολικὸν θεώρημα τῶν παραλληλογράμμων",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_01_area_theorem/el.html",
+      "description": "1. α΄. Ἐὰν ᾖ τρίγωνον τὸ ΑΒΓ (ABC), καὶ ἀπὸ τῶν ΑΒ ΒΓ ἀναγραφῇ τυχόντα παραλληλόγραμμα τὰ ΑΒΔΕ (ABDE) ΒΓΖΗ (ACFG), καὶ αἱ ΔΕ (DE) ΖΗ (FG) ἐκβληθῶσιν ἐπὶ τὸ Θ (H), καὶ ἐπιζευχθῇ ἡ ΘΒ (HA), γίνεται τὰ ΑΒΔΕ ΒΓΖΗ παραλληλόγραμμα ἴσα τῷ ὑπὸ…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_area_theorem.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ α΄ — Καθολικὸν θεώρημα τῶν παραλληλογράμμων",
+      "labels": [
+        "sec-b4-el-area-theorem"
+      ]
+    },
+    "synagoge/book_04/prop_01_area_theorem/index": {
+      "id": "synagoge/book_04/prop_01_area_theorem/index",
+      "docname": "synagoge/book_04/prop_01_area_theorem/index",
+      "type": "section",
+      "title": "Proposition 1: Generalized Parallelogram Area Theorem",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_01_area_theorem/",
+      "description": "1. If ABC be a triangle, and upon its sides AB, AC there be described any parallelograms whatever, ABDE and ACFG, and DE and FG be produced to meet at H, and HA be joined, the parallelograms ABDE and ACFG together become equal to the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_area_theorem.svg",
+      "image_alt": "Synagoge Book IV Proposition 1 — Pappus's Parallelogram Area Theorem on a Scalene Triangle",
+      "labels": [
+        "sec-b4-en-area-theorem"
+      ]
+    },
+    "synagoge/book_04/prop_01_area_theorem/notes": {
+      "id": "synagoge/book_04/prop_01_area_theorem/notes",
+      "docname": "synagoge/book_04/prop_01_area_theorem/notes",
+      "type": "section",
+      "title": "Proposition 1 · Historical & Modern Affine Commentary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_01_area_theorem/notes.html",
+      "description": "Whereas Elements I.47 requires a right angle and squares, and Elements VI.31 retains the right angle while generalizing to similar figures, Pappus in Book IV.1 drops both restrictions simultaneously.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_area_theorem.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ α΄ — Καθολικὸν θεώρημα τῶν παραλληλογράμμων"
+    },
+    "synagoge/book_04/prop_01_area_theorem/summary": {
+      "id": "synagoge/book_04/prop_01_area_theorem/summary",
+      "docname": "synagoge/book_04/prop_01_area_theorem/summary",
+      "type": "section",
+      "title": "Proposition 1 · Exact Symbolic Invariants & 10-Variable Ring",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_01_area_theorem/summary.html",
+      "description": "Given: Arbitrary triangle \\triangle ABC with vertices A, B, C and arbitrary lateral vectors \\vec{u}, \\vec{w} defining parallelograms ABDE and ACFG.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_area_theorem.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ α΄ — Καθολικὸν θεώρημα τῶν παραλληλογράμμων"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/el": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/el",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/el",
+      "type": "section",
+      "title": "Προτάσεις ιδ΄–ιη΄ · Ἡ ἀρχαία πρότασις περὶ τοῦ ἀρβήλου",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/el.html",
+      "description": "19. ιδ΄. Φέρεταί τις ἐν τισιν ἀρχαία πρότασις τοιαύτη· ὑποκείσθω τρία ἡμικύκλια ἐφαπτόμενα ἀλλήλων τὰ ΑΒΓ ((O0, A)) ΑΔΕ ((O1, A)) ΕΖΓ ((O2, D)), καὶ εἰς τὸ μεταξὺ τῶν περιφερειῶν αὐτῶν χωρίον, ὃ δὴ καλοῦσιν ἄρβηλον, ἐγγεγράφθωσαν κύκλοι…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_arbelos_chain.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ ιδ΄–ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ",
+      "labels": [
+        "sec-b4-el-arbelos-chain"
+      ]
+    },
+    "synagoge/book_04/prop_14_18_arbelos/index": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/index",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/index",
+      "type": "section",
+      "title": "Arbelos Circle Chain: Propositions 14–18",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/",
+      "description": "Section hub for Pappus’s five-proposition treatment of the arbelos tangent circle chain establishing y_n = n d_n without end.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_arbelos_chain.svg",
+      "image_alt": "Synagoge Book IV Propositions 14–18 — Pappus's Arbelos Tangent Circle Chain (y_n = n d_n)",
+      "labels": [
+        "sec-b4-en-arbelos-chain"
+      ]
+    },
+    "synagoge/book_04/prop_14_18_arbelos/notes": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/notes",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/notes",
+      "type": "section",
+      "title": "Arbelos Circle Chain · Inversive Geometry & Historical Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/notes.html",
+      "description": "While modern geometers prove y_n = n\\,d_n by circular inversion centered at A, Pappus establishes the entire chain purely synthetically via Props. 15–17 without departing from Euclidean tangents and power-of-a-point ratios (Elements…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_arbelos_chain.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ ιδ΄–ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/el": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/el",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/el",
+      "type": "section",
+      "title": "Πρότασις ιδ΄ · Ἡ ἀρχαία πρότασις περὶ τοῦ ἀρβήλου",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/el.html",
+      "description": "19. ιδ΄. Φέρεταί τις ἐν τισιν ἀρχαία πρότασις τοιαύτη· ὑποκείσθω τρία ἡμικύκλια ἐφαπτόμενα ἀλλήλων τὰ ΑΒΓ ΑΔΕ ΕΖΓ, καὶ εἰς τὸ μεταξὺ τῶν περιφερειῶν αὐτῶν χωρίον, ὃ δὴ καλοῦσιν ἄρβηλον, ἐγγεγράφθωσαν κύκλοι ἐφαπτόμενοι τῶν τε ἡμικυκλίων…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Πρότασις ιδ΄ · Ἡ ἀρχαία πρότασις περὶ τοῦ ἀρβήλου"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/index": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/index",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/index",
+      "type": "section",
+      "title": "Proposition 14: The Ancient Theorem on the Arbelos",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/",
+      "description": "19. (14) There is handed down among certain writers an ancient proposition of the following kind: let three semicircles tangent to one another be supposed, ABG, ADE, and EZG, and into the space between their circumferences, which they…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Proposition 14: The Ancient Theorem on the Arbelos"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/notes": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/notes",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/notes",
+      "type": "section",
+      "title": "Proposition 14 · Historical Provenance Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/notes.html",
+      "description": "Pappus emphasizes the antiquity (ἐν τισιν ἀρχαία πρότασις) of the circle-chain theorem on the arbelos, pointing back to the Hellenistic tradition of Archimedes (Book of Lemmas).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Proposition 14 · Historical Provenance Notes"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/summary": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/summary",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/summary",
+      "type": "section",
+      "title": "Proposition 14 · Theorem Statement Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem/summary.html",
+      "description": "Invariant: y_n = n \\cdot d_n = 2n\\,r_n for all n \\ge 1.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Proposition 14 · Theorem Statement Summary"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/el": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/el",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/el",
+      "type": "section",
+      "title": "Πρότασις ιε΄ · Περὶ ἐφαπτομένων κύκλων",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/el.html",
+      "description": "20. ιε΄. Ἔστωσαν δύο κύκλοι οἱ ΖΒ ΒΜ περὶ κέντρα τὰ Α Γ ἐφαπτόμενοι ἀλλήλων κατὰ τὸ Β, καὶ μείζων ἔστω ὁ ΒΜ, ἄλλος δέ τις ἐφαπτόμενος αὐτῶν κατὰ τὰ Κ Λ περὶ κέντρον τὸ Η ὁ ΚΛ, καὶ ἐπεζεύχθωσαν αἱ ΓΗ ΑΗ",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/0238.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ ιε΄ — Ἐφαπτόμενοι κύκλοι"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/index": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/index",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/index",
+      "type": "section",
+      "title": "Proposition 15: Tangent Circles and Radical Axis",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/",
+      "description": "20. (15) Let there be two circles ZB and BM about centers A and \\Gamma tangent to one another at B, and let BM be greater, and let another circle K\\Lambda about center H touch them at K and \\Lambda, and let \\Gamma H and AH be joined",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/0238.g1_300w_1230e839.webp",
+      "image_alt": "Archival woodcut plate 0238.g1 — Tangent circles and radical chord lemma (Hultsch III, p. 1226)"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/notes": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/notes",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/notes",
+      "type": "section",
+      "title": "Proposition 15 · Apollonian Tangency Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/notes.html",
+      "description": "This lemma corresponds closely to the homothety lemmas preserved in Book VII for Apollonius’s lost treatise On Tangencies (Ἐπαφαί).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/0238.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ ιε΄ — Ἐφαπτόμενοι κύκλοι"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/summary": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/summary",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/summary",
+      "type": "section",
+      "title": "Proposition 15 · Homothetic Pole Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/summary.html",
+      "description": "The chord of contact between two tangent circles and a third tangent circle always passes through their internal or external center of similitude (homothety), giving KE \\cdot E\\Lambda = EB^2 by [III.36].",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/0238.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ ιε΄ — Ἐφαπτόμενοι κύκλοι"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/el": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/el",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/el",
+      "type": "section",
+      "title": "Πρότασις ιϛ΄ · Περὶ τοῦ ὕψους ἑνὸς ἐγγεγραμμένου κύκλου",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/el.html",
+      "description": "23. ιϛ΄. Δύο ἡμικύκλια τὰ ΒΗΓ ΒΕΔ, καὶ ἐφαπτόμενος αὐτῶν κύκλος ὁ ΕΖΗΘ, ἀπὸ δὲ τοῦ κέντρου αὐτοῦ τοῦ Α κάθετος ἤχθω ἐπὶ τὴν ΒΓ βάσιν τῶν ἡμικυκλίων ἡ ΑΜ· ὅτι ἐστὶν ὡς ἡ ΜΒ πρὸς τὴν ἐκ τοῦ κέντρου τοῦ ΕΖΗΘ",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Πρότασις ιϛ΄ · Περὶ τοῦ ὕψους ἑνὸς ἐγγεγραμμένου κύκλου"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/index": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/index",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/index",
+      "type": "section",
+      "title": "Proposition 16: Altitude Relation for an Inscribed Circle",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/",
+      "description": "23. (16) Let there be two semicircles BHG and BE\\Delta, and a circle EZH\\Theta tangent to them, and from its center A let the perpendicular AM be drawn to the base B\\Gamma of the semicircles; to show that as MB is to the radius of circle",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Proposition 16: Altitude Relation for an Inscribed Circle"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/notes": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/notes",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/notes",
+      "type": "section",
+      "title": "Proposition 16 · Commentary Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/notes.html",
+      "description": "While Prop. 15 handles collinearity of tangency chords and power of a point, Prop. 16 (Chs. 23–24) translates tangency geometry into the exact proportional ratio between center abscissa, altitude, and circle diameter.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Proposition 16 · Commentary Notes"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/summary": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/summary",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/summary",
+      "type": "section",
+      "title": "Proposition 16 · Base-Segment Ratio Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/summary.html",
+      "description": "Expresses AM^2 = BK \\cdot \\Lambda\\Gamma and MB / r purely in terms of the semicircle diameter ratio (\\Gamma B \\pm B\\Delta to \\Gamma\\Delta), preparing the induction base case y_1 = d_1 ([III.36]).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Proposition 16 · Base-Segment Ratio Summary"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/el": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/el",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/el",
+      "type": "section",
+      "title": "Πρότασις ιζ΄ · Ἀναλογία τῶν ἐφεξῆς ἐφαπτομένων κύκλων",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/el.html",
+      "description": "25. ιζ΄. Τῶν αὐτῶν ὑποκειμένων γεγράφθω κύκλος ὁ ΘΡΤ ἐφαπτόμενος τῶν τε ἐξ ἀρχῆς ἡμικυκλίων καὶ τοῦ ΕΗΘ κύκλου κατὰ τὰ Θ Ρ Τ σημεῖα, καὶ ἀπὸ τῶν Α Π κέντρων κάθετοι ἤχθωσαν ἐπὶ τὴν ΒΓ βάσιν αἱ ΑΜ ΠΝ· λέγω ὅτι ἐστὶν ὡς ἡ ΑΜ μετὰ τῆς…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1_300w_69da0ab1.webp",
+      "image_alt": "Archival woodcut plate 0240.g1 — Adjacent tangent circles auxiliary configuration (Hultsch III, p. 1228)"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/index": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/index",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/index",
+      "type": "section",
+      "title": "Proposition 17: Adjacent Circle Altitude Recurrence",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/",
+      "description": "25. (17) With the same things supposed, let a circle \\Theta PT be described tangent to the original semicircles and to circle EH\\Theta at points \\Theta, P, T, and from centers A and \\Pi let perpendiculars AM and \\Pi N be drawn to base…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1_300w_69da0ab1.webp",
+      "image_alt": "Archival woodcut plate 0240.g1 — Adjacent tangent circles auxiliary configuration (Hultsch III, p. 1228)"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/notes": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/notes",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/notes",
+      "type": "section",
+      "title": "Proposition 17 · Recurrence Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/notes.html",
+      "description": "Proposition 17 is the deductive heart of Pappus’s synthetic proof: it increments the dimensionless altitude-to-diameter ratio y_n / d_n by exactly +1 at each tangent transition.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1_300w_69da0ab1.webp",
+      "image_alt": "Archival woodcut plate 0240.g1 — Adjacent tangent circles auxiliary configuration (Hultsch III, p. 1228)"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/summary": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/summary",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/summary",
+      "type": "section",
+      "title": "Proposition 17 · Inductive Step Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/summary.html",
+      "description": "Recurrence relation: \\frac{y_{n+1}}{d_{n+1}} = \\frac{y_n}{d_n} + 1.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1_300w_69da0ab1.webp",
+      "image_alt": "Archival woodcut plate 0240.g1 — Adjacent tangent circles auxiliary configuration (Hultsch III, p. 1228)"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/el": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/el",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/el",
+      "type": "section",
+      "title": "Πρότασις ιη΄ · Ἡ ἐπὶ τὸ ἄπειρον ἐπαγωγὴ τῶν κύκλων",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/el.html",
+      "description": "26. ιη΄. Τούτων προτεθεωρημένων ὑποκείσθω ἡμικύκλιον τὸ ΒΗΓ ((O0, A)), καὶ ἐπὶ τῆς βάσεως αὐτοῦ τυχὸν σημεῖον εἰλήφθω τὸ Δ (D), καὶ ἐπὶ τῶν ΒΔ ΔΓ ἡμικύκλια γεγράφθω τὰ ΒΕΔ ((O1, A)) ΔΥΓ ((O2, D)), καὶ ἐγγεγράφθωσαν εἰς τὸν μεταξὺ τόπον…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_arbelos_chain.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/index": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/index",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/index",
+      "type": "section",
+      "title": "Proposition 18: Induction for the Infinite Circle Chain",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/",
+      "description": "26. (18) These things having been proved beforehand, let semicircle BHΓ be supposed, and upon its base let any point Δ be taken, and upon B\\Delta and \\Delta\\Gamma let semicircles BEΔ and ΔYΓ be described, and into the space between the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_arbelos_chain.svg",
+      "image_alt": "Synagoge Book IV Proposition 18 — Pappus's Arbelos Tangent Circle Chain (y_n = n d_n)"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/notes": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/notes",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/notes",
+      "type": "section",
+      "title": "Proposition 18 · Infinity in Ancient Synthetic Proof",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/notes.html",
+      "description": "Pappus’s closing formula καὶ τοῦτο συμβαῖνον ἐπὶ τὸ ἄπειρον ἀποδειχθήσεται (and this will be demonstrated as occurring without end) is one of the clearest explicit examples of complete mathematical induction (base step via Prop. 16…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_arbelos_chain.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/summary": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/summary",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/summary",
+      "type": "section",
+      "title": "Proposition 18 · Exact Rational Coordinates & Focal Ellipse",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain/summary.html",
+      "description": "Constructed in geometor.pappus.construct_pappus_arbelos_chain() for (r_1, r_2) = (2, 1):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_arbelos_chain.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ"
+    },
+    "synagoge/book_04/prop_14_18_arbelos/summary": {
+      "id": "synagoge/book_04/prop_14_18_arbelos/summary",
+      "docname": "synagoge/book_04/prop_14_18_arbelos/summary",
+      "type": "section",
+      "title": "Arbelos Circle Chain · Section Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/summary.html",
+      "description": "Prop. 14: Enunciation of the ancient altitude law y_n = n\\,d_n and scope (internal and external arbelos).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_arbelos_chain.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ ιδ΄–ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ"
+    },
+    "synagoge/book_04/summary": {
+      "id": "synagoge/book_04/summary",
+      "docname": "synagoge/book_04/summary",
+      "type": "section",
+      "title": "Book IV · Analytical Summary & Invariant Audit",
+      "url": "https://geometor.github.io/pappus/synagoge/book_04/summary.html",
+      "description": "Given any triangle ABC and arbitrary parallelograms ABDE and ACFG erected outward on sides AB and AC:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1_300w_9af84232.webp",
+      "image_alt": "Archival woodcut plate 0242.g1 — Angle trisection chord and conchoid auxiliary diagram (Hultsch III, p. 1230)",
+      "labels": [
+        "synagoge-b4-summary"
+      ]
+    },
+    "synagoge/book_05/index": {
+      "id": "synagoge/book_05/index",
+      "docname": "synagoge/book_05/index",
+      "type": "section",
+      "title": "Book V · On the Geometric Forethought of Bees & Isoperimetry",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/",
+      "subtitle": "Pappus of Alexandria · Synagoge V (ed. Hultsch I, pp. 304–336; App. IV, pp. 1234–1240)",
+      "description": "The philosophical preface on the honeycomb geometry of bees, regular planar tessellations, and the atomic propositions of the planar isoperimetric theorem.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/honeycomb_isoperimetry.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ α΄ & Η΄ κγ΄ — Ἰσοπερίμετρα πολύγωνα",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "year_sort": 340,
+        "year_display": "c. 340 CE"
+      },
+      "labels": [
+        "synagoge-b5-en"
+      ]
+    },
+    "synagoge/book_05/notes": {
+      "id": "synagoge/book_05/notes",
+      "docname": "synagoge/book_05/notes",
+      "type": "section",
+      "title": "Book V · Philological & Mathematical Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/notes.html",
+      "description": "Pappus’s treatment of isoperimetric figures in Book V draws upon the lost treatise On Isoperimetric Figures by Zenodorus (c. 200–140 BCE), preserved through Pappus Book V and Theon’s Almagest commentary.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Book V · Philological & Mathematical Notes",
+      "labels": [
+        "synagoge-b5-notes"
+      ]
+    },
+    "synagoge/book_05/preface_bees/el": {
+      "id": "synagoge/book_05/preface_bees/el",
+      "docname": "synagoge/book_05/preface_bees/el",
+      "type": "section",
+      "title": "Προοίμιον πρὸς Μεγέθιον · Περὶ τῆς τῶν μελισσῶν προνοίας",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/preface_bees/el.html",
+      "description": "ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ε.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Προοίμιον πρὸς Μεγέθιον · Περὶ τῆς τῶν μελισσῶν προνοίας",
+      "labels": [
+        "sec-b5-el-bees-preface"
+      ]
+    },
+    "synagoge/book_05/preface_bees/index": {
+      "id": "synagoge/book_05/preface_bees/index",
+      "docname": "synagoge/book_05/preface_bees/index",
+      "type": "section",
+      "title": "Preface to Megethius: On the Sagacity of Bees",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/preface_bees/",
+      "description": "Pappus’s prologue to Megethius on the geometric forethought of bees, proving why only equilateral triangles, squares, and hexagons tile the plane.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Preface to Megethius: On the Sagacity of Bees",
+      "labels": [
+        "sec-b5-en-bees-preface"
+      ]
+    },
+    "synagoge/book_05/preface_bees/notes": {
+      "id": "synagoge/book_05/preface_bees/notes",
+      "docname": "synagoge/book_05/preface_bees/notes",
+      "type": "section",
+      "title": "Preface on Bees · Historical & Philosophical Commentary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/preface_bees/notes.html",
+      "description": "Pappus synthesizes biological teleology with Alexandrian geometry in this preface to Megethius (Hultsch I, pp. 304–308), noting that bees choose the hexagonal cell because only equilateral triangles, squares, and hexagons tile the plane.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Preface on Bees · Historical & Philosophical Commentary"
+    },
+    "synagoge/book_05/preface_bees/summary": {
+      "id": "synagoge/book_05/preface_bees/summary",
+      "docname": "synagoge/book_05/preface_bees/summary",
+      "type": "section",
+      "title": "Preface on Bees · Tessellation Invariants Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/preface_bees/summary.html",
+      "description": "For regular polygons of n sides to tile around a common vertex, k \\frac{(n-2)\\times 180^\\circ}{n} = 360^\\circ \\iff (n-2)(k-2) = 4, yielding only triangles (n=3, k=6), squares (n=4, k=4), and hexagons (n=6, k=3).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Preface on Bees · Tessellation Invariants Summary"
+    },
+    "synagoge/book_05/prop_01_isoperimetric_polygons/el": {
+      "id": "synagoge/book_05/prop_01_isoperimetric_polygons/el",
+      "docname": "synagoge/book_05/prop_01_isoperimetric_polygons/el",
+      "type": "section",
+      "title": "Πρότασις α΄ · Τῶν ἰσοπεριμέτρων πολυγώνων μεῖζον τὸ πολυγωνιώτερον",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_01_isoperimetric_polygons/el.html",
+      "description": "4. α΄. Ἔστω δύο πολύγωνα ἰσόπλευρά τε καὶ ἰσογώνια τὰ ΑΒΓ ΔΕΖ, καὶ ἔστωσαν ἴσαι μὲν αὑτῶν αἱ περίμετροι, πολυγωνότερον δὲ τὸ ΔΕΖ· λέγω ὅτι τὸ ΔΕΖ μεῖζον τοῦ ΓΑΒ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/honeycomb_isoperimetry.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ α΄ & Η΄ κγ΄ — Ἰσοπερίμετρα πολύγωνα",
+      "labels": [
+        "sec-b5-el-isoperimetric-propositions"
+      ]
+    },
+    "synagoge/book_05/prop_01_isoperimetric_polygons/index": {
+      "id": "synagoge/book_05/prop_01_isoperimetric_polygons/index",
+      "docname": "synagoge/book_05/prop_01_isoperimetric_polygons/index",
+      "type": "section",
+      "title": "Proposition 1: Isoperimetric Regular Polygons",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_01_isoperimetric_polygons/",
+      "description": "4. 1. Let AB\\Gamma and \\Delta EZ be two equilateral and equiangular polygons, and let their perimeters be equal, and let \\Delta EZ have the greater number of angles; I say that \\Delta EZ is greater than \\Gamma AB.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/honeycomb_isoperimetry.svg",
+      "image_alt": "Synagoge Book V Proposition 1 & Book VIII Proposition 23 — Equal-Perimeter Polygons (P = 12) and Seven-Cell Honeycomb Rosette",
+      "labels": [
+        "sec-b5-en-isoperimetric-propositions"
+      ]
+    },
+    "synagoge/book_05/prop_01_isoperimetric_polygons/notes": {
+      "id": "synagoge/book_05/prop_01_isoperimetric_polygons/notes",
+      "docname": "synagoge/book_05/prop_01_isoperimetric_polygons/notes",
+      "type": "section",
+      "title": "Proposition 1 · Historical Commentary Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_01_isoperimetric_polygons/notes.html",
+      "description": "Pappus adapts Zenodorus, structuring Prop. 1 around equal-perimeter apothem comparison backed by the tangent-ratio lemma in his Lemmas on Spherics (cf. Elements VI, Synagoge VI).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/honeycomb_isoperimetry.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ α΄ & Η΄ κγ΄ — Ἰσοπερίμετρα πολύγωνα"
+    },
+    "synagoge/book_05/prop_01_isoperimetric_polygons/summary": {
+      "id": "synagoge/book_05/prop_01_isoperimetric_polygons/summary",
+      "docname": "synagoge/book_05/prop_01_isoperimetric_polygons/summary",
+      "type": "section",
+      "title": "Proposition 1 · Apothem Monotonicity Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_01_isoperimetric_polygons/summary.html",
+      "description": "a_n = \\frac{P}{2n \\tan(\\pi/n)} increases monotonically with n \\ge 3.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/honeycomb_isoperimetry.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ α΄ & Η΄ κγ΄ — Ἰσοπερίμετρα πολύγωνα"
+    },
+    "synagoge/book_05/prop_02_circle_exceeds_polygons/el": {
+      "id": "synagoge/book_05/prop_02_circle_exceeds_polygons/el",
+      "docname": "synagoge/book_05/prop_02_circle_exceeds_polygons/el",
+      "type": "section",
+      "title": "Πρότασις β΄ · Κύκλος παντὸς ἰσοπεριμέτρου πολυγώνου μείζων",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/el.html",
+      "description": "5. β΄. Ἔστω πάλιν τὸ πολύγωνον τὸ ΑΒΓ ἰσόπλευρόν τε καὶ ἰσογώνιον ἴσην ἔχον τὴν περίμετρον τῇ τοῦ ΔΕΖ κύκλου περιφερείᾳ· λέγω ὅτι μείζων ἐστὶν ὁ ΔΕΖ κύκλος τοῦ ΑΒΓ πολυγώνου.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/0170.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ β΄ — Κύκλος καὶ περιγεγραμμένον πολύγωνον"
+    },
+    "synagoge/book_05/prop_02_circle_exceeds_polygons/index": {
+      "id": "synagoge/book_05/prop_02_circle_exceeds_polygons/index",
+      "docname": "synagoge/book_05/prop_02_circle_exceeds_polygons/index",
+      "type": "section",
+      "title": "Proposition 2: Circle Exceeds Isoperimetric Regular Polygons",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/",
+      "description": "5. 2. Again, let AB\\Gamma be an equilateral and equiangular polygon having its perimeter equal to the circumference of circle \\Delta EZ; I say that circle \\Delta EZ is greater than polygon AB\\Gamma.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/0170.g1_300w_49085725.webp",
+      "image_alt": "Archival woodcut plate 0170.g1 — Circle and circumscribed regular polygon (Hultsch III, p. 1158 / Anonymi De Figuris)"
+    },
+    "synagoge/book_05/prop_02_circle_exceeds_polygons/notes": {
+      "id": "synagoge/book_05/prop_02_circle_exceeds_polygons/notes",
+      "docname": "synagoge/book_05/prop_02_circle_exceeds_polygons/notes",
+      "type": "section",
+      "title": "Proposition 2 · Archimedean Bounds Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/notes.html",
+      "description": "Pappus avoids trigonometric limits by combining Archimedes’s On the Sphere and Cylinder convexity inequality with Measurement of a Circle Prop. 1. The accompanying diagram 0170.g1 derives from Hultsch’s edition of the Anonymi De Figuris…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/0170.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ β΄ — Κύκλος καὶ περιγεγραμμένον πολύγωνον"
+    },
+    "synagoge/book_05/prop_02_circle_exceeds_polygons/summary": {
+      "id": "synagoge/book_05/prop_02_circle_exceeds_polygons/summary",
+      "docname": "synagoge/book_05/prop_02_circle_exceeds_polygons/summary",
+      "type": "section",
+      "title": "Proposition 2 · Circle Extremum Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/summary.html",
+      "description": "Since P_{\\text{circ}} > 2\\pi R, similar scaling to perimeter P yields apothem a_n < R, so \\frac{1}{2} P R > \\frac{1}{2} P a_n.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/0170.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ β΄ — Κύκλος καὶ περιγεγραμμένον πολύγωνον"
+    },
+    "synagoge/book_05/prop_03_sector_tangent_inequality/el": {
+      "id": "synagoge/book_05/prop_03_sector_tangent_inequality/el",
+      "docname": "synagoge/book_05/prop_03_sector_tangent_inequality/el",
+      "type": "section",
+      "title": "Πρότασις γ΄–δ΄ · Τὸ ἐμβαδὸν τοῦ κύκλου καὶ τὸ τριγώνου λῆμμα",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/el.html",
+      "description": "6. γ΄. Ὅτι μὲν οὖν τὸ ὑπὸ τῆς περιμέτρου τοῦ κύκλου καὶ τῆς ἐκ τοῦ κέντρου διπλάσιόν ἐστι τοῦ κύκλου",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/0249.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ γ΄ — Λόγος τομέων καὶ γωνιῶν"
+    },
+    "synagoge/book_05/prop_03_sector_tangent_inequality/index": {
+      "id": "synagoge/book_05/prop_03_sector_tangent_inequality/index",
+      "docname": "synagoge/book_05/prop_03_sector_tangent_inequality/index",
+      "type": "section",
+      "title": "Propositions 3–4: Area of the Circle & Triangle Construction Lemma",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/",
+      "description": "6. 3. Now that the rectangle contained by the circumference of the circle and its radius is double the circle",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/0249.g1_300w_c9fd0d6d.webp",
+      "image_alt": "Archival woodcut plate 0249.g1 — Book V Prop. 3 circular sector tangent inequality (Hultsch III, p. 1237)"
+    },
+    "synagoge/book_05/prop_03_sector_tangent_inequality/notes": {
+      "id": "synagoge/book_05/prop_03_sector_tangent_inequality/notes",
+      "docname": "synagoge/book_05/prop_03_sector_tangent_inequality/notes",
+      "type": "section",
+      "title": "Propositions 3–4 · Archimedean & Isoperimetric Lemmas Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/notes.html",
+      "description": "Pappus supplies a self-contained exhaustion proof of Archimedes’s Measurement of a Circle Prop. 1 in Chs. 6–8 (Hultsch I, pp. 312–316), then introduces the non-regular polygon cycle (Chs. 9–10, pp. 316–318). Plate 0249.g1 derives from…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/0249.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ γ΄ — Λόγος τομέων καὶ γωνιῶν"
+    },
+    "synagoge/book_05/prop_03_sector_tangent_inequality/summary": {
+      "id": "synagoge/book_05/prop_03_sector_tangent_inequality/summary",
+      "docname": "synagoge/book_05/prop_03_sector_tangent_inequality/summary",
+      "type": "section",
+      "title": "Propositions 3–4 · Circle Area & Triangle Lemma Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/summary.html",
+      "description": "Chs. 6–8 (Prop. 3): Exhaustion via inscribed and circumscribed polygons proves \\operatorname{Area}_{\\text{circle}} = \\frac{1}{2} C R independently of Archimedes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/0249.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ γ΄ — Λόγος τομέων καὶ γωνιῶν"
+    },
+    "synagoge/book_05/prop_04_isosceles_extremum/el": {
+      "id": "synagoge/book_05/prop_04_isosceles_extremum/el",
+      "docname": "synagoge/book_05/prop_04_isosceles_extremum/el",
+      "type": "section",
+      "title": "Πρότασις ε΄ · Τὸ ἰσοσκελὲς τρίγωνον μέγιστον ἐπὶ τῆς αὐτῆς βάσεως",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/el.html",
+      "description": "11. ε΄. Τῶν ἰσοπεριμέτρων τριγώνων καὶ τὴν αὐτὴν βάσιν ἐχόντων τὸ ἰσοσκελὲς μέγιστόν ἐστιν, καὶ ἀεὶ τὸ ἰσοσκελέστερον μεῖζον.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/0157.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ δ΄ — Τὸ ἰσοσκελὲς τρίγωνον μέγιστον"
+    },
+    "synagoge/book_05/prop_04_isosceles_extremum/index": {
+      "id": "synagoge/book_05/prop_04_isosceles_extremum/index",
+      "docname": "synagoge/book_05/prop_04_isosceles_extremum/index",
+      "type": "section",
+      "title": "Proposition 4: Isosceles Triangle Area Extremum",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/",
+      "description": "11. 5. Among isoperimetric triangles having the same base, the isosceles triangle is greatest, and the more isosceles is always greater.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/0157.g1_300w_bce56e6f.webp",
+      "image_alt": "Archival woodcut plate 0157.g1 — Isosceles vs scalene triangle of equal perimeter on base AG (Hultsch III, p. 1145 / Anonymi)"
+    },
+    "synagoge/book_05/prop_04_isosceles_extremum/notes": {
+      "id": "synagoge/book_05/prop_04_isosceles_extremum/notes",
+      "docname": "synagoge/book_05/prop_04_isosceles_extremum/notes",
+      "type": "section",
+      "title": "Proposition 4 · Variational & Ellipse Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/notes.html",
+      "description": "Plate 0157.g1 comes from Hultsch’s edition of Anonymi De Figuris Isoperimetris (Vol. III, p. 1145), illustrating Zenodorus and Pappus’s triangle symmetrization argument (Ch. 11, Hultsch I pp. 318–322) that underpins equilateralization and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/0157.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ δ΄ — Τὸ ἰσοσκελὲς τρίγωνον μέγιστον"
+    },
+    "synagoge/book_05/prop_04_isosceles_extremum/summary": {
+      "id": "synagoge/book_05/prop_04_isosceles_extremum/summary",
+      "docname": "synagoge/book_05/prop_04_isosceles_extremum/summary",
+      "type": "section",
+      "title": "Proposition 4 · Triangle Symmetrization Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/summary.html",
+      "description": "Fixed base |B\\Gamma| = c, fixed side sum |BA| + |A\\Gamma| = s: the vertex locus is an ellipse with foci B, \\Gamma, whose maximum altitude occurs uniquely on the perpendicular bisector (|BA| = |A\\Gamma| = s/2), with area monotonic in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/0157.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ δ΄ — Τὸ ἰσοσκελὲς τρίγωνον μέγιστον"
+    },
+    "synagoge/book_05/prop_06_equilateral_extremum/el": {
+      "id": "synagoge/book_05/prop_06_equilateral_extremum/el",
+      "docname": "synagoge/book_05/prop_06_equilateral_extremum/el",
+      "type": "section",
+      "title": "Πρότασις ϛ΄–ζ΄ · Ὅμοια ὀρθογώνια καὶ ἰσοσκελῆ τρίγωνα",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/el.html",
+      "description": "12. ϛ΄. Πάλιν ἔστω δύο τρίγωνα ὀρθογώνια ὅμοια τὰ ΑΒΓ ΔΕΖ ἴσας ἔχοντα τὰς Γ Ζ γωνίας· λέγω ὅτι τὸ ἀπὸ ΑΓ ΔΖ ὡς μιᾶς ἴσον ἐστὶ τῷ τε ἀπὸ ΒΓ ΕΖ ὡς μιᾶς καὶ τῷ ἀπὸ ΑΒ ΔΕ ὡς μιᾶς.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/0154.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ ϛ΄ — Ἰσόπλευρον πολύγωνον"
+    },
+    "synagoge/book_05/prop_06_equilateral_extremum/index": {
+      "id": "synagoge/book_05/prop_06_equilateral_extremum/index",
+      "docname": "synagoge/book_05/prop_06_equilateral_extremum/index",
+      "type": "section",
+      "title": "Propositions 6–7: Similar Right & Isosceles Triangle Sums",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/",
+      "description": "12. 6. Again, let AB\\Gamma and \\Delta EZ be two similar right-angled triangles having angles \\Gamma and Z equal; I say that the square on A\\Gamma and \\Delta Z as one line equals both the square on B\\Gamma and EZ as one line and the square…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/0154.g1_300w_b68a5d41.webp",
+      "image_alt": "Archival woodcut plate 0154.g1 — Equal-perimeter regular vs non-regular polygon comparison (Hultsch III, p. 1142 / Anonymi)"
+    },
+    "synagoge/book_05/prop_06_equilateral_extremum/notes": {
+      "id": "synagoge/book_05/prop_06_equilateral_extremum/notes",
+      "docname": "synagoge/book_05/prop_06_equilateral_extremum/notes",
+      "type": "section",
+      "title": "Propositions 6–7 · Commentary Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/notes.html",
+      "description": "Chs. 12–14 (Hultsch I, pp. 322–328) prove the two-triangle similarity extremum required for Ch. 19 (Prop. 10), while archival plate 0154.g1 (Hultsch III, p. 1142) illustrates Zenodorus’s reduction to regular polygons.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/0154.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ ϛ΄ — Ἰσόπλευρον πολύγωνον"
+    },
+    "synagoge/book_05/prop_06_equilateral_extremum/summary": {
+      "id": "synagoge/book_05/prop_06_equilateral_extremum/summary",
+      "docname": "synagoge/book_05/prop_06_equilateral_extremum/summary",
+      "type": "section",
+      "title": "Propositions 6–7 · Similar Triangles & Area Sum Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/summary.html",
+      "description": "Ch. 12 (Prop. 6): For similar right triangles (a_1, b_1, c_1) and (a_2, b_2, c_2), (c_1 + c_2)^2 = (a_1 + a_2)^2 + (b_1 + b_2)^2.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/0154.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ ϛ΄ — Ἰσόπλευρον πολύγωνον"
+    },
+    "synagoge/book_05/prop_10_equiangular_extremum/el": {
+      "id": "synagoge/book_05/prop_10_equiangular_extremum/el",
+      "docname": "synagoge/book_05/prop_10_equiangular_extremum/el",
+      "type": "section",
+      "title": "Πρότασις η΄–ι΄ · Τὸ ἰσόπλευρον καὶ ἰσογώνιον πολύγωνον μέγιστον",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/el.html",
+      "description": "15. η΄. Ἔστω ἐπὶ ἀνίσων βάσεων τῶν ΑΒ ΓΔ ἰσοσκελῆ τρίγωνα τὰ ΑΕΒ ΓΔΖ, καὶ ἡ μὲν ΑΕ τῇ ΓΖ ἴση ἔστω, ἡ δὲ ΑΒ τῆς ΔΓ μείζων (ἀνόμοια ἄρα τὰ τρίγωνα)· δεῖ δὴ ἐπὶ τῶν ΑΒ ΓΔ ὅμοια ἰσοσκελῆ τρίγωνα συστήσασθαι, ὥστε τὰς δ΄ πλευρὰς αὐτῶν ἅμα ἴσας…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/0250.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ ι΄ — Τὸ ἰσογώνιον πεντάγωνον"
+    },
+    "synagoge/book_05/prop_10_equiangular_extremum/index": {
+      "id": "synagoge/book_05/prop_10_equiangular_extremum/index",
+      "docname": "synagoge/book_05/prop_10_equiangular_extremum/index",
+      "type": "section",
+      "title": "Propositions 8–10: Equilateral & Equiangular Polygon Extremum",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/",
+      "description": "15. 8. Let AEB and \\Gamma\\Delta Z be isosceles triangles upon unequal bases AB and \\Gamma\\Delta, let AE equal \\Gamma Z, and let AB be greater than \\Delta\\Gamma (so the triangles are dissimilar); it is required to construct upon AB and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/0250.g1_300w_8210ed10.webp",
+      "image_alt": "Archival woodcut plate 0250.g1 — Equiangular pentagon extremum diagram (Hultsch III, p. 1238)"
+    },
+    "synagoge/book_05/prop_10_equiangular_extremum/notes": {
+      "id": "synagoge/book_05/prop_10_equiangular_extremum/notes",
+      "docname": "synagoge/book_05/prop_10_equiangular_extremum/notes",
+      "type": "section",
+      "title": "Propositions 8–10 · Extremal Synthesis Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/notes.html",
+      "description": "Having closed the planar polygon hierarchy in Chs. 18–19 (Hultsch I, pp. 332–334), Pappus notes the bracketed scholium (Ch. 16) and short lacuna (Ch. 17) before turning to circular segments (Ch. 20) and later to solids (pp. 352–473).…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/0250.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ ι΄ — Τὸ ἰσογώνιον πεντάγωνον"
+    },
+    "synagoge/book_05/prop_10_equiangular_extremum/summary": {
+      "id": "synagoge/book_05/prop_10_equiangular_extremum/summary",
+      "docname": "synagoge/book_05/prop_10_equiangular_extremum/summary",
+      "type": "section",
+      "title": "Propositions 8–10 · Equiangularity Closure Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/summary.html",
+      "description": "By Ch. 18 (Prop. 9), any maximal n-gon must be equilateral; by Ch. 15 (Prop. 8) and Ch. 19 (Prop. 10), any maximal equilateral n-gon must be equiangular (illustrated on pentagon \\alpha\\beta\\gamma\\delta\\varepsilon in plate 0250.g1), whence…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/0250.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ε΄ ι΄ — Τὸ ἰσογώνιον πεντάγωνον"
+    },
+    "synagoge/book_05/summary": {
+      "id": "synagoge/book_05/summary",
+      "docname": "synagoge/book_05/summary",
+      "type": "section",
+      "title": "Book V · Analytical Summary & Invariant Audit",
+      "url": "https://geometor.github.io/pappus/synagoge/book_05/summary.html",
+      "description": "At any planar vertex where regular n-gons meet, the interior angle \\theta_n = \\frac{n-2}{n} \\times 180^\\circ divides 360^\\circ evenly into an integer k:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Book V · Analytical Summary & Invariant Audit",
+      "labels": [
+        "synagoge-b5-summary"
+      ]
+    },
+    "synagoge/book_07/index": {
+      "id": "synagoge/book_07/index",
+      "docname": "synagoge/book_07/index",
+      "type": "section",
+      "title": "Book VII · The Treasury of Analysis & Projective Lemmas",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/",
+      "subtitle": "Pappus of Alexandria · Synagoge VII (ed. Hultsch II, pp. 634–894; App. IV, pp. 1257–1276)",
+      "description": "Pappus’s masterwork on the Hellenistic Treasury of Analysis: Analysis vs. Synthesis, the 33-book canon, three- and four-line loci, Pappus–Guldinus centroid rule, cross-ratio invariance (VII.129), harmonic conjugates (VII.131), and hexagon…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/0271.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ — Λόγοι εὐθειῶν",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "year_sort": 340,
+        "year_display": "c. 340 CE"
+      },
+      "labels": [
+        "synagoge-b7-en"
+      ]
+    },
+    "synagoge/book_07/notes": {
+      "id": "synagoge/book_07/notes",
+      "docname": "synagoge/book_07/notes",
+      "type": "section",
+      "title": "Book VII · Philological & Mathematical Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/notes.html",
+      "description": "Of all the lost works of antiquity, Euclid’s three books of Porisms (Πορίσματα) have stimulated the greatest mathematical detective work (Fermat, Halley, Simson, Chasles). Book VII of the Synagoge is our primary surviving source…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Book VII · Philological & Mathematical Notes",
+      "labels": [
+        "synagoge-b7-notes"
+      ]
+    },
+    "synagoge/book_07/pappus_guldinus_centroid/el": {
+      "id": "synagoge/book_07/pappus_guldinus_centroid/el",
+      "docname": "synagoge/book_07/pappus_guldinus_centroid/el",
+      "type": "section",
+      "title": "Τὸ κεντροβαρικὸν θεώρημα (Πάππου–Γουλδίνου)",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/el.html",
+      "description": "βλέποντες ἥκιστα ἐπαίρονται, καθάπερ οἱ πάλαι καὶ τῶν κρείττονα γραψάντων ἕκαστοι· ἐγὼ δὲ καὶ πρὸς ἀρχαῖς τῶν μαθημάτων καὶ τῆς ὑπὸ φύσεως προκειμένης ζητημάτων ὕλης κινουμένους ὁρῶν ἅπαντας, αἰδούμενος ἐγὼ δείξας γε πολλῷ κρείσσονα καὶ…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/0271.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ — Λόγοι εὐθειῶν",
+      "labels": [
+        "sec-b7-el-guldin"
+      ]
+    },
+    "synagoge/book_07/pappus_guldinus_centroid/index": {
+      "id": "synagoge/book_07/pappus_guldinus_centroid/index",
+      "docname": "synagoge/book_07/pappus_guldinus_centroid/index",
+      "type": "section",
+      "title": "Pappus–Guldinus Centroid Theorem for Solids of Revolution",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/",
+      "description": "Universal centroid theorem computing the volume and surface area of solids of revolution from compound ratios of revolving areas and centroid path lengths.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/0271.g1_300w_fd233aa7.webp",
+      "image_alt": "Archival woodcut plate 0271.g1 — Linear segment ratio diagram (Hultsch III, p. 1259)",
+      "labels": [
+        "sec-b7-en-locus-guldin"
+      ]
+    },
+    "synagoge/book_07/pappus_guldinus_centroid/notes": {
+      "id": "synagoge/book_07/pappus_guldinus_centroid/notes",
+      "docname": "synagoge/book_07/pappus_guldinus_centroid/notes",
+      "type": "section",
+      "title": "Pappus–Guldinus Centroid Theorem · Authenticity Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/notes.html",
+      "description": "Paul Guldin published this theorem in Centrobaryca (1640). Although early critics questioned whether the sentence was a late scholium in Commandino’s 1588 translation (and Hultsch bracketed Chs. 41–42 in Hultsch II, pp. 680–682, folios…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/0271.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ — Λόγοι εὐθειῶν"
+    },
+    "synagoge/book_07/pappus_guldinus_centroid/summary": {
+      "id": "synagoge/book_07/pappus_guldinus_centroid/summary",
+      "docname": "synagoge/book_07/pappus_guldinus_centroid/summary",
+      "type": "section",
+      "title": "Pappus–Guldinus Centroid Theorem · Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/summary.html",
+      "description": "Complete revolution (2\\pi): V = 2\\pi \\bar{r} A, S = 2\\pi \\bar{r} L, expressed in Pappus’s Greek as the ratio compounded of the revolving figures and the straight lines drawn similarly to the axes from their centers of gravity.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/0271.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ — Λόγοι εὐθειῶν"
+    },
+    "synagoge/book_07/preface_analysis/el": {
+      "id": "synagoge/book_07/preface_analysis/el",
+      "docname": "synagoge/book_07/preface_analysis/el",
+      "type": "section",
+      "title": "Προοίμιον πρὸς Ἑρμόδωρον · Ἀνάλυσις καὶ Σύνθεσις",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/preface_analysis/el.html",
+      "description": "ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ζ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Προοίμιον πρὸς Ἑρμόδωρον · Ἀνάλυσις καὶ Σύνθεσις",
+      "labels": [
+        "sec-b7-el-analysis-synthesis"
+      ]
+    },
+    "synagoge/book_07/preface_analysis/index": {
+      "id": "synagoge/book_07/preface_analysis/index",
+      "docname": "synagoge/book_07/preface_analysis/index",
+      "type": "section",
+      "title": "Preface to Hermodorus: Analysis, Synthesis, and the Thirty-Three Books",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/preface_analysis/",
+      "description": "Pappus’s masterly definition of mathematical analysis and synthesis and the complete curriculum of the 33 books comprising the ancient Hellenistic Treasury of Analysis.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Preface to Hermodorus: Analysis, Synthesis, and the Thirty-Three Books",
+      "labels": [
+        "sec-b7-en-analysis-synthesis"
+      ]
+    },
+    "synagoge/book_07/preface_analysis/notes": {
+      "id": "synagoge/book_07/preface_analysis/notes",
+      "docname": "synagoge/book_07/preface_analysis/notes",
+      "type": "section",
+      "title": "Preface to Hermodorus · Historical & Canon Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/preface_analysis/notes.html",
+      "description": "Book VII is dedicated to Pappus’s son (or pupil) Hermodorus (Hultsch II, pp. 634–636, folios hultsch_1877_vol2:0179 and hultsch_1877_vol2:0181). Of the 33 books cataloged by Pappus, only Euclid’s Data and Apollonius’s Conics (Books I–IV…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Preface to Hermodorus · Historical & Canon Notes"
+    },
+    "synagoge/book_07/preface_analysis/summary": {
+      "id": "synagoge/book_07/preface_analysis/summary",
+      "docname": "synagoge/book_07/preface_analysis/summary",
+      "type": "section",
+      "title": "Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/preface_analysis/summary.html",
+      "description": "Analysis (ἀνάλυσις): Heuristic backward resolution from target to known truths (divided into theoretical and problematic branches).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary"
+    },
+    "synagoge/book_07/prop_129_cross_ratio/el": {
+      "id": "synagoge/book_07/prop_129_cross_ratio/el",
+      "docname": "synagoge/book_07/prop_129_cross_ratio/el",
+      "type": "section",
+      "title": "Πρότασις ρκθ΄ · Ἀναλλοίωτον τοῦ διπλοῦ λόγου",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/el.html",
+      "description": "196. γ΄. Εἰς τρεῖς εὐθείας τὰς ΑΒ ΓΑ ΔΑ διήχθωσαν δύο εὐθεῖαι αἱ ΘΕ ΘΔ· ὅτι ἐστὶν ὡς τὸ ὑπὸ ΘΕ ΗΖ πρὸς τὸ ὑπὸ ΘΗ ΖΕ, οὕτως τὸ ὑπὸ ΘΒ ΔΓ πρὸς τὸ ὑπὸ ΘΔ ΒΓ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/0278.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ ρκθ΄ — Διπλοῦς λόγος"
+    },
+    "synagoge/book_07/prop_129_cross_ratio/index": {
+      "id": "synagoge/book_07/prop_129_cross_ratio/index",
+      "docname": "synagoge/book_07/prop_129_cross_ratio/index",
+      "type": "section",
+      "title": "Proposition 129: Cross-Ratio Invariance Across Central Projection",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/",
+      "description": "196 (Lemma III, Prop. 129). Into three straight lines AB, \\Gamma A, \\Delta A let two straight lines \\Theta E, \\Theta\\Delta be drawn across; to show that as the rectangle contained by \\Theta E, HZ is to that contained by \\Theta H, ZE, so…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/0276.g1_300w_7a35088d.webp",
+      "image_alt": "Archival woodcut plate 0276.g1 — Concurrent ray pencil and transversal (Hultsch III, p. 1264)",
+      "labels": [
+        "sec-b7-en-cross-ratio"
+      ]
+    },
+    "synagoge/book_07/prop_129_cross_ratio/notes": {
+      "id": "synagoge/book_07/prop_129_cross_ratio/notes",
+      "docname": "synagoge/book_07/prop_129_cross_ratio/notes",
+      "type": "section",
+      "title": "Proposition 129 · Cross-Ratio History Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/notes.html",
+      "description": "Proposition 129 (Hultsch Chs. 196–197, Hultsch II, pp. 870–872, Greek folios hultsch_1877_vol2:0416 and 0418) is Lemma III of the 38 lemmas Pappus provided for Euclid’s Porisms. Pappus supplies two proofs: a first demonstration (Ch. 196)…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/0278.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ ρκθ΄ — Διπλοῦς λόγος"
+    },
+    "synagoge/book_07/prop_129_cross_ratio/summary": {
+      "id": "synagoge/book_07/prop_129_cross_ratio/summary",
+      "docname": "synagoge/book_07/prop_129_cross_ratio/summary",
+      "type": "section",
+      "title": "Proposition 129 · Cross-Ratio Invariance Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/summary.html",
+      "description": "Under any central projection from apex O mapping collinear points A, B, C, D onto A', B', C', D', \\operatorname{CR}(A, B; C, D) = \\operatorname{CR}(A', B'; C', D'), verified identically in geometor.pappus.cross_ratio() and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/0278.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ ρκθ΄ — Διπλοῦς λόγος"
+    },
+    "synagoge/book_07/prop_131_harmonic/el": {
+      "id": "synagoge/book_07/prop_131_harmonic/el",
+      "docname": "synagoge/book_07/prop_131_harmonic/el",
+      "type": "section",
+      "title": "Πρότασις ρλα΄ · Ἁρμονικὴ τομὴ ἐπὶ τετραπλεύρου",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_131_harmonic/el.html",
+      "description": "199. ε΄. Ἐὰν ᾖ καταγραφὴ ἡ ΑΒΓΔΕΖΗΘ, γίνεται ὡς ἡ ΑΔ πρὸς τὴν ΔΓ, οὕτως ἡ ΑΒ πρὸς τὴν ΒΓ. ἔστω οὖν ὡς ἡ ΑΔ πρὸς τὴν ΔΓ, οὕτως ἡ ΑΒ πρὸς τὴν ΒΓ· ὅτι εὐθεῖά ἐστιν ἡ διὰ τῶν Α Η Θ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/prop_131_harmonic/0281.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ ρλα΄ — Εὐθεῖαι ἁρμονικῶς τεμνόμεναι"
+    },
+    "synagoge/book_07/prop_131_harmonic/index": {
+      "id": "synagoge/book_07/prop_131_harmonic/index",
+      "docname": "synagoge/book_07/prop_131_harmonic/index",
+      "type": "section",
+      "title": "Proposition 131: Complete-Quadrilateral Harmonic Conjugates",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_131_harmonic/",
+      "description": "199 (Lemma V, Prop. 131). If AB\\Gamma\\Delta EZH\\Theta be the figure, it comes to be as A\\Delta to \\Delta\\Gamma, so AB to B\\Gamma. Let it be, then, as A\\Delta is to \\Delta\\Gamma, so AB is to B\\Gamma; to show that the line through A, H…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_harmonics.svg",
+      "image_alt": "Synagoge Book VII Proposition 131 — Emergent Harmonic Ranges in the Pappus Configuration"
+    },
+    "synagoge/book_07/prop_131_harmonic/notes": {
+      "id": "synagoge/book_07/prop_131_harmonic/notes",
+      "docname": "synagoge/book_07/prop_131_harmonic/notes",
+      "type": "section",
+      "title": "Proposition 131 · Non-Metric Projective Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_131_harmonic/notes.html",
+      "description": "Pappus VII.131 (Hultsch Ch. 199, Hultsch II, pp. 874–876, Greek folios hultsch_1877_vol2:0420 and 0422) is Lemma V to Euclid’s Porisms and the earliest recorded proof that the harmonic division A\\Delta : \\Delta\\Gamma = AB : B\\Gamma on a…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/prop_131_harmonic/0281.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ ρλα΄ — Εὐθεῖαι ἁρμονικῶς τεμνόμεναι"
+    },
+    "synagoge/book_07/prop_131_harmonic/summary": {
+      "id": "synagoge/book_07/prop_131_harmonic/summary",
+      "docname": "synagoge/book_07/prop_131_harmonic/summary",
+      "type": "section",
+      "title": "Proposition 131 · Harmonic Conjugates Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_131_harmonic/summary.html",
+      "description": "In Pappus’s Ch. 199 (\\operatorname{Prop. 131}), the harmonic hypothesis A\\Delta : \\Delta\\Gamma = AB : B\\Gamma forces collinearity of the transversal AH\\Theta across the complete quadrilateral.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/harmonic_fourth.svg",
+      "image_alt": "Complete Quadrilateral Straightedge Construction of Fourth Harmonic Conjugate D (Synagoge VII.131)"
+    },
+    "synagoge/book_07/prop_138_parallel_hexagon/el": {
+      "id": "synagoge/book_07/prop_138_parallel_hexagon/el",
+      "docname": "synagoge/book_07/prop_138_parallel_hexagon/el",
+      "type": "section",
+      "title": "Πρότασις ρλη΄ · Παράλληλοι εὐθεῖαι",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_138_parallel_hexagon/el.html",
+      "description": "206. ιβ΄. Ἀποδεδειγμένων νῦν τούτων ἔσται δεῖξαι ὅτι, ἐὰν παράλληλοι ὦσιν αἱ ΑΒ ΓΔ, καὶ εἰς αὐτὰς ἐμπίπτωσιν εὐθεῖαί τινες αἱ ΑΔ ΑΖ ΒΓ ΒΖ, καὶ ἐπιζευχθῶσιν αἱ ΕΔ ΕΓ, [ὅτι] γίνεται εὐθεῖα ἡ διὰ τῶν Η Μ Κ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_parallel_steiner.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ ρλη΄ — Παράλληλοι εὐθεῖαι καὶ σημεῖον Στάινερ S+"
+    },
+    "synagoge/book_07/prop_138_parallel_hexagon/index": {
+      "id": "synagoge/book_07/prop_138_parallel_hexagon/index",
+      "docname": "synagoge/book_07/prop_138_parallel_hexagon/index",
+      "type": "section",
+      "title": "Proposition 138: Pappus Hexagon on Parallel Carriers",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_138_parallel_hexagon/",
+      "description": "206 (Lemma XII, Prop. 138). Now that these things have been demonstrated, it will be possible to show that if AB, \\Gamma\\Delta be parallel, and certain straight lines A\\Delta, AZ, B\\Gamma, BZ fall upon them, and E\\Delta, E\\Gamma be…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_parallel_steiner.svg",
+      "image_alt": "Synagoge Book VII Proposition 138 — Parallel Carriers and Even Steiner Point S+ = (90/73, 38/73)"
+    },
+    "synagoge/book_07/prop_138_parallel_hexagon/notes": {
+      "id": "synagoge/book_07/prop_138_parallel_hexagon/notes",
+      "docname": "synagoge/book_07/prop_138_parallel_hexagon/notes",
+      "type": "section",
+      "title": "Proposition 138 · Affine Limit & Hessenberg Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_138_parallel_hexagon/notes.html",
+      "description": "Prop. 138 (Hultsch Ch. 206, Hultsch II, p. 884, Greek folio hultsch_1877_vol2:0430; Lemma XII to Euclid’s Porisms) represents the affine limit (\\ell_\\infty) of Prop. 139, standing at the center of Gerhard Hessenberg’s 1905 proof that…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_parallel_steiner.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ ρλη΄ — Παράλληλοι εὐθεῖαι καὶ σημεῖον Στάινερ S+"
+    },
+    "synagoge/book_07/prop_138_parallel_hexagon/summary": {
+      "id": "synagoge/book_07/prop_138_parallel_hexagon/summary",
+      "docname": "synagoge/book_07/prop_138_parallel_hexagon/summary",
+      "type": "section",
+      "title": "Proposition 138 · Parallel Hexagon Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_138_parallel_hexagon/summary.html",
+      "description": "When carriers a \\parallel b (AB \\parallel \\Gamma\\Delta in Ch. 206), their intersection O lies at infinity (O \\to \\infty).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_parallel_steiner.svg",
+      "image_alt": "Synagoge Book VII Proposition 138 — Parallel Carriers and Even Steiner Point S+ = (90/73, 38/73)"
+    },
+    "synagoge/book_07/prop_139_intersecting_hexagon/el": {
+      "id": "synagoge/book_07/prop_139_intersecting_hexagon/el",
+      "docname": "synagoge/book_07/prop_139_intersecting_hexagon/el",
+      "type": "section",
+      "title": "Πρότασις ρλθ΄ · Συμπίπτουσαι εὐθεῖαι",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_139_intersecting_hexagon/el.html",
+      "description": "207. ιγ΄. Ἀλλὰ δὴ μὴ ἔστωσαν αἱ ΑΒ ΓΔ παράλληλοι, ἀλλὰ συμπιπτέτωσαν κατὰ τὸ Ν· ὅτι πάλιν εὐθεῖά ἐστιν ἡ διὰ τῶν Η Μ Κ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_hexagon.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ ρλθ΄ — Τὸ τῆς εὐθυγραμμίας θεώρημα ἐπὶ δύο τεμνουσῶν εὐθειῶν",
+      "labels": [
+        "sec-b7-el-hexagon-theorems"
+      ]
+    },
+    "synagoge/book_07/prop_139_intersecting_hexagon/index": {
+      "id": "synagoge/book_07/prop_139_intersecting_hexagon/index",
+      "docname": "synagoge/book_07/prop_139_intersecting_hexagon/index",
+      "type": "section",
+      "title": "Proposition 139: Pappus’s General Hexagon Collinearity Theorem",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_139_intersecting_hexagon/",
+      "description": "207 (Lemma XIII, Prop. 139). But let AB, \\Gamma\\Delta not be parallel, and let them meet at N; to show again that the line through H, M, K is straight.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_hexagon.svg",
+      "image_alt": "Synagoge Book VII Proposition 139 — Pappus's General Intersecting-Carrier Hexagon Theorem",
+      "labels": [
+        "sec-b7-en-hexagon-theorems"
+      ]
+    },
+    "synagoge/book_07/prop_139_intersecting_hexagon/notes": {
+      "id": "synagoge/book_07/prop_139_intersecting_hexagon/notes",
+      "docname": "synagoge/book_07/prop_139_intersecting_hexagon/notes",
+      "type": "section",
+      "title": "Proposition 139 · Pascal & Hilbert Commutativity Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_139_intersecting_hexagon/notes.html",
+      "description": "In his 1640 broadside Essay pour les coniques, Blaise Pascal generalized Pappus’s two-line pair to any smooth conic (Hexagrammum Mysticum).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_hexagon.svg",
+      "image_alt": "Πάππου Συναγωγῆς Ζ΄ ρλθ΄ — Τὸ τῆς εὐθυγραμμίας θεώρημα ἐπὶ δύο τεμνουσῶν εὐθειῶν"
+    },
+    "synagoge/book_07/prop_139_intersecting_hexagon/summary": {
+      "id": "synagoge/book_07/prop_139_intersecting_hexagon/summary",
+      "docname": "synagoge/book_07/prop_139_intersecting_hexagon/summary",
+      "type": "section",
+      "title": "Proposition 139 · Intersecting Carriers Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/prop_139_intersecting_hexagon/summary.html",
+      "description": "In Pappus’s Ch. 207 (AB, \\Gamma\\Delta meeting at N), applying Lemma III (Prop. 129) from \\Gamma and from \\Delta equates the compound rectangle ratios along \\Gamma M\\Lambda and \\Delta M\\Theta, reducing collinearity of H, M, K to Lemma X.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_hexagon.svg",
+      "image_alt": "Synagoge Book VII Proposition 139 — Pappus's General Intersecting-Carrier Hexagon Theorem"
+    },
+    "synagoge/book_07/summary": {
+      "id": "synagoge/book_07/summary",
+      "docname": "synagoge/book_07/summary",
+      "type": "section",
+      "title": "Book VII · Analytical Summary & Invariant Audit",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/summary.html",
+      "description": "Analysis (ἀνάπαλιν λύσις): Assumes the sought proposition or construction as already accomplished, tracing implications backward until arriving at an admitted first principle, axiom, or known theorem (theoretical vs. problematic analysis).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Book VII · Analytical Summary & Invariant Audit",
+      "labels": [
+        "synagoge-b7-summary"
+      ]
+    },
+    "synagoge/book_07/three_four_line_locus/el": {
+      "id": "synagoge/book_07/three_four_line_locus/el",
+      "docname": "synagoge/book_07/three_four_line_locus/el",
+      "type": "section",
+      "title": "Ὁ ἐπὶ τρεῖς, τέσσαρας καὶ πλείους γραμμὰς τόπος",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/three_four_line_locus/el.html",
+      "description": "33. Ἀπολλώνιος μὲν ταῦτα. ὃν δέ φησιν ἐν τῷ τρίτῳ τόπον ἐπὶ γ΄ καὶ δ΄ γραμμὰς μὴ τετελειῶσθαι ὑπὸ Εὐκλείδου, οὐδʼ ἂν αὐτὸς ἠδυνήθη οὐδʼ ἄλλος οὐδείς [ἀλλʼ οὐδὲ μικρόν τι προσθεῖναι τοῖς ὑπὸ Εὐκλείδου γραφεῖσιν] διά γε μόνων τῶν…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Ὁ ἐπὶ τρεῖς, τέσσαρας καὶ πλείους γραμμὰς τόπος"
+    },
+    "synagoge/book_07/three_four_line_locus/index": {
+      "id": "synagoge/book_07/three_four_line_locus/index",
+      "docname": "synagoge/book_07/three_four_line_locus/index",
+      "type": "section",
+      "title": "The Three-, Four-, and Multi-Line Locus Problem",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/three_four_line_locus/",
+      "description": "Pappus’s exposition of the three-, four-, and n-line locus problem via compound ratios that launched René Descartes’s analytic geometry in 1637.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "The Three-, Four-, and Multi-Line Locus Problem"
+    },
+    "synagoge/book_07/three_four_line_locus/notes": {
+      "id": "synagoge/book_07/three_four_line_locus/notes",
+      "docname": "synagoge/book_07/three_four_line_locus/notes",
+      "type": "section",
+      "title": "Multi-Line Locus · Historical Notes on Descartes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/three_four_line_locus/notes.html",
+      "description": "In Book I of La Géométrie (1637), René Descartes took Pappus’s statement of the n-line locus problem (read through Commandino’s 1588 Latin edition) as the benchmark test for his coordinate method, showing that the n-line locus defines…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Multi-Line Locus · Historical Notes on Descartes"
+    },
+    "synagoge/book_07/three_four_line_locus/summary": {
+      "id": "synagoge/book_07/three_four_line_locus/summary",
+      "docname": "synagoge/book_07/three_four_line_locus/summary",
+      "type": "section",
+      "title": "Three- and Multi-Line Locus · Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_07/three_four_line_locus/summary.html",
+      "description": "3-Line Locus: d_1 \\cdot d_2 = k \\cdot d_3^2 (conic section).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Three- and Multi-Line Locus · Summary"
+    },
+    "synagoge/book_08/center_of_gravity/el": {
+      "id": "synagoge/book_08/center_of_gravity/el",
+      "docname": "synagoge/book_08/center_of_gravity/el",
+      "type": "section",
+      "title": "Ὅρος κέντρου βάρους καὶ Πρότασις α΄",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/el.html",
+      "description": "5. Τί μὲν οὖν ἐστιν τὸ βαρὺ καὶ τὸ κοῦφον, καὶ τίς αἰτία τῆς ἄνω καὶ κάτω τοῖς σώμασι φορᾶς, καὶ αὐτό γε τὸ ἄνω καὶ κάτω τίνος ἐννοίας ἔχεται καὶ τίσιν ἀφώρισται πέρασιν, οὐδὲν δεῖ λέγεσθαι παρ᾽ ἡμῶν τὸ νῦν, ἐπειδὴ περὶ τούτων ἐν τοῖς…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/0045.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ α΄ — Κέντρον βάρους τριγώνου",
+      "labels": [
+        "sec-b8-el-inclined-baroulkos"
+      ]
+    },
+    "synagoge/book_08/center_of_gravity/index": {
+      "id": "synagoge/book_08/center_of_gravity/index",
+      "docname": "synagoge/book_08/center_of_gravity/index",
+      "type": "section",
+      "title": "Center of Gravity and Proposition 1: Triangle Medians",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/",
+      "description": "Pappus’s purely geometric suspension definition of the center of gravity (Ch. 5) and Proposition 1 proving centroid properties via triangle medians.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/0045.g1_300w_3e493b10.webp",
+      "image_alt": "Archival woodcut plate 0045.g1 — Triangle medians and center of gravity diagram (Hultsch III, p. 1036)",
+      "labels": [
+        "sec-b8-en-inclined-baroulkos"
+      ]
+    },
+    "synagoge/book_08/center_of_gravity/notes": {
+      "id": "synagoge/book_08/center_of_gravity/notes",
+      "docname": "synagoge/book_08/center_of_gravity/notes",
+      "type": "section",
+      "title": "Center of Gravity & Prop. 1 · Archimedean Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/notes.html",
+      "description": "Unlike Archimedes’s Plane Equilibria I, which takes centers of gravity axiomatically as postulates, Pappus supplies an explicit operational definition of center of gravity (Ch. 5) preserved only here in Synagoge VIII.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/0045.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ α΄ — Κέντρον βάρους τριγώνου"
+    },
+    "synagoge/book_08/center_of_gravity/summary": {
+      "id": "synagoge/book_08/center_of_gravity/summary",
+      "docname": "synagoge/book_08/center_of_gravity/summary",
+      "type": "section",
+      "title": "Center of Gravity & Prop. 1 · Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/summary.html",
+      "description": "Definition: Suspension point such that the body remains at rest in every rotational orientation without tilting.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/0045.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ α΄ — Κέντρον βάρους τριγώνου"
+    },
+    "synagoge/book_08/heni_diastemati/el": {
+      "id": "synagoge/book_08/heni_diastemati/el",
+      "docname": "synagoge/book_08/heni_diastemati/el",
+      "type": "section",
+      "title": "Προβλήματα ὀργανικὰ καὶ τὰ ἑνὶ διαστήματι γραφόμενα",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/el.html",
+      "description": "Πρόβλημα ὀργανικὸν ἐπὶ κυλίνδρου.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/0087.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ ιδ΄ — Κωνικὴ τομὴ διὰ πέντε σημείων"
+    },
+    "synagoge/book_08/heni_diastemati/index": {
+      "id": "synagoge/book_08/heni_diastemati/index",
+      "docname": "synagoge/book_08/heni_diastemati/index",
+      "type": "section",
+      "title": "Single-Compass Constructions and Five-Point Conics",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/",
+      "description": "Instrumental geometry in Book VIII: restoring cylinder diameters (Prop. 13), five-point conics on cylindrical sections (Prop. 14), and constructions executed with a single fixed compass opening (heni diastemati).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/0083.g1_300w_96f01aa9.webp",
+      "image_alt": "Archival woodcut plate 0083.g1 — Elliptical cylindrical sections for broken-column reconstruction (Hultsch III, p. 1074)"
+    },
+    "synagoge/book_08/heni_diastemati/notes": {
+      "id": "synagoge/book_08/heni_diastemati/notes",
+      "docname": "synagoge/book_08/heni_diastemati/notes",
+      "type": "section",
+      "title": "Single-Compass Geometry · Islamic & Renaissance Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/notes.html",
+      "description": "Pappus launches the single-compass tradition (Ch. 27) and uses Apollonius’s Conics for five-point ellipses (Props. 14–16), anticipating Renaissance rusty-compass constructions and Steiner’s projective theorem (Steiner 1832).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/0087.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ ιδ΄ — Κωνικὴ τομὴ διὰ πέντε σημείων"
+    },
+    "synagoge/book_08/heni_diastemati/summary": {
+      "id": "synagoge/book_08/heni_diastemati/summary",
+      "docname": "synagoge/book_08/heni_diastemati/summary",
+      "type": "section",
+      "title": "Single-Compass & Five-Point Conics · Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/summary.html",
+      "description": "Prop. 13 (Chs. 27–28): Restoring a damaged cylinder’s diameter using five coplanar points marked with one compass opening.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/0087.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ ιδ΄ — Κωνικὴ τομὴ διὰ πέντε σημείων"
+    },
+    "synagoge/book_08/index": {
+      "id": "synagoge/book_08/index",
+      "docname": "synagoge/book_08/index",
+      "type": "section",
+      "title": "Book VIII · Architectonic Mechanics & Inscribed Hexagons",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/",
+      "subtitle": "Pappus of Alexandria · Synagoge VIII (ed. Hultsch III, pp. 1022–1102)",
+      "description": "Pappus’s masterwork on architectonic mechanics broken into atomic propositions: theoretical vs. manual mechanics, centroid invariance (Props. 1–4), inclined plane (Prop. 9), Hero’s Baroulkos (Prop. 10), fixed-compass constructions, and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/0045.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ α΄ — Κέντρον βάρους τριγώνου",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "year_sort": 340,
+        "year_display": "c. 340 CE"
+      },
+      "labels": [
+        "synagoge-b8-en"
+      ]
+    },
+    "synagoge/book_08/notes": {
+      "id": "synagoge/book_08/notes",
+      "docname": "synagoge/book_08/notes",
+      "type": "section",
+      "title": "Book VIII · Philological & Mathematical Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/notes.html",
+      "description": "Pappus’s Proposition 9 is antiquity’s sole surviving geometric derivation of inclined-plane equilibrium, directly stimulating Guido Ubaldo del Monte and Galileo after Commandino’s 1588 Latin edition.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Book VIII · Philological & Mathematical Notes",
+      "labels": [
+        "synagoge-b8-notes"
+      ]
+    },
+    "synagoge/book_08/preface_mechanics/el": {
+      "id": "synagoge/book_08/preface_mechanics/el",
+      "docname": "synagoge/book_08/preface_mechanics/el",
+      "type": "section",
+      "title": "Προοίμιον πρὸς Ἑρμόδωρον · Μηχανικὴ θεωρία",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/preface_mechanics/el.html",
+      "description": "ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Η.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Προοίμιον πρὸς Ἑρμόδωρον · Μηχανικὴ θεωρία",
+      "labels": [
+        "sec-b8-el-preface-gravity"
+      ]
+    },
+    "synagoge/book_08/preface_mechanics/index": {
+      "id": "synagoge/book_08/preface_mechanics/index",
+      "docname": "synagoge/book_08/preface_mechanics/index",
+      "type": "section",
+      "title": "Preface to Hermodorus: Architectonic Mechanics",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/preface_mechanics/",
+      "description": "Pappus’s architectural prologue on the rational vs. manual division of mechanics, the defense of Archimedean mechanics by Carpus of Antioch, and the classification of machine-makers.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Preface to Hermodorus: Architectonic Mechanics",
+      "labels": [
+        "sec-b8-en-preface-gravity"
+      ]
+    },
+    "synagoge/book_08/preface_mechanics/notes": {
+      "id": "synagoge/book_08/preface_mechanics/notes",
+      "docname": "synagoge/book_08/preface_mechanics/notes",
+      "type": "section",
+      "title": "Preface to Hermodorus · Carpus & Vatican MS 218 Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/preface_mechanics/notes.html",
+      "description": "Pappus cites Carpus of Antioch to refute Plutarch’s claim (Life of Marcellus) that Archimedes despised practical mechanics. Book VIII begins on folio 207r of Codex Vaticanus Graecus 218 (Hultsch Vol. III, p. 1022, folio 0031).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Preface to Hermodorus · Carpus & Vatican MS 218 Notes"
+    },
+    "synagoge/book_08/preface_mechanics/summary": {
+      "id": "synagoge/book_08/preface_mechanics/summary",
+      "docname": "synagoge/book_08/preface_mechanics/summary",
+      "type": "section",
+      "title": "Preface to Hermodorus · Mechanics Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/preface_mechanics/summary.html",
+      "description": "Following Hero of Alexandria, mechanics divides into theoretical (λογικόν) and manual (χειρουργικόν), encompassing five engineering disciplines: machine-makers, engine-makers, water-lifters, automata-builders, and sphere-makers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Preface to Hermodorus · Mechanics Summary"
+    },
+    "synagoge/book_08/prop_02_cyclic_centroid/el": {
+      "id": "synagoge/book_08/prop_02_cyclic_centroid/el",
+      "docname": "synagoge/book_08/prop_02_cyclic_centroid/el",
+      "type": "section",
+      "title": "Πρότασις β΄ · Ταὐτότης τοῦ κέντρου βάρους ἐγγεγραμμένου τριγώνου",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/el.html",
+      "description": "10. δ΄. Τὸ δὲ ὑπερτεθὲν νῦν δειχθήσεται. ἔστω γὰρ ὡς ἡ ΓΔ πρὸς ΔΘ, ἡ ΓΕ πρὸς ΕΚ, καὶ ἐπεζεύχθωσαν αἱ ΔΕ ΘΚ τέμνουσαι ἀλλήλας κατὰ τὸ Λ· ὅτι ἴση μέν ἐστιν ἡ ΘΛ τῇ ΚΛ, ὁ δὲ τῆς ΔΛ πρὸς ΛΕ λόγος σύγκειται ἔκ τε τοῦ τῆς ΔΘ πρὸς ΘΓ καὶ τοῦ τῆς…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/0048.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ β΄ — Ταὐτότης κέντρου βάρους"
+    },
+    "synagoge/book_08/prop_02_cyclic_centroid/index": {
+      "id": "synagoge/book_08/prop_02_cyclic_centroid/index",
+      "docname": "synagoge/book_08/prop_02_cyclic_centroid/index",
+      "type": "section",
+      "title": "Proposition 2: Cyclic Triangle Centroid Invariance",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/",
+      "description": "Proof that subdividing the three sides of any triangle in the same cyclic ratio produces an inscribed triangle sharing the identical center of gravity.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/0048.g1_300w_c962c9bb.webp",
+      "image_alt": "Archival woodcut plate 0048.g1 — Cyclic triangle centroid invariance diagram (Hultsch III, p. 1039)"
+    },
+    "synagoge/book_08/prop_02_cyclic_centroid/notes": {
+      "id": "synagoge/book_08/prop_02_cyclic_centroid/notes",
+      "docname": "synagoge/book_08/prop_02_cyclic_centroid/notes",
+      "type": "section",
+      "title": "Proposition 2 · Historical Reception Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/notes.html",
+      "description": "Prop. 2 is one of the most celebrated invariant theorems of triangle geometry, standing at the foundation of affine centroid preservation and Möbius’s barycentric calculus (see geometor/etc).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/0048.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ β΄ — Ταὐτότης κέντρου βάρους"
+    },
+    "synagoge/book_08/prop_02_cyclic_centroid/summary": {
+      "id": "synagoge/book_08/prop_02_cyclic_centroid/summary",
+      "docname": "synagoge/book_08/prop_02_cyclic_centroid/summary",
+      "type": "section",
+      "title": "Proposition 2 · Affine Barycentric Invariance",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/summary.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/0048.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ β΄ — Ταὐτότης κέντρου βάρους"
+    },
+    "synagoge/book_08/prop_03_similar_centroid/el": {
+      "id": "synagoge/book_08/prop_03_similar_centroid/el",
+      "docname": "synagoge/book_08/prop_03_similar_centroid/el",
+      "type": "section",
+      "title": "Προτάσεις γ΄–δ΄ · Ὅμοια τρίγωνα καὶ κέντρα βάρους",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/el.html",
+      "description": "11. ε΄. Τὸ λοιπὸν τῶν ὑπερτεθέντων. ἔστω παράλληλος ἡ ΑΒ τῇ ΓΔ, καὶ ὡς ἡ ΑΖ πρὸς ΖΒ, ἡ ΓΘ πρὸς ΘΔ, καὶ ἐπεζεύχθωσαν αἱ ΑΓ ΒΔ τέμνουσαι ἀλλήλας κατὰ τὸ Ε σημεῖον· ὅτι ἡ διὰ τῶν Ζ Ε Θ εὐθεῖά ἐστιν.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/0049.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ γ΄ — Ὅμοια τρίγωνα"
+    },
+    "synagoge/book_08/prop_03_similar_centroid/index": {
+      "id": "synagoge/book_08/prop_03_similar_centroid/index",
+      "docname": "synagoge/book_08/prop_03_similar_centroid/index",
+      "type": "section",
+      "title": "Proposition 3: Similar Centroid Triangles",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/",
+      "description": "11. (V) The remaining one of the deferred theorems. Let ΑΒ be parallel to ΓΔ, and as ΑΖ is to ΖΒ, so ΓΘ to ΘΔ, and let ΑΓ and ΒΔ be joined cutting one another at point Ε; [to prove] that the line through Ζ, Ε, Θ is straight.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/0049.g1_300w_c4581b2e.webp",
+      "image_alt": "Archival woodcut plate 0049.g1 — Similar triangles centroid proportionality (Hultsch III, p. 1040)"
+    },
+    "synagoge/book_08/prop_03_similar_centroid/notes": {
+      "id": "synagoge/book_08/prop_03_similar_centroid/notes",
+      "docname": "synagoge/book_08/prop_03_similar_centroid/notes",
+      "type": "section",
+      "title": "Proposition 3 · Commentary Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/notes.html",
+      "description": "Props. 3–8 complete Pappus’s geometric statics of polygons and compound laminas before Proposition 9 introduces equilibrium on an inclined plane.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/0049.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ γ΄ — Ὅμοια τρίγωνα"
+    },
+    "synagoge/book_08/prop_03_similar_centroid/summary": {
+      "id": "synagoge/book_08/prop_03_similar_centroid/summary",
+      "docname": "synagoge/book_08/prop_03_similar_centroid/summary",
+      "type": "section",
+      "title": "Proposition 3 · Similar Centroid Scaling Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/summary.html",
+      "description": "Cross-joins between parallel bases \\alpha\\beta \\parallel \\delta\\gamma intersect at centroid/similarity center \\varepsilon, preserving collinearity across transversals \\zeta\\theta and \\varepsilon\\eta.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/0049.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ γ΄ — Ὅμοια τρίγωνα"
+    },
+    "synagoge/book_08/prop_09_inclined_plane/el": {
+      "id": "synagoge/book_08/prop_09_inclined_plane/el",
+      "docname": "synagoge/book_08/prop_09_inclined_plane/el",
+      "type": "section",
+      "title": "Πρότασις θ΄ · Ἐπὶ τοῦ κεκλιμένου ἐπιπέδου",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/el.html",
+      "description": "17. ι΄. Βάρους δοθέντος ὑπὸ δοθείσης ἀγομένου δυνάμεως ἐν τῷ παρὰ τὸν ὁρίζοντα ἐπιπέδῳ καὶ ἑτέρου ἐπιπέδου κεκλιμένου πρὸς τὸ ὑποκείμενον δοθεῖσαν γωνίαν ὑποτιθέντος, εὑρεῖν τὴν δύναμιν ὑφ᾽ ἧς ἀχθήσεται τὸ βάρος ἐν τῷ κεκλιμένῳ ἐπιπέδῳ.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp",
+      "image_alt": "Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)"
+    },
+    "synagoge/book_08/prop_09_inclined_plane/index": {
+      "id": "synagoge/book_08/prop_09_inclined_plane/index",
+      "docname": "synagoge/book_08/prop_09_inclined_plane/index",
+      "type": "section",
+      "title": "Proposition 9: Equilibrium on the Inclined Plane",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/",
+      "description": "17 (Prop. 9). Given a weight drawn by a given power in a plane parallel to the horizon, and another plane being supposed inclined to the underlying plane at a given angle, to find the power by which the weight shall be drawn in the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp",
+      "image_alt": "Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)"
+    },
+    "synagoge/book_08/prop_09_inclined_plane/notes": {
+      "id": "synagoge/book_08/prop_09_inclined_plane/notes",
+      "docname": "synagoge/book_08/prop_09_inclined_plane/notes",
+      "type": "section",
+      "title": "Proposition 9 · Pappus vs. Stevin & Galileo Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/notes.html",
+      "description": "Pappus VIII.9 differs from the exact frictionless sine law (F = W \\sin\\alpha) established by Jordanus de Nemore, Simon Stevin (1586, Clootcrans), and Galileo (Le Meccaniche, c. 1600), yet it was directly through critiquing Commandino’s…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp",
+      "image_alt": "Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)"
+    },
+    "synagoge/book_08/prop_09_inclined_plane/summary": {
+      "id": "synagoge/book_08/prop_09_inclined_plane/summary",
+      "docname": "synagoge/book_08/prop_09_inclined_plane/summary",
+      "type": "section",
+      "title": "Proposition 9 · Inclined Plane Model Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/summary.html",
+      "description": "Pappus equates equilibrium of weight W at slope angle \\alpha with a horizontal lever across sphere radius E L, compounding horizontal traction C with lever arm 1 - \\sin\\alpha.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp",
+      "image_alt": "Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)"
+    },
+    "synagoge/book_08/prop_10_baroulkos/el": {
+      "id": "synagoge/book_08/prop_10_baroulkos/el",
+      "docname": "synagoge/book_08/prop_10_baroulkos/el",
+      "type": "section",
+      "title": "Προτάσεις ι΄–ια΄ · Ὁ Βαρουλκὸς τοῦ Ἥρωνος καὶ αἱ πέντε δυνάμεις",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/el.html",
+      "description": "19. ια΄. Τῆς αὐτῆς δέ ἐστιν θεωρίας τὸ δοθὲν βάρος τῇ δοθείσῃ δυνάμει κινῆσαι· τοῦτο γὰρ Ἀρχιμήδους μὲν εὕρημα [λέγεται] μηχανικόν, ἐφ᾽ ᾧ λέγεται εἰρηκέναι· δός μοί (φησι) ποῦ στῶ καὶ κινῶ τὴν γῆν. Ἥρων δὲ ὁ Ἀλεξανδρεὺς πάνυ σαφῶς αὐτοῦ…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1_300w_27f1440a.webp",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος"
+    },
+    "synagoge/book_08/prop_10_baroulkos/index": {
+      "id": "synagoge/book_08/prop_10_baroulkos/index",
+      "docname": "synagoge/book_08/prop_10_baroulkos/index",
+      "type": "section",
+      "title": "Propositions 10–11: Archimedes’s Lever Saying and Hero’s Baroulkos",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/",
+      "description": "19 (Prop. 11). To the same theory belongs also the moving of a given weight by a given power; for this is said to be a mechanical discovery of Archimedes, upon which he is said to have uttered the saying: “Give me,” says he, “where to…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1_300w_27f1440a.webp",
+      "image_alt": "Archival woodcut plate 0071.g1 — Hero's Baroulkos compound cogwheel train perspective engraving (Hultsch III, p. 1062)"
+    },
+    "synagoge/book_08/prop_10_baroulkos/notes": {
+      "id": "synagoge/book_08/prop_10_baroulkos/notes",
+      "docname": "synagoge/book_08/prop_10_baroulkos/notes",
+      "type": "section",
+      "title": "Baroulkos · Greek Witness to Hero’s Mechanics Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/notes.html",
+      "description": "Because Hero’s three-book Mechanics survives complete only in Qusṭā ibn Lūqā’s Arabic translation, Pappus VIII.10–11 (with its engravings 0071.g1 and 0074.g1) is our most precious extant Greek witness to ancient mechanical engineering and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1_300w_27f1440a.webp",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος"
+    },
+    "synagoge/book_08/prop_10_baroulkos/summary": {
+      "id": "synagoge/book_08/prop_10_baroulkos/summary",
+      "docname": "synagoge/book_08/prop_10_baroulkos/summary",
+      "type": "section",
+      "title": "Baroulkos Gear Train · Mechanical Advantage Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/summary.html",
+      "description": "Input Power / Output Burden: P = 5 talents lifting W = 1{,}000 talents (200 : 1).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1_300w_27f1440a.webp",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος"
+    },
+    "synagoge/book_08/prop_23_seven_hexagons/el": {
+      "id": "synagoge/book_08/prop_23_seven_hexagons/el",
+      "docname": "synagoge/book_08/prop_23_seven_hexagons/el",
+      "type": "section",
+      "title": "Πρότασις κγ΄ · Ἑπτὰ ἑξάγωνα εἰς κύκλον",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_23_seven_hexagons/el.html",
+      "description": "42. κγ΄. Χρήσιμα καὶ τὰ ἐν τοῖς ἰδίως λεγομένοις ὀργανικοῖς καὶ μάλισθ᾽ ὅταν ἐπὶ τὸ εὔκολον ὑπὸ τῆς ἀναλύσεως χειραγωγούμενα τὴν ἀνάλογον πεῖραν διαφεύγειν δύνηται, οἷον εἰς τὸν δοθέντα κύκλον ἑπτὰ ἑξάγωνα ἐγγράψαι, τὸ μὲν περὶ τὸ αὐτὸ…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/honeycomb_isoperimetry.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ κγ΄ — Εἰς τὸν δοθέντα κύκλον ἑπτὰ ἑξάγωνα ἰσόπλευρα ἐγγράψαι",
+      "labels": [
+        "sec-b8-el-seven-hexagons"
+      ]
+    },
+    "synagoge/book_08/prop_23_seven_hexagons/index": {
+      "id": "synagoge/book_08/prop_23_seven_hexagons/index",
+      "docname": "synagoge/book_08/prop_23_seven_hexagons/index",
+      "type": "section",
+      "title": "Proposition 23: Seven Congruent Regular Hexagons Inscribed in a Circle",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_23_seven_hexagons/",
+      "description": "Proposition 23: geometric analysis and synthesis inscribing seven congruent regular hexagons in a circle with exact circumradius relation R^2 = 7 s_6^2.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/honeycomb_isoperimetry.svg",
+      "image_alt": "Synagoge Book VIII Proposition 23 — Seven Congruent Regular Hexagons Inscribed in a Given Circle (R = s_6 * sqrt(7))",
+      "labels": [
+        "sec-b8-en-rusty-seven-hexagons"
+      ]
+    },
+    "synagoge/book_08/prop_23_seven_hexagons/notes": {
+      "id": "synagoge/book_08/prop_23_seven_hexagons/notes",
+      "docname": "synagoge/book_08/prop_23_seven_hexagons/notes",
+      "type": "section",
+      "title": "Proposition 23 · Analysis vs. Empirical Trial Notes",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_23_seven_hexagons/notes.html",
+      "description": "Pappus explicitly introduces Proposition 23 to illustrate how theoretical analysis frees the artisan from empirical trial-and-error (ἀνάλογον πεῖραν διαφεύγειν): instead of guessing the inscribed hexagon side repeatedly, exact geometric…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/honeycomb_isoperimetry.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ κγ΄ — Εἰς τὸν δοθέντα κύκλον ἑπτὰ ἑξάγωνα ἰσόπλευρα ἐγγράψαι"
+    },
+    "synagoge/book_08/prop_23_seven_hexagons/summary": {
+      "id": "synagoge/book_08/prop_23_seven_hexagons/summary",
+      "docname": "synagoge/book_08/prop_23_seven_hexagons/summary",
+      "type": "section",
+      "title": "Proposition 23 · Seven Hexagons Symbolic Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/prop_23_seven_hexagons/summary.html",
+      "description": "In geometor.pappus.construct_honeycomb_isoperimetry() with hexagon side s_6 = 2:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/honeycomb_isoperimetry.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ κγ΄ — Εἰς τὸν δοθέντα κύκλον ἑπτὰ ἑξάγωνα ἰσόπλευρα ἐγγράψαι"
+    },
+    "synagoge/book_08/summary": {
+      "id": "synagoge/book_08/summary",
+      "docname": "synagoge/book_08/summary",
+      "type": "section",
+      "title": "Book VIII · Analytical Summary & Invariant Audit",
+      "url": "https://geometor.github.io/pappus/synagoge/book_08/summary.html",
+      "description": "Architectonic Division (Hultsch III pp. 1022–1028): Mechanics unifies theoretical geometry (λογικόν) and manual fabrication (χειρουργικόν).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Book VIII · Analytical Summary & Invariant Audit",
+      "labels": [
+        "synagoge-b8-summary"
+      ]
+    },
+    "synagoge/concordance": {
+      "id": "synagoge/concordance",
+      "docname": "synagoge/concordance",
+      "type": "apparatus",
+      "title": "Concordance — Hultsch Citation & Symbolic Concordance",
+      "url": "https://geometor.github.io/pappus/synagoge/concordance.html",
+      "description": "Bidirectional concordance mapping Friedrich Hultsch’s pagination across Books II–VIII of Pappus’s Synagoge (Vols. I–III, 1876–1878) to:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Concordance — Hultsch Citation & Symbolic Concordance",
+      "labels": [
+        "codex-concordance",
+        "concordance"
+      ]
+    },
+    "synagoge/glossary": {
+      "id": "synagoge/glossary",
+      "docname": "synagoge/glossary",
+      "type": "apparatus",
+      "title": "Glossary — Greek Mathematical & Mechanical Glossary",
+      "url": "https://geometor.github.io/pappus/synagoge/glossary.html",
+      "description": "Lexicon of all 16 technical Greek and Latin concepts across Books II–VIII of Pappus’s Synagoge. Every :term: reference in the Codex resolves directly to its anchor below.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Glossary — Greek Mathematical & Mechanical Glossary",
+      "labels": [
+        "codex-glossary",
+        "glossary",
+        "term-synagoge",
+        "term-topos-analyomenos",
+        "term-analysis",
+        "term-synthesis",
+        "term-diorismos",
+        "term-porisma",
+        "term-lemma",
+        "term-topos-epipedos-stereos-grammikos",
+        "term-mesotes",
+        "term-harmonike-mesotes",
+        "term-neusis",
+        "term-arbelos",
+        "term-isoperimetros",
+        "term-kentron-barous",
+        "term-baroulkos",
+        "term-heni-diastemati"
+      ]
+    },
+    "synagoge/index": {
+      "id": "synagoge/index",
+      "docname": "synagoge/index",
+      "type": "book",
+      "title": "Mathematical Collection",
+      "url": "https://geometor.github.io/pappus/synagoge/",
+      "subtitle": "Μαθηματικὴ Συναγωγή — Pappus of Alexandria (Books III, IV, V, VII & VIII, ed. Hultsch)",
+      "description": "Pappus’s late-antique Alexandrian compendium synthesizing the Greek Treasury of Analysis, projective cross-ratio and hexagon lemmas, semicircle means, arbelos circle chains, and architectonic mechanics.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1_300w_9af84232.webp",
+      "image_alt": "Archival woodcut plate 0242.g1 — Angle trisection chord and conchoid auxiliary diagram (Hultsch III, p. 1230)",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1876"
+      },
+      "labels": [
+        "synagoge-codex"
+      ]
+    },
+    "synagoge/people/apollonius": {
+      "id": "synagoge/people/apollonius",
+      "docname": "synagoge/people/apollonius",
+      "type": "person",
+      "title": "Apollonius",
+      "url": "https://geometor.github.io/pappus/synagoge/people/apollonius.html",
+      "description": "Apollonius of Perga (Ἀπολλώνιος ὁ Περγαῖος) — c. 240–190 BCE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Apollonius",
+      "facets": {
+        "lifespan": "Ἀπολλώνιος ὁ Περγαῖος",
+        "site_url": "https://geometor.github.io/apollonius/",
+        "github_url": "https://github.com/geometor/apollonius"
+      },
+      "labels": [
+        "person-apollonius"
+      ]
+    },
+    "synagoge/people/archimedes": {
+      "id": "synagoge/people/archimedes",
+      "docname": "synagoge/people/archimedes",
+      "type": "person",
+      "title": "Archimedes",
+      "url": "https://geometor.github.io/pappus/synagoge/people/archimedes.html",
+      "description": "Archimedes of Syracuse (Ἀρχιμήδης ὁ Συρακούσιος) — c. 287–212 BCE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Archimedes",
+      "facets": {
+        "lifespan": "Ἀρχιμήδης ὁ Συρακούσιος",
+        "site_url": "https://geometor.github.io/archimedes/",
+        "github_url": "https://github.com/geometor/archimedes"
+      },
+      "labels": [
+        "person-archimedes"
+      ]
+    },
+    "synagoge/people/aristaeus": {
+      "id": "synagoge/people/aristaeus",
+      "docname": "synagoge/people/aristaeus",
+      "type": "person",
+      "title": "Aristaeus",
+      "url": "https://geometor.github.io/pappus/synagoge/people/aristaeus.html",
+      "description": "Aristaeus the Elder (Ἀρισταῖος ὁ πρεσβύτερος) — fl. c. 320 BCE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Aristaeus",
+      "facets": {
+        "lifespan": "Ἀρισταῖος ὁ πρεσβύτερος"
+      },
+      "labels": [
+        "person-aristaeus"
+      ]
+    },
+    "synagoge/people/carpus": {
+      "id": "synagoge/people/carpus",
+      "docname": "synagoge/people/carpus",
+      "type": "person",
+      "title": "Carpus",
+      "url": "https://geometor.github.io/pappus/synagoge/people/carpus.html",
+      "description": "Carpus of Antioch (Κάρπος ὁ Ἀντιοχεύς) — 1st/2nd cent. CE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Carpus",
+      "facets": {
+        "lifespan": "Κάρπος ὁ Ἀντιοχεύς"
+      },
+      "labels": [
+        "person-carpus"
+      ]
+    },
+    "synagoge/people/commandino": {
+      "id": "synagoge/people/commandino",
+      "docname": "synagoge/people/commandino",
+      "type": "person",
+      "title": "Commandino",
+      "url": "https://geometor.github.io/pappus/synagoge/people/commandino.html",
+      "description": "Federico Commandino — 1509–1575",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Commandino",
+      "labels": [
+        "person-commandino"
+      ]
+    },
+    "synagoge/people/desargues": {
+      "id": "synagoge/people/desargues",
+      "docname": "synagoge/people/desargues",
+      "type": "person",
+      "title": "Desargues",
+      "url": "https://geometor.github.io/pappus/synagoge/people/desargues.html",
+      "description": "Girard Desargues — 1591–1661",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Desargues",
+      "labels": [
+        "person-desargues"
+      ]
+    },
+    "synagoge/people/descartes": {
+      "id": "synagoge/people/descartes",
+      "docname": "synagoge/people/descartes",
+      "type": "person",
+      "title": "Descartes",
+      "url": "https://geometor.github.io/pappus/synagoge/people/descartes.html",
+      "description": "René Descartes — 1596–1650",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Descartes",
+      "labels": [
+        "person-descartes"
+      ]
+    },
+    "synagoge/people/dinostratus": {
+      "id": "synagoge/people/dinostratus",
+      "docname": "synagoge/people/dinostratus",
+      "type": "person",
+      "title": "Dinostratus",
+      "url": "https://geometor.github.io/pappus/synagoge/people/dinostratus.html",
+      "description": "Dinostratus (Δεινόστρατος) — fl. c. 350 BCE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Dinostratus",
+      "facets": {
+        "lifespan": "Δεινόστρατος"
+      },
+      "labels": [
+        "person-dinostratus"
+      ]
+    },
+    "synagoge/people/eratosthenes": {
+      "id": "synagoge/people/eratosthenes",
+      "docname": "synagoge/people/eratosthenes",
+      "type": "person",
+      "title": "Eratosthenes",
+      "url": "https://geometor.github.io/pappus/synagoge/people/eratosthenes.html",
+      "description": "Eratosthenes of Cyrene (Ἐρατοσθένης ὁ Κυρηναῖος) — c. 276–194 BCE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Eratosthenes",
+      "facets": {
+        "lifespan": "Ἐρατοσθένης ὁ Κυρηναῖος"
+      },
+      "labels": [
+        "person-eratosthenes"
+      ]
+    },
+    "synagoge/people/euclid": {
+      "id": "synagoge/people/euclid",
+      "docname": "synagoge/people/euclid",
+      "type": "person",
+      "title": "Euclid",
+      "url": "https://geometor.github.io/pappus/synagoge/people/euclid.html",
+      "description": "Euclid (Εὐκλείδης) — fl. c. 300 BCE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Euclid",
+      "facets": {
+        "lifespan": "Εὐκλείδης",
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "labels": [
+        "person-euclid"
+      ]
+    },
+    "synagoge/people/guldin": {
+      "id": "synagoge/people/guldin",
+      "docname": "synagoge/people/guldin",
+      "type": "person",
+      "title": "Guldin",
+      "url": "https://geometor.github.io/pappus/synagoge/people/guldin.html",
+      "description": "Paul Guldin, S.J. — 1577–1643",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Guldin",
+      "labels": [
+        "person-guldin"
+      ]
+    },
+    "synagoge/people/heath": {
+      "id": "synagoge/people/heath",
+      "docname": "synagoge/people/heath",
+      "type": "person",
+      "title": "Heath",
+      "url": "https://geometor.github.io/pappus/synagoge/people/heath.html",
+      "description": "Sir Thomas Little Heath — 1861–1940",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Heath",
+      "labels": [
+        "person-heath"
+      ]
+    },
+    "synagoge/people/hermodorus": {
+      "id": "synagoge/people/hermodorus",
+      "docname": "synagoge/people/hermodorus",
+      "type": "person",
+      "title": "Hermodorus",
+      "url": "https://geometor.github.io/pappus/synagoge/people/hermodorus.html",
+      "description": "Hermodorus (Ἑρμόδωρος) — fl. c. 340 CE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Hermodorus",
+      "facets": {
+        "lifespan": "Ἑρμόδωρος"
+      },
+      "labels": [
+        "person-hermodorus"
+      ]
+    },
+    "synagoge/people/heron": {
+      "id": "synagoge/people/heron",
+      "docname": "synagoge/people/heron",
+      "type": "person",
+      "title": "Heron",
+      "url": "https://geometor.github.io/pappus/synagoge/people/heron.html",
+      "description": "Hero of Alexandria (Ἥρων ὁ Ἀλεξανδρεύς) — 1st cent. CE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Heron",
+      "facets": {
+        "lifespan": "Ἥρων ὁ Ἀλεξανδρεύς",
+        "site_url": "https://geometor.github.io/heron/",
+        "github_url": "https://github.com/geometor/heron"
+      },
+      "labels": [
+        "person-heron"
+      ]
+    },
+    "synagoge/people/hierius": {
+      "id": "synagoge/people/hierius",
+      "docname": "synagoge/people/hierius",
+      "type": "person",
+      "title": "Hierius",
+      "url": "https://geometor.github.io/pappus/synagoge/people/hierius.html",
+      "description": "Hierius (Ἱέριος) — fl. c. 330 CE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Hierius",
+      "facets": {
+        "lifespan": "Ἱέριος"
+      },
+      "labels": [
+        "person-hierius"
+      ]
+    },
+    "synagoge/people/hilbert": {
+      "id": "synagoge/people/hilbert",
+      "docname": "synagoge/people/hilbert",
+      "type": "person",
+      "title": "Hilbert",
+      "url": "https://geometor.github.io/pappus/synagoge/people/hilbert.html",
+      "description": "David Hilbert — 1862–1943",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Hilbert",
+      "facets": {
+        "site_url": "https://geometor.github.io/hilbert/",
+        "github_url": "https://github.com/geometor/hilbert"
+      },
+      "labels": [
+        "person-hilbert"
+      ]
+    },
+    "synagoge/people/hultsch": {
+      "id": "synagoge/people/hultsch",
+      "docname": "synagoge/people/hultsch",
+      "type": "person",
+      "title": "Hultsch",
+      "url": "https://geometor.github.io/pappus/synagoge/people/hultsch.html",
+      "description": "Friedrich Otto Hultsch — 1833–1906",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Hultsch",
+      "labels": [
+        "person-hultsch"
+      ]
+    },
+    "synagoge/people/index": {
+      "id": "synagoge/people/index",
+      "docname": "synagoge/people/index",
+      "type": "article",
+      "title": "People — Index of Geometers, Commentators & Editors",
+      "url": "https://geometor.github.io/pappus/synagoge/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "People — Index of Geometers, Commentators & Editors",
+      "labels": [
+        "codex-persons",
+        "persons"
+      ]
+    },
+    "synagoge/people/megethius": {
+      "id": "synagoge/people/megethius",
+      "docname": "synagoge/people/megethius",
+      "type": "person",
+      "title": "Megethius",
+      "url": "https://geometor.github.io/pappus/synagoge/people/megethius.html",
+      "description": "Megethius (Μεγέθιος) — fl. c. 335 CE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Megethius",
+      "facets": {
+        "lifespan": "Μεγέθιος"
+      },
+      "labels": [
+        "person-megethius"
+      ]
+    },
+    "synagoge/people/nicomachus": {
+      "id": "synagoge/people/nicomachus",
+      "docname": "synagoge/people/nicomachus",
+      "type": "person",
+      "title": "Nicomachus",
+      "url": "https://geometor.github.io/pappus/synagoge/people/nicomachus.html",
+      "description": "Nicomachus of Gerasa (Νικόμαχος ὁ Γερασηνός) — c. 60–120 CE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Nicomachus",
+      "facets": {
+        "lifespan": "Νικόμαχος ὁ Γερασηνός",
+        "site_url": "https://geometor.github.io/nicomachus/",
+        "github_url": "https://github.com/geometor/nicomachus"
+      },
+      "labels": [
+        "person-nicomachus"
+      ]
+    },
+    "synagoge/people/nicomedes": {
+      "id": "synagoge/people/nicomedes",
+      "docname": "synagoge/people/nicomedes",
+      "type": "person",
+      "title": "Nicomedes",
+      "url": "https://geometor.github.io/pappus/synagoge/people/nicomedes.html",
+      "description": "Nicomedes (Νικομήδης) — 3rd cent. BCE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Nicomedes",
+      "facets": {
+        "lifespan": "Νικομήδης"
+      },
+      "labels": [
+        "person-nicomedes"
+      ]
+    },
+    "synagoge/people/pandrosion": {
+      "id": "synagoge/people/pandrosion",
+      "docname": "synagoge/people/pandrosion",
+      "type": "person",
+      "title": "Pandrosion",
+      "url": "https://geometor.github.io/pappus/synagoge/people/pandrosion.html",
+      "description": "Pandrosion of Alexandria (Πανδροσίων) — fl. c. 330 CE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Pandrosion",
+      "facets": {
+        "lifespan": "Πανδροσίων"
+      },
+      "labels": [
+        "person-pandrosion"
+      ]
+    },
+    "synagoge/people/pappus": {
+      "id": "synagoge/people/pappus",
+      "docname": "synagoge/people/pappus",
+      "type": "person",
+      "title": "Pappus",
+      "url": "https://geometor.github.io/pappus/synagoge/people/pappus.html",
+      "description": "Pappus of Alexandria (Πάππος ὁ Ἀλεξανδρεύς) — fl. c. 320–340 CE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Pappus",
+      "facets": {
+        "lifespan": "Πάππος ὁ Ἀλεξανδρεύς",
+        "site_url": "https://geometor.github.io/pappus/",
+        "github_url": "https://github.com/geometor/pappus"
+      },
+      "labels": [
+        "person-pappus"
+      ]
+    },
+    "synagoge/people/pascal": {
+      "id": "synagoge/people/pascal",
+      "docname": "synagoge/people/pascal",
+      "type": "person",
+      "title": "Pascal",
+      "url": "https://geometor.github.io/pappus/synagoge/people/pascal.html",
+      "description": "Blaise Pascal — 1623–1662",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Pascal",
+      "facets": {
+        "site_url": "https://geometor.github.io/pascal/",
+        "github_url": "https://github.com/geometor/pascal"
+      },
+      "labels": [
+        "person-pascal"
+      ]
+    },
+    "synagoge/people/proclus": {
+      "id": "synagoge/people/proclus",
+      "docname": "synagoge/people/proclus",
+      "type": "person",
+      "title": "Proclus",
+      "url": "https://geometor.github.io/pappus/synagoge/people/proclus.html",
+      "description": "Proclus Lycius Diadochus (Πρόκλος ὁ Διάδοχος) — 412–485 CE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Proclus",
+      "facets": {
+        "lifespan": "Πρόκλος ὁ Διάδοχος",
+        "site_url": "https://geometor.github.io/proclus/",
+        "github_url": "https://github.com/geometor/proclus"
+      },
+      "labels": [
+        "person-proclus"
+      ]
+    },
+    "synagoge/people/steiner": {
+      "id": "synagoge/people/steiner",
+      "docname": "synagoge/people/steiner",
+      "type": "person",
+      "title": "Steiner",
+      "url": "https://geometor.github.io/pappus/synagoge/people/steiner.html",
+      "description": "Jakob Steiner — 1796–1863",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Steiner",
+      "facets": {
+        "site_url": "https://geometor.github.io/steiner/",
+        "github_url": "https://github.com/geometor/steiner"
+      },
+      "labels": [
+        "person-steiner"
+      ]
+    },
+    "synagoge/people/zenodorus": {
+      "id": "synagoge/people/zenodorus",
+      "docname": "synagoge/people/zenodorus",
+      "type": "person",
+      "title": "Zenodorus",
+      "url": "https://geometor.github.io/pappus/synagoge/people/zenodorus.html",
+      "description": "Zenodorus (Ζηνόδωρος) — 2nd cent. BCE",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Zenodorus",
+      "facets": {
+        "lifespan": "Ζηνόδωρος"
+      },
+      "labels": [
+        "person-zenodorus"
+      ]
+    },
+    "synagoge/title-el": {
+      "id": "synagoge/title-el",
+      "docname": "synagoge/title-el",
+      "type": "book_title",
+      "title": "Πάππου Ἀλεξανδρέως Μαθηματικὴ Συναγωγή",
+      "url": "https://geometor.github.io/pappus/synagoge/title-el.html",
+      "subtitle": "Βιβλία Γʹ, Δʹ, Εʹ, Ζʹ, Ηʹ (ed. F. Hultsch, 1876–1878)",
+      "description": "Βιβλίον Γʹ: book_03/index",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Πάππου Ἀλεξανδρέως Μαθηματικὴ Συναγωγή",
+      "facets": {
+        "author": "Πάππος ὁ Ἀλεξανδρεύς"
+      },
+      "labels": [
+        "synagoge-title-el"
+      ]
+    },
+    "theorems/collection-book-vii/index": {
+      "id": "theorems/collection-book-vii/index",
+      "docname": "theorems/collection-book-vii/index",
+      "type": "theorem",
+      "title": "Pappus of Alexandria & Book VII of the Collection",
+      "url": "https://geometor.github.io/pappus/theorems/collection-book-vii/",
+      "description": "Historical and mathematical foundations in Book VII of Pappus’s Alexandrian Synagoge—from central perspectivities (Prop. 129) to the parallel and general Hexagon Lemmas (Props. 138 & 139).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_parallel.svg",
+      "image_alt": "Synagoge Book VII Proposition 138 — Parallel Carrier Lines"
+    },
+    "theorems/cross-ratios-harmonics/index": {
+      "id": "theorems/cross-ratios-harmonics/index",
+      "docname": "theorems/cross-ratios-harmonics/index",
+      "type": "theorem",
+      "title": "Cross-Ratios, Harmonic Conjugates & Golden Projectivity",
+      "url": "https://geometor.github.io/pappus/theorems/cross-ratios-harmonics/",
+      "description": "Exact SymPy cross-ratios, Book VII Prop. 129 invariance, straightedge fourth-harmonic construction, emergent harmonic tetrads, and Golden Ratio projectivities in Q(phi).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/harmonic_fourth.svg",
+      "image_alt": "Complete Quadrilateral Straightedge Construction of Fourth Harmonic D"
+    },
+    "theorems/hexagon-theorem/index": {
+      "id": "theorems/hexagon-theorem/index",
+      "docname": "theorems/hexagon-theorem/index",
+      "type": "theorem",
+      "title": "The Hexagon Theorem Step-by-Step",
+      "url": "https://geometor.github.io/pappus/theorems/hexagon-theorem/",
+      "description": "Step-by-step symbolic construction of Synagoge VII.139, exact homogeneous polynomial proof over eight free symbols, and the three homologous square/circle/diamond triangles.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_hexagon.svg",
+      "image_alt": "Synagoge Book VII Proposition 139 — General Intersecting Carriers"
+    },
+    "theorems/index": {
+      "id": "theorems/index",
+      "docname": "theorems/index",
+      "type": "article",
+      "title": "Theorems",
+      "url": "https://geometor.github.io/pappus/theorems/",
+      "description": "Structured symbolic explorations tracing Pappus’s fourth-century Alexandrian Synagoge across both its projective incidence canon (cross-ratios, complete-quadrilateral harmonic conjugates, Pappus’s Hexagon, Jakob Steiner’s six-line…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_parallel.svg",
+      "image_alt": "Synagoge Book VII Proposition 138 — Parallel Carrier Lines"
+    },
+    "theorems/six-permutations/index": {
+      "id": "theorems/six-permutations/index",
+      "docname": "theorems/six-permutations/index",
+      "type": "theorem",
+      "title": "The Six Permutations (S_3) & The Two Star Points",
+      "url": "https://geometor.github.io/pappus/theorems/six-permutations/",
+      "description": "Action of the symmetric group S₃ on (B₀, B₁, B₂), the six distinct Pappus lines, and Jakob Steiner’s parity concurrency at the two Star Points S₊ and S₋.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_steiner.svg",
+      "image_alt": "The Six Pappus Lines and Two Steiner Star Points S+ and S-"
+    },
+    "theorems/synagoge-constructions/index": {
+      "id": "theorems/synagoge-constructions/index",
+      "docname": "theorems/synagoge-constructions/index",
+      "type": "theorem",
+      "title": "Classical Synagoge Constructions (Books III, IV, V & VIII)",
+      "url": "https://geometor.github.io/pappus/theorems/synagoge-constructions/",
+      "description": "Exact SymPy and geometor.model constructions across Books III, IV, V, and VIII of Pappus’s Synagoge—Three Means in One Semicircle, Parallelogram Area Theorem, Arbelos Circle Chain, and Honeycomb Isoperimetry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image": "https://geometor.github.io/pappus/_static/constructions/synagoge_three_means.svg",
+      "image_alt": "Synagoge Book III — Arithmetic, Geometric, and Harmonic Means in One Semicircle (9, 16)"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/pappus/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "about": "about/index",
+    "about-index": "about/index",
+    "source-hultsch-1877-pappus-vol2": "sources/hultsch-1877-pappus-vol2",
+    "sources": "sources/index",
+    "codex-bibliography": "synagoge/bibliography",
+    "bibliography": "synagoge/bibliography",
+    "cite-hultsch-1876": "synagoge/bibliography",
+    "cite-hultsch-1877": "synagoge/bibliography",
+    "cite-hultsch-1878": "synagoge/bibliography",
+    "cite-commandino-1588": "synagoge/bibliography",
+    "cite-heath-1921": "synagoge/bibliography",
+    "cite-heath-1926": "synagoge/bibliography",
+    "cite-euclid-elements": "synagoge/bibliography",
+    "cite-euclid-data": "synagoge/bibliography",
+    "cite-euclid-porisms": "synagoge/bibliography",
+    "cite-euclid-surface-loci": "synagoge/bibliography",
+    "cite-apollonius-conics": "synagoge/bibliography",
+    "cite-apollonius-cutting-off-ratio": "synagoge/bibliography",
+    "cite-aristaeus-solid-loci": "synagoge/bibliography",
+    "cite-archimedes-method-spirals": "synagoge/bibliography",
+    "cite-nicomachus-introductio": "synagoge/bibliography",
+    "cite-zenodorus-isoperimetric": "synagoge/bibliography",
+    "cite-heron-mechanica": "synagoge/bibliography",
+    "cite-proclus-in-euclidem": "synagoge/bibliography",
+    "cite-descartes-geometrie": "synagoge/bibliography",
+    "cite-pascal-essai-coniques": "synagoge/bibliography",
+    "cite-steiner-1832": "synagoge/bibliography",
+    "cite-hilbert-1899": "synagoge/bibliography",
+    "sec-b3-en-golden-semicircle": "synagoge/book_03/golden_means/index",
+    "synagoge-b3-en": "synagoge/book_03/index",
+    "synagoge-b3-notes": "synagoge/book_03/notes",
+    "sec-b3-el-pandrosion-hierarchy": "synagoge/book_03/preface/el",
+    "sec-b3-en-pandrosion-hierarchy": "synagoge/book_03/preface/index",
+    "sec-b3-el-semicircle-means": "synagoge/book_03/prop_01_three_means/el",
+    "sec-b3-en-semicircle-means": "synagoge/book_03/prop_01_three_means/index",
+    "synagoge-b3-summary": "synagoge/book_03/summary",
+    "synagoge-b4-en": "synagoge/book_04/index",
+    "synagoge-b4-notes": "synagoge/book_04/notes",
+    "sec-b4-el-area-theorem": "synagoge/book_04/prop_01_area_theorem/el",
+    "sec-b4-en-area-theorem": "synagoge/book_04/prop_01_area_theorem/index",
+    "sec-b4-el-arbelos-chain": "synagoge/book_04/prop_14_18_arbelos/el",
+    "sec-b4-en-arbelos-chain": "synagoge/book_04/prop_14_18_arbelos/index",
+    "synagoge-b4-summary": "synagoge/book_04/summary",
+    "synagoge-b5-en": "synagoge/book_05/index",
+    "synagoge-b5-notes": "synagoge/book_05/notes",
+    "sec-b5-el-bees-preface": "synagoge/book_05/preface_bees/el",
+    "sec-b5-en-bees-preface": "synagoge/book_05/preface_bees/index",
+    "sec-b5-el-isoperimetric-propositions": "synagoge/book_05/prop_01_isoperimetric_polygons/el",
+    "sec-b5-en-isoperimetric-propositions": "synagoge/book_05/prop_01_isoperimetric_polygons/index",
+    "synagoge-b5-summary": "synagoge/book_05/summary",
+    "synagoge-b7-en": "synagoge/book_07/index",
+    "synagoge-b7-notes": "synagoge/book_07/notes",
+    "sec-b7-el-guldin": "synagoge/book_07/pappus_guldinus_centroid/el",
+    "sec-b7-en-locus-guldin": "synagoge/book_07/pappus_guldinus_centroid/index",
+    "sec-b7-el-analysis-synthesis": "synagoge/book_07/preface_analysis/el",
+    "sec-b7-en-analysis-synthesis": "synagoge/book_07/preface_analysis/index",
+    "sec-b7-en-cross-ratio": "synagoge/book_07/prop_129_cross_ratio/index",
+    "sec-b7-el-hexagon-theorems": "synagoge/book_07/prop_139_intersecting_hexagon/el",
+    "sec-b7-en-hexagon-theorems": "synagoge/book_07/prop_139_intersecting_hexagon/index",
+    "synagoge-b7-summary": "synagoge/book_07/summary",
+    "sec-b8-el-inclined-baroulkos": "synagoge/book_08/center_of_gravity/el",
+    "sec-b8-en-inclined-baroulkos": "synagoge/book_08/center_of_gravity/index",
+    "synagoge-b8-en": "synagoge/book_08/index",
+    "synagoge-b8-notes": "synagoge/book_08/notes",
+    "sec-b8-el-preface-gravity": "synagoge/book_08/preface_mechanics/el",
+    "sec-b8-en-preface-gravity": "synagoge/book_08/preface_mechanics/index",
+    "sec-b8-el-seven-hexagons": "synagoge/book_08/prop_23_seven_hexagons/el",
+    "sec-b8-en-rusty-seven-hexagons": "synagoge/book_08/prop_23_seven_hexagons/index",
+    "synagoge-b8-summary": "synagoge/book_08/summary",
+    "codex-concordance": "synagoge/concordance",
+    "concordance": "synagoge/concordance",
+    "codex-glossary": "synagoge/glossary",
+    "glossary": "synagoge/glossary",
+    "term-synagoge": "synagoge/glossary",
+    "term-topos-analyomenos": "synagoge/glossary",
+    "term-analysis": "synagoge/glossary",
+    "term-synthesis": "synagoge/glossary",
+    "term-diorismos": "synagoge/glossary",
+    "term-porisma": "synagoge/glossary",
+    "term-lemma": "synagoge/glossary",
+    "term-topos-epipedos-stereos-grammikos": "synagoge/glossary",
+    "term-mesotes": "synagoge/glossary",
+    "term-harmonike-mesotes": "synagoge/glossary",
+    "term-neusis": "synagoge/glossary",
+    "term-arbelos": "synagoge/glossary",
+    "term-isoperimetros": "synagoge/glossary",
+    "term-kentron-barous": "synagoge/glossary",
+    "term-baroulkos": "synagoge/glossary",
+    "term-heni-diastemati": "synagoge/glossary",
+    "synagoge-codex": "synagoge/index",
+    "person-apollonius": "synagoge/people/apollonius",
+    "person-archimedes": "synagoge/people/archimedes",
+    "person-aristaeus": "synagoge/people/aristaeus",
+    "person-carpus": "synagoge/people/carpus",
+    "person-commandino": "synagoge/people/commandino",
+    "person-desargues": "synagoge/people/desargues",
+    "person-descartes": "synagoge/people/descartes",
+    "person-dinostratus": "synagoge/people/dinostratus",
+    "person-eratosthenes": "synagoge/people/eratosthenes",
+    "person-euclid": "synagoge/people/euclid",
+    "person-guldin": "synagoge/people/guldin",
+    "person-heath": "synagoge/people/heath",
+    "person-hermodorus": "synagoge/people/hermodorus",
+    "person-heron": "synagoge/people/heron",
+    "person-hierius": "synagoge/people/hierius",
+    "person-hilbert": "synagoge/people/hilbert",
+    "person-hultsch": "synagoge/people/hultsch",
+    "codex-persons": "synagoge/people/index",
+    "persons": "synagoge/people/index",
+    "person-megethius": "synagoge/people/megethius",
+    "person-nicomachus": "synagoge/people/nicomachus",
+    "person-nicomedes": "synagoge/people/nicomedes",
+    "person-pandrosion": "synagoge/people/pandrosion",
+    "person-pappus": "synagoge/people/pappus",
+    "person-pascal": "synagoge/people/pascal",
+    "person-proclus": "synagoge/people/proclus",
+    "person-steiner": "synagoge/people/steiner",
+    "person-zenodorus": "synagoge/people/zenodorus",
+    "synagoge-title-el": "synagoge/title-el",
+    "usage": "usage/index"
+  }
+}
