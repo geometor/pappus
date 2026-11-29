@@ -32,7 +32,7 @@
       "type": "article",
       "title": "Changelog",
       "url": "https://geometor.github.io/pappus/changelog.html",
-      "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
+      "description": "Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and rebuilt documentation.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "Changelog"
