@@ -27,6 +27,457 @@
         "about-index"
       ]
     },
+    "bibliography/apollonius-conics": {
+      "id": "bibliography/apollonius-conics",
+      "docname": "bibliography/apollonius-conics",
+      "type": "reference",
+      "title": "Conics (Κωνικά, 8 books)",
+      "url": "https://geometor.github.io/pappus/bibliography/apollonius-conics.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Apollonius of Perga — Conics (Κωνικά, 8 books) (Synagoge VII, Hultsch II pp. 672–682 & Lemmas VII.165–234, pp. 918–1004) [c. 200 BCE] Key: apollonius:conics Culmination of solid-locus geometry in the Treasury…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Conics (Κωνικά, 8 books)",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1004"
+      },
+      "bib": {
+        "citation_key": "apollonius_conics"
+      },
+      "labels": [
+        "cite-apollonius-conics"
+      ]
+    },
+    "bibliography/apollonius-cutting-off-ratio": {
+      "id": "bibliography/apollonius-cutting-off-ratio",
+      "docname": "bibliography/apollonius-cutting-off-ratio",
+      "type": "reference",
+      "title": "Cutting Off of a Ratio, Cutting Off of an Area, Determinate Section, Tangencies, Inclinations & Plane Loci (12 books)",
+      "url": "https://geometor.github.io/pappus/bibliography/apollonius-cutting-off-ratio.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Apollonius of Perga — Cutting Off of a Ratio, Cutting Off of an Area, Determinate Section, Tangencies, Inclinations & Plane Loci (12 books) (apud Pappum, Synagoge VII, Hultsch II pp. 636, 640–672 & Lemmas…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Cutting Off of a Ratio, Cutting Off of an Area, Determinate Section, Tangencies, Inclinations & Plane Loci (12 books)",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "bib": {
+        "citation_key": "apollonius_cutting_off_ratio"
+      },
+      "labels": [
+        "cite-apollonius-cutting-off-ratio"
+      ]
+    },
+    "bibliography/archimedes-method-spirals": {
+      "id": "bibliography/archimedes-method-spirals",
+      "docname": "bibliography/archimedes-method-spirals",
+      "type": "reference",
+      "title": "On Spirals, Book of Lemmas (Arbelos), Semi-Regular Polyhedra & Equilibria of Planes",
+      "url": "https://geometor.github.io/pappus/bibliography/archimedes-method-spirals.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Archimedes of Syracuse — On Spirals, Book of Lemmas (Arbelos), Semi-Regular Polyhedra & Equilibria of Planes (apud Pappum, Synagoge IV pp. 208–245, V pp. 352–358, VIII p. 1060) [3rd cent. BCE] Key…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "On Spirals, Book of Lemmas (Arbelos), Semi-Regular Polyhedra & Equilibria of Planes",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1060"
+      },
+      "bib": {
+        "citation_key": "archimedes_method_spirals"
+      },
+      "labels": [
+        "cite-archimedes-method-spirals"
+      ]
+    },
+    "bibliography/aristaeus-solid-loci": {
+      "id": "bibliography/aristaeus-solid-loci",
+      "docname": "bibliography/aristaeus-solid-loci",
+      "type": "reference",
+      "title": "Five Books of Solid Loci (Τόποι στερεοί, 5 books — lost)",
+      "url": "https://geometor.github.io/pappus/bibliography/aristaeus-solid-loci.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Aristaeus the Elder — Five Books of Solid Loci (Τόποι στερεοί, 5 books — lost) (apud Pappum, Synagoge VII, Hultsch II pp. 636, 670–678) [fl. c. 320 BCE] Key: aristaeus:solid-loci Pre-Apollonian treatise on conic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Five Books of Solid Loci (Τόποι στερεοί, 5 books — lost)",
+      "facets": {
+        "author": "Aristaeus the Elder",
+        "year": "-320",
+        "year_sort": -320,
+        "year_label": "ca. 320 BCE",
+        "year_display": "ca. 320 BCE"
+      },
+      "bib": {
+        "citation_key": "aristaeus_solid_loci"
+      },
+      "labels": [
+        "cite-aristaeus-solid-loci"
+      ]
+    },
+    "bibliography/descartes-geometrie": {
+      "id": "bibliography/descartes-geometrie",
+      "docname": "bibliography/descartes-geometrie",
+      "type": "reference",
+      "title": "La Géométrie",
+      "url": "https://geometor.github.io/pappus/bibliography/descartes-geometrie.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "René Descartes — La Géométrie (Leiden, 1637, Book I: The Pappus Locus Problem) [1637] Key: descartes:geometrie Inaugurated analytic coordinate geometry specifically to solve the generalized n-line Pappus locus…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "La Géométrie",
+      "facets": {
+        "author": "René Descartes",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1588"
+      },
+      "bib": {
+        "citation_key": "descartes_geometrie"
+      },
+      "labels": [
+        "cite-descartes-geometrie"
+      ]
+    },
+    "bibliography/euclid-data": {
+      "id": "bibliography/euclid-data",
+      "docname": "bibliography/euclid-data",
+      "type": "reference",
+      "title": "Data (Δεδομένα)",
+      "url": "https://geometor.github.io/pappus/bibliography/euclid-data.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Euclid — Data (Δεδομένα) (First treatise of the Treasury of Analysis, Synagoge VII, Hultsch II pp. 636–638) [c. 300 BCE] Key: euclid:data 90 propositions on magnitudes given in magnitude, ratio, species, or…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Data (Δεδομένα)",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_data"
+      },
+      "labels": [
+        "cite-euclid-data"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Elements (Στοιχεῖα, Books I–XIII)",
+      "url": "https://geometor.github.io/pappus/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Euclid — Elements (Στοιχεῖα, Books I–XIII) (Alexandria, c. 300 BCE; geometor/euclid & geometor/elements) [c. 300 BCE] Key: euclid:elements Axiomatic foundation generalized and supplemented across Pappus’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Elements (Στοιχεῖα, Books I–XIII)",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/euclid-porisms": {
+      "id": "bibliography/euclid-porisms",
+      "docname": "bibliography/euclid-porisms",
+      "type": "reference",
+      "title": "Porisms (Πορίσματα, 3 books — lost)",
+      "url": "https://geometor.github.io/pappus/bibliography/euclid-porisms.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Euclid — Porisms (Πορίσματα, 3 books — lost) (apud Pappum, Synagoge VII, Hultsch II pp. 648–660 & Lemmas VII.127–164, pp. 866–918) [c. 300 BCE] Key: euclid:porisms Lost three-book masterpiece of 171…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Porisms (Πορίσματα, 3 books — lost)",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_porisms"
+      },
+      "labels": [
+        "cite-euclid-porisms"
+      ]
+    },
+    "bibliography/euclid-surface-loci": {
+      "id": "bibliography/euclid-surface-loci",
+      "docname": "bibliography/euclid-surface-loci",
+      "type": "reference",
+      "title": "Surface Loci (Τόποι πρὸς ἐπιφανείᾳ, 2 books — lost)",
+      "url": "https://geometor.github.io/pappus/bibliography/euclid-surface-loci.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Euclid — Surface Loci (Τόποι πρὸς ἐπιφανείᾳ, 2 books — lost) (apud Pappum, Synagoge VII, Hultsch II p. 636 & Lemmas VII.235–242, pp. 1004–1014) [c. 300 BCE] Key: euclid:surface-loci Lost two-book treatise…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Surface Loci (Τόποι πρὸς ἐπιφανείᾳ, 2 books — lost)",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1008"
+      },
+      "bib": {
+        "citation_key": "euclid_surface_loci"
+      },
+      "labels": [
+        "cite-euclid-surface-loci"
+      ]
+    },
+    "bibliography/heath-1921": {
+      "id": "bibliography/heath-1921",
+      "docname": "bibliography/heath-1921",
+      "type": "reference",
+      "title": "A History of Greek Mathematics, Vol. II: From Aristarchus to Diophantus",
+      "url": "https://geometor.github.io/pappus/bibliography/heath-1921.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Sir Thomas Little Heath — A History of Greek Mathematics, Vol. II: From Aristarchus to Diophantus (Oxford: Clarendon Press, 1921, Ch. XIX: Pappus of Alexandria, pp. 355–439) [1921] Key: heath:1921 Comprehensive…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "A History of Greek Mathematics, Vol. II: From Aristarchus to Diophantus",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-270",
+        "year_sort": -270,
+        "year_label": "ca. 270 BCE",
+        "year_display": "ca. 270 BCE",
+        "edition_year": "1921"
+      },
+      "bib": {
+        "citation_key": "heath_1921"
+      },
+      "labels": [
+        "cite-heath-1921"
+      ]
+    },
+    "bibliography/heath-1926": {
+      "id": "bibliography/heath-1926",
+      "docname": "bibliography/heath-1926",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/pappus/bibliography/heath-1926.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Sir Thomas Little Heath — The Thirteen Books of Euclid’s Elements (2nd ed., 3 vols., Cambridge University Press, 1926; geometor/euclid) [1926] Key: heath:1926 Primary Euclidean commentary in geometor/euclid…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "heath_1926"
+      },
+      "labels": [
+        "cite-heath-1926"
+      ]
+    },
+    "bibliography/heron-mechanica": {
+      "id": "bibliography/heron-mechanica",
+      "docname": "bibliography/heron-mechanica",
+      "type": "reference",
+      "title": "Mechanics (Μηχανικά) & Baroulkos (Βαρουλκός)",
+      "url": "https://geometor.github.io/pappus/bibliography/heron-mechanica.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Hero of Alexandria — Mechanics (Μηχανικά) & Baroulkos (Βαρουλκός) (apud Pappum, Synagoge VIII, Hultsch III pp. 1022–1073, 1104–1115) [1st cent. CE] Key: heron:mechanica Principal Greek source for the five simple…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Mechanics (Μηχανικά) & Baroulkos (Βαρουλκός)",
+      "facets": {
+        "author": "Hero of Alexandria",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE",
+        "edition_year": "1115"
+      },
+      "bib": {
+        "citation_key": "heron_mechanica"
+      },
+      "labels": [
+        "cite-heron-mechanica"
+      ]
+    },
+    "bibliography/hultsch-1876": {
+      "id": "bibliography/hultsch-1876",
+      "docname": "bibliography/hultsch-1876",
+      "type": "reference",
+      "title": "Pappi Alexandrini Collectionis quae supersunt, Vol. I (Books II–V)",
+      "url": "https://geometor.github.io/pappus/bibliography/hultsch-1876.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Pappus of Alexandria (ed. Friedrich Hultsch) — Pappi Alexandrini Collectionis quae supersunt, Vol. I (Books II–V) (Berlin: Weidmann, 1876, pp. 2–473) [1876] Key: hultsch:1876 Standard critical Greek edition with…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Pappi Alexandrini Collectionis quae supersunt, Vol. I (Books II–V)",
+      "facets": {
+        "author": "Pappus of Alexandria (ed. Friedrich Hultsch)",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1876"
+      },
+      "bib": {
+        "citation_key": "hultsch_1876"
+      },
+      "labels": [
+        "cite-hultsch-1876"
+      ]
+    },
+    "bibliography/hultsch-1877": {
+      "id": "bibliography/hultsch-1877",
+      "docname": "bibliography/hultsch-1877",
+      "type": "reference",
+      "title": "Pappi Alexandrini Collectionis quae supersunt, Vol. II (Books VI–VII)",
+      "url": "https://geometor.github.io/pappus/bibliography/hultsch-1877.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Pappus of Alexandria (ed. Friedrich Hultsch) — Pappi Alexandrini Collectionis quae supersunt, Vol. II (Books VI–VII) (Berlin: Weidmann, 1877, pp. 474–1016) [1877] Key: hultsch:1877 Standard critical Greek…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Pappi Alexandrini Collectionis quae supersunt, Vol. II (Books VI–VII)",
+      "facets": {
+        "author": "Pappus of Alexandria (ed. Friedrich Hultsch)",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1877"
+      },
+      "bib": {
+        "citation_key": "hultsch_1877"
+      },
+      "labels": [
+        "cite-hultsch-1877"
+      ]
+    },
+    "bibliography/hultsch-1878": {
+      "id": "bibliography/hultsch-1878",
+      "docname": "bibliography/hultsch-1878",
+      "type": "reference",
+      "title": "Pappi Alexandrini Collectionis quae supersunt, Vol. III (Book VIII & Index Graecitatis)",
+      "url": "https://geometor.github.io/pappus/bibliography/hultsch-1878.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Pappus of Alexandria (ed. Friedrich Hultsch) — Pappi Alexandrini Collectionis quae supersunt, Vol. III (Book VIII & Index Graecitatis) (Berlin: Weidmann, 1878, pp. 1022–1289) [1878] Key: hultsch:1878 Standard…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Pappi Alexandrini Collectionis quae supersunt, Vol. III (Book VIII & Index Graecitatis)",
+      "facets": {
+        "author": "Pappus of Alexandria (ed. Friedrich Hultsch)",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1878"
+      },
+      "bib": {
+        "citation_key": "hultsch_1878"
+      },
+      "labels": [
+        "cite-hultsch-1878"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/pappus/bibliography/",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Works cited and referenced inside the original treatises (through 350).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "codex-bibliography",
+        "bibliography"
+      ]
+    },
+    "bibliography/nicomachus-introductio": {
+      "id": "bibliography/nicomachus-introductio",
+      "docname": "bibliography/nicomachus-introductio",
+      "type": "reference",
+      "title": "Introduction to Arithmetic (Ἀριθμητικὴ Εἰσαγωγή, Book II)",
+      "url": "https://geometor.github.io/pappus/bibliography/nicomachus-introductio.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Nicomachus of Gerasa — Introduction to Arithmetic (Ἀριθμητικὴ Εἰσαγωγή, Book II) (Synagoge III, Hultsch I pp. 68–105) [c. 100 CE] Key: nicomachus:introductio Source for the ten Pythagorean and Neo-Pythagorean…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Introduction to Arithmetic (Ἀριθμητικὴ Εἰσαγωγή, Book II)",
+      "facets": {
+        "author": "Nicomachus of Gerasa",
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE"
+      },
+      "bib": {
+        "citation_key": "nicomachus_introductio"
+      },
+      "labels": [
+        "cite-nicomachus-introductio"
+      ]
+    },
+    "bibliography/zenodorus-isoperimetric": {
+      "id": "bibliography/zenodorus-isoperimetric",
+      "docname": "bibliography/zenodorus-isoperimetric",
+      "type": "reference",
+      "title": "On Isoperimetric Figures (Περὶ ἰσοπεριμέτρων σχημάτων — fragments)",
+      "url": "https://geometor.github.io/pappus/bibliography/zenodorus-isoperimetric.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Zenodorus — On Isoperimetric Figures (Περὶ ἰσοπεριμέτρων σχημάτων — fragments) (apud Pappum, Synagoge V, Hultsch I pp. 308–350) [2nd cent. BCE] Key: zenodorus:isoperimetric Hellenistic treatise on planar and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "On Isoperimetric Figures (Περὶ ἰσοπεριμέτρων σχημάτων — fragments)",
+      "facets": {
+        "author": "Zenodorus",
+        "year": "-180",
+        "year_sort": -180,
+        "year_label": "ca. 180 BCE",
+        "year_display": "ca. 180 BCE"
+      },
+      "bib": {
+        "citation_key": "zenodorus_isoperimetric"
+      },
+      "labels": [
+        "cite-zenodorus-isoperimetric"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -38,6 +489,22 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "Changelog"
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/pappus/concordance.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following pappus.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "pappus-concordance",
+        "cite-steiner-1832"
+      ]
     },
     "demos/index": {
       "id": "demos/index",
@@ -217,6 +684,55 @@
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "Modules"
     },
+    "sources/commandino-1588": {
+      "id": "sources/commandino-1588",
+      "docname": "sources/commandino-1588",
+      "type": "source_record",
+      "title": "Pappi Alexandrini Mathematicae Collectiones a Federico Commandino Urbinate in Latinum conversae et commentariis illustratae",
+      "url": "https://geometor.github.io/pappus/sources/commandino-1588.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Federico Commandino (trans.) — Pappi Alexandrini Mathematicae Collectiones a Federico Commandino Urbinate in Latinum conversae et commentariis illustratae (Pesaro: Hieronymus Concordia, 1588; reissued Venice…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Pappi Alexandrini Mathematicae Collectiones a Federico Commandino Urbinate in Latinum conversae et commentariis illustratae",
+      "facets": {
+        "author": "Federico Commandino (trans.)",
+        "year": "1588",
+        "year_sort": 1588,
+        "year_display": "1588",
+        "edition_year": "1660"
+      },
+      "bib": {
+        "citation_key": "commandino_1588"
+      },
+      "labels": [
+        "cite-commandino-1588"
+      ]
+    },
+    "sources/hilbert-1899": {
+      "id": "sources/hilbert-1899",
+      "docname": "sources/hilbert-1899",
+      "type": "source_record",
+      "title": "Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/pappus/sources/hilbert-1899.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "David Hilbert — Grundlagen der Geometrie (Leipzig: Teubner, 1899, Ch. V–VI; geometor/hilbert) [1899] Key: hilbert:1899 Demonstrated in geometor/hilbert that Pappus’s Hexagon Theorem (Pascalischer Satz for two…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Grundlagen der Geometrie",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
     "sources/hultsch-1877-pappus-vol2": {
       "id": "sources/hultsch-1877-pappus-vol2",
       "docname": "sources/hultsch-1877-pappus-vol2",
@@ -258,42 +774,54 @@
         "sources"
       ]
     },
-    "synagoge/bibliography": {
-      "id": "synagoge/bibliography",
-      "docname": "synagoge/bibliography",
-      "type": "apparatus",
-      "title": "Bibliography — Primary Editions & Sources",
-      "url": "https://geometor.github.io/pappus/synagoge/bibliography.html",
+    "sources/pascal-essai-coniques": {
+      "id": "sources/pascal-essai-coniques",
+      "docname": "sources/pascal-essai-coniques",
+      "type": "source_record",
+      "title": "Essai pour les coniques (Hexagrammum Mysticum)",
+      "url": "https://geometor.github.io/pappus/sources/pascal-essai-coniques.html",
       "kicker": "GEOMETOR • pappus",
-      "description": "Critical register of 100% public-domain primary editions, Renaissance and modern translations, classical treatises summarized in the Synagoge, and projective descendants. Every :cite: reference in the Codex resolves directly to its anchor…",
-      "description_source": "fallback",
+      "description": "Blaise Pascal — Essai pour les coniques (Hexagrammum Mysticum) (Paris, February 1640) [1640] Key: pascal:essai-coniques Generalized Pappus’s two-line Hexagon Theorem (Synagoge VII.138–139) to any smooth conic…",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image_alt": "Bibliography — Primary Editions & Sources",
+      "image_alt": "Essai pour les coniques (Hexagrammum Mysticum)",
+      "facets": {
+        "author": "Blaise Pascal",
+        "year": "1640",
+        "year_sort": 1640,
+        "year_display": "1640"
+      },
+      "bib": {
+        "citation_key": "pascal_essai_coniques"
+      },
       "labels": [
-        "codex-bibliography",
-        "bibliography",
-        "cite-hultsch-1876",
-        "cite-hultsch-1877",
-        "cite-hultsch-1878",
-        "cite-commandino-1588",
-        "cite-heath-1921",
-        "cite-heath-1926",
-        "cite-euclid-elements",
-        "cite-euclid-data",
-        "cite-euclid-porisms",
-        "cite-euclid-surface-loci",
-        "cite-apollonius-conics",
-        "cite-apollonius-cutting-off-ratio",
-        "cite-aristaeus-solid-loci",
-        "cite-archimedes-method-spirals",
-        "cite-nicomachus-introductio",
-        "cite-zenodorus-isoperimetric",
-        "cite-heron-mechanica",
-        "cite-proclus-in-euclidem",
-        "cite-descartes-geometrie",
-        "cite-pascal-essai-coniques",
-        "cite-steiner-1832",
-        "cite-hilbert-1899"
+        "cite-pascal-essai-coniques"
+      ]
+    },
+    "sources/proclus-in-euclidem": {
+      "id": "sources/proclus-in-euclidem",
+      "docname": "sources/proclus-in-euclidem",
+      "type": "source_record",
+      "title": "In Primum Euclidis Elementorum Librum Commentarii",
+      "url": "https://geometor.github.io/pappus/sources/proclus-in-euclidem.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Proclus Diadochus — In Primum Euclidis Elementorum Librum Commentarii (ed. Friedlein 1873; geometor/proclus) [c. 470 CE] Key: proclus:in-euclidem Companion GEOMETOR codex preserving Pappus’s symmetry proof of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "In Primum Euclidis Elementorum Librum Commentarii",
+      "facets": {
+        "author": "Proclus Diadochus",
+        "year": "470",
+        "year_sort": 470,
+        "year_label": "ca. 470 CE",
+        "year_display": "ca. 470 CE",
+        "edition_year": "1873"
+      },
+      "bib": {
+        "citation_key": "proclus_in_euclidem"
+      },
+      "labels": [
+        "cite-proclus-in-euclidem"
       ]
     },
     "synagoge/book_03/cube_duplication/el": {
@@ -3941,32 +4469,33 @@
   "labels": {
     "about": "about/index",
     "about-index": "about/index",
+    "cite-apollonius-conics": "bibliography/apollonius-conics",
+    "cite-apollonius-cutting-off-ratio": "bibliography/apollonius-cutting-off-ratio",
+    "cite-archimedes-method-spirals": "bibliography/archimedes-method-spirals",
+    "cite-aristaeus-solid-loci": "bibliography/aristaeus-solid-loci",
+    "cite-descartes-geometrie": "bibliography/descartes-geometrie",
+    "cite-euclid-data": "bibliography/euclid-data",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-euclid-porisms": "bibliography/euclid-porisms",
+    "cite-euclid-surface-loci": "bibliography/euclid-surface-loci",
+    "cite-heath-1921": "bibliography/heath-1921",
+    "cite-heath-1926": "bibliography/heath-1926",
+    "cite-heron-mechanica": "bibliography/heron-mechanica",
+    "cite-hultsch-1876": "bibliography/hultsch-1876",
+    "cite-hultsch-1877": "bibliography/hultsch-1877",
+    "cite-hultsch-1878": "bibliography/hultsch-1878",
+    "codex-bibliography": "bibliography/index",
+    "bibliography": "bibliography/index",
+    "cite-nicomachus-introductio": "bibliography/nicomachus-introductio",
+    "cite-zenodorus-isoperimetric": "bibliography/zenodorus-isoperimetric",
+    "pappus-concordance": "concordance",
+    "cite-steiner-1832": "concordance",
+    "cite-commandino-1588": "sources/commandino-1588",
+    "cite-hilbert-1899": "sources/hilbert-1899",
     "source-hultsch-1877-pappus-vol2": "sources/hultsch-1877-pappus-vol2",
     "sources": "sources/index",
-    "codex-bibliography": "synagoge/bibliography",
-    "bibliography": "synagoge/bibliography",
-    "cite-hultsch-1876": "synagoge/bibliography",
-    "cite-hultsch-1877": "synagoge/bibliography",
-    "cite-hultsch-1878": "synagoge/bibliography",
-    "cite-commandino-1588": "synagoge/bibliography",
-    "cite-heath-1921": "synagoge/bibliography",
-    "cite-heath-1926": "synagoge/bibliography",
-    "cite-euclid-elements": "synagoge/bibliography",
-    "cite-euclid-data": "synagoge/bibliography",
-    "cite-euclid-porisms": "synagoge/bibliography",
-    "cite-euclid-surface-loci": "synagoge/bibliography",
-    "cite-apollonius-conics": "synagoge/bibliography",
-    "cite-apollonius-cutting-off-ratio": "synagoge/bibliography",
-    "cite-aristaeus-solid-loci": "synagoge/bibliography",
-    "cite-archimedes-method-spirals": "synagoge/bibliography",
-    "cite-nicomachus-introductio": "synagoge/bibliography",
-    "cite-zenodorus-isoperimetric": "synagoge/bibliography",
-    "cite-heron-mechanica": "synagoge/bibliography",
-    "cite-proclus-in-euclidem": "synagoge/bibliography",
-    "cite-descartes-geometrie": "synagoge/bibliography",
-    "cite-pascal-essai-coniques": "synagoge/bibliography",
-    "cite-steiner-1832": "synagoge/bibliography",
-    "cite-hilbert-1899": "synagoge/bibliography",
+    "cite-pascal-essai-coniques": "sources/pascal-essai-coniques",
+    "cite-proclus-in-euclidem": "sources/proclus-in-euclidem",
     "sec-b3-en-golden-semicircle": "synagoge/book_03/golden_means/index",
     "synagoge-b3-en": "synagoge/book_03/index",
     "synagoge-b3-notes": "synagoge/book_03/notes",
