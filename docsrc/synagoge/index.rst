@@ -106,7 +106,6 @@ Scholarly Apparatus
    :caption: Apparatus
 
    concordance
-   bibliography
    people/index
    glossary
 

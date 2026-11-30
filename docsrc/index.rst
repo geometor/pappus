@@ -56,7 +56,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <synagoge/people/index>` — Pappus, Euclid, Apollonius, Archimedes, Hultsch, Commandino, Steiner, and Pascal
-      * :doc:`Concordance <synagoge/concordance>` & :doc:`Bibliography <synagoge/bibliography>` — Hultsch–Commandino–folio mapping and critical editions
+      * :doc:`Concordance <synagoge/concordance>` & :doc:`Bibliography </bibliography/index>` — Hultsch–Commandino–folio mapping and critical editions
       * :doc:`Glossary <synagoge/glossary>` — Classical Greek analytic and projective terms
 
    .. container:: home-col
@@ -76,3 +76,5 @@ Reference & Project
    usage/index
    demos/index
    about/index
+   concordance
+   bibliography/index
