@@ -15,45 +15,13 @@ Pappus of Alexandria
 Works in This Archive
 ---------------------
 
-.. container:: home-book-hero
+.. card:: synagoge/index
+   :layout: hero
+   :highlights: Book III (Means & Solids) <synagoge/book_03/index>, Book VII (Treasury of Analysis) <synagoge/book_07/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: _static/constructions/pappus_arbelos_chain.svg
-         :alt: Pappus's ancient theorem on the arbelos circle chain
-         :target: synagoge/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Bilingual Critical Edition · Books III, IV, V, VII & VIII · 35 Atomic Units
-
-      **Mathematical Collection (*Μαθηματικὴ Συναγωγή*)** — Surveys classical geometry and mechanics from Friedrich Hultsch's Greek text and Federico Commandino's Latin edition: semicircle means, the *arbelos* circle chain, honeycomb isoperimetry, the Hellenistic *Treasury of Analysis*, and architectonic mechanics.
-
-      .. container:: home-actions
-
-         * :doc:`Open the Synagoge → <synagoge/index>`
-         * :doc:`Book III (Means & Solids) → <synagoge/book_03/index>`
-         * :doc:`Book VII (Treasury of Analysis) → <synagoge/book_07/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/constructions/golden_pappus.svg
-         :alt: Golden Ratio projectivity in Pappus's Hexagon over Q(phi)
-         :target: theorems/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Exact Symbolic Catalog · SymPy & geometor.model · 24 Vector Plates
-
-      **Constructive Projective & Classical Theorems** — Executable exact-algebra investigations of Pappus's Hexagon Theorem, Jakob Steiner's six-line configuration, cross-ratio invariance, complete-quadrilateral harmonic conjugates, and Pascal's *Hexagrammum Mysticum*.
-
-      .. container:: home-actions
-
-         * :doc:`Explore Theorems → <theorems/index>`
-         * :doc:`Hexagon Theorem → <theorems/hexagon-theorem/index>`
-         * :doc:`Cross-Ratios & Harmonics → <theorems/cross-ratios-harmonics/index>`
+.. card:: theorems/index
+   :layout: hero
+   :highlights: Hexagon Theorem <theorems/hexagon-theorem/index>, Cross-Ratios & Harmonics <theorems/cross-ratios-harmonics/index>
 
 Key Features
 ------------
