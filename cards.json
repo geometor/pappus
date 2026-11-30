@@ -490,19 +490,44 @@
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "Changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/pappus/concordance.html",
+      "url": "https://geometor.github.io/pappus/concordance/",
       "kicker": "GEOMETOR • pappus",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following pappus.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "pappus-concordance",
+        "pappus-concordance"
+      ]
+    },
+    "concordance/steiner-1832": {
+      "id": "concordance/steiner-1832",
+      "docname": "concordance/steiner-1832",
+      "type": "reference",
+      "title": "Steiner 1832",
+      "url": "https://geometor.github.io/pappus/concordance/steiner-1832.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Jakob Steiner (1832) — Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander Jakob Steiner — Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander (Berlin…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Steiner 1832",
+      "facets": {
+        "year": "1832",
+        "year_sort": 1832,
+        "year_display": "1832",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "steiner_1832"
+      },
+      "labels": [
         "cite-steiner-1832"
       ]
     },
@@ -755,6 +780,9 @@
           "Greek",
           "Latin"
         ]
+      },
+      "bib": {
+        "citation_key": "hultsch_1877_pappus_vol2"
       },
       "labels": [
         "source-hultsch-1877-pappus-vol2"
@@ -4488,8 +4516,8 @@
     "bibliography": "bibliography/index",
     "cite-nicomachus-introductio": "bibliography/nicomachus-introductio",
     "cite-zenodorus-isoperimetric": "bibliography/zenodorus-isoperimetric",
-    "pappus-concordance": "concordance",
-    "cite-steiner-1832": "concordance",
+    "pappus-concordance": "concordance/index",
+    "cite-steiner-1832": "concordance/steiner-1832",
     "cite-commandino-1588": "sources/commandino-1588",
     "cite-hilbert-1899": "sources/hilbert-1899",
     "source-hultsch-1877-pappus-vol2": "sources/hultsch-1877-pappus-vol2",
