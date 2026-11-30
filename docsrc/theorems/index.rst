@@ -1,6 +1,9 @@
 :navigation: header
 :order: 15
 :nav_title: Theorems
+:kicker: Exact Symbolic Catalog · SymPy & geometor.model · 24 Vector Plates
+:description: Executable exact-algebra investigations of Pappus's Hexagon Theorem, Jakob Steiner's six-line configuration, cross-ratio invariance.
+:card_image: _static/constructions/golden_pappus.svg
 
 Theorems
 ========

@@ -13,6 +13,9 @@
 :folio: 0031
 :tracks: English: index | Greek: title-el
 :excerpt: Pappus's late-antique Alexandrian compendium synthesizing the Greek Treasury of Analysis, projective cross-ratio and hexagon lemmas, semicircle means, arbelos circle chains, and architectonic mechanics.
+:kicker: Bilingual Critical Edition · Books III, IV, V, VII & VIII · 35 Atomic Units
+:description: Surveys classical geometry and mechanics from Friedrich Hultsch's Greek text and Federico Commandino's Latin edition: semicircle means, the arbelos circle chain, honeycomb isoperimetry, the…
+:card_image: _static/constructions/pappus_arbelos_chain.svg
 
 .. _synagoge-codex:
 
