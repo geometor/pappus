@@ -795,7 +795,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/pappus/sources/",
       "kicker": "GEOMETOR • pappus",
-      "description_source": "empty",
+      "description": "Mathematical Collection is transcribed directly from Public Domain archival scans indexed in resources/synagoge/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
