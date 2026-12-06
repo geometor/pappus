@@ -1,0 +1,12 @@
+Folio 0209 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0209
+:page: 176
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. I, p. 176) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_04/prop_01_area_theorem
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. I (Berlin: Weidmann, 1876).

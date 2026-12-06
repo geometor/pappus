@@ -1,0 +1,13 @@
+:folio: 0420
+:page: 874
+:book: Book VII
+:unit: synagoge/book_07/prop_131_harmonic
+:language: el
+:kind: body
+:status: ok
+:title: Synagoge Book VII — Greek Folio 0420 (Hultsch p. 874)
+
+**199. ε΄.** Ἐὰν ᾖ καταγραφὴ ἡ ΑΒΓΔΕΖΗΘ, γίνεται ὡς ἡ ΑΔ πρὸς τὴν ΔΓ, οὕτως ἡ ΑΒ πρὸς τὴν ΒΓ. ἔστω οὖν
+ὡς ἡ ΑΔ πρὸς τὴν ΔΓ, οὕτως ἡ ΑΒ πρὸς τὴν ΒΓ· ὅτι εὐθεῖά ἐστιν ἡ διὰ τῶν Α Η Θ.
+
+Ἤχθω διὰ τοῦ Η τῇ ΑΔ παράλληλος ἡ ΚΛ. ἐπεὶ

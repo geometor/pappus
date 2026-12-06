@@ -1,0 +1,9 @@
+Folio 0414 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0414
+:page: 868
+:kind: bound_with
+
+Non-published witness leaf (unselected Greek leaf, Hultsch Vol. II, p. 868) outside the curated Greek propositions of Book VII.

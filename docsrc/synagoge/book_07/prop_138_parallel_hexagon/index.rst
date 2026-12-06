@@ -4,6 +4,7 @@
 :title: Proposition 138: Pappus Hexagon on Parallel Carriers
 :canonical_id: Syn. VII.138
 :folio: hultsch_1877_vol2:0430
+:folios: hultsch_1877_vol2:0430, synagoge:0276
 :excerpt: Lemma XII to Euclid's Porisms: Pappus's hexagon theorem when the two carrier lines are parallel, yielding the parallel Steiner star point S+ = (90/73, 38/73).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -11,9 +12,6 @@ Proposition 138: Pappus Hexagon on Parallel Carriers
 ====================================================
 
 .. rubric:: *Synagoge* Book VII, Proposition 138 / Ch. 206 (:cite:`Hultsch II, p. 884 <hultsch-1877>`, Lemma XII to Euclid's *Porisms*) · Original English Translation
-
-.. folio:: hultsch_1877_vol2:0430
-   :page: 884
 
 .. picture:: /_static/constructions/pappus_parallel_steiner.svg
    :alt: Synagoge Book VII Proposition 138 — Parallel Carriers and Even Steiner Point S+ = (90/73, 38/73)
@@ -29,10 +27,6 @@ and as :math:`\Gamma E, H\Theta` is to :math:`\Gamma H, \Theta E`, so is :math:`
 
 Archival Plate (*Hultsch Vol. III, Appendix IV, p. 1264*)
 ---------------------------------------------------------
-
-.. picture:: 0276.g2.png
-   :alt: Archival woodcut plate 0276.g2 — Projective transversal triangle lemma (Hultsch III, p. 1264)
-   :caption: Original Hultsch bitmap (folio 0276, p. 1264): transversal proportion lemma λεγμθη supporting Props. 138–143.
 
 .. picture:: 0276.g2.svg
    :alt: Calibrated interactive vector plate 0276.g2 — Projective transversal triangle

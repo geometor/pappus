@@ -1,0 +1,9 @@
+Folio 0030 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0030
+:page: p. 23 (Praefatio)
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Praefatio, p. 23 (Praefatio)): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

@@ -1,0 +1,9 @@
+Folio 0004 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0004
+:page: [Endpaper]
+:kind: archive_boilerplate
+
+Archive digitization notice, library stamp, or physical binding cover scan (0004).

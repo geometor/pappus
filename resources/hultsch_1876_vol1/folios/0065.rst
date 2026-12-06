@@ -1,0 +1,10 @@
+:folio: 0065
+:page: 32
+:book: Book III
+:unit: synagoge/book_03/preface
+:language: el
+:kind: body
+:status: ok
+:title: Synagoge Book III — Greek Folio 0065 (Hultsch p. 32)
+
+θεωρίας, ἠξίου δὲ καὶ ἡμᾶς ὁ ἀνὴρ ἐπισκεψαμένους ἀποκρίνασθαι περὶ τῆς ὑπʼ αὐτοῦ γενηθείσης κατασκευῆς, ἥτις ἔχει τὸν τρόπον τοῦτον.

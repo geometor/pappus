@@ -1,0 +1,13 @@
+:folio: 0170
+:page: 1158
+:section: Supplementa I
+:language: el
+:kind: plate
+:status: ok
+:title: Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1158)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa I, p. 1158.
+
+.. picture:: 0170.g1.svg
+   :alt: Supplementa I (Anonymi de figuris isoperimetris, p. 1158) — Circle area exceeding isoperimetric polygons.
+   :caption: Supplementa I (Anonymi de figuris isoperimetris, p. 1158) — Circle area exceeding isoperimetric polygons.

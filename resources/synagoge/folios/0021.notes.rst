@@ -1,0 +1,9 @@
+Folio 0021 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0021
+:page: p. 14 (Praefatio)
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Praefatio, p. 14 (Praefatio)): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

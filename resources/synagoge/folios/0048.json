@@ -1,0 +1,22 @@
+{
+  "folio": "0048",
+  "edition": "synagoge",
+  "page": "1039",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0048.g1.png",
+      "svg_file": "0048.g1.svg",
+      "bbox": [
+        254,
+        821,
+        565,
+        712
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Book VIII Prop. 2 — Cyclic inscribed-triangle centroid invariance diagram (Hultsch III, p. 1039)."
+    }
+  ]
+}

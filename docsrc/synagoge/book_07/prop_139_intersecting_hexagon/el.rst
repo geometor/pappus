@@ -4,6 +4,7 @@
 :title: Πρότασις ρλθ΄ · Συμπίπτουσαι εὐθεῖαι
 :canonical_id: Syn. VII.139.el
 :folio: hultsch_1877_vol2:0432
+:folios: hultsch_1877_vol2:0432, synagoge:0415
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b7-el-hexagon-theorems:
@@ -12,9 +13,6 @@
 ====================================
 
 .. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. σζ΄, Πρότασις ρλθ΄ (:cite:`Hultsch II, p. 886 <hultsch-1877>`)
-
-.. folio:: hultsch_1877_vol2:0432
-   :page: 886
 
 .. picture:: /_static/constructions/pappus_hexagon.svg
    :alt: Πάππου Συναγωγῆς Ζ΄ ρλθ΄ — Τὸ τῆς εὐθυγραμμίας θεώρημα ἐπὶ δύο τεμνουσῶν εὐθειῶν

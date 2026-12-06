@@ -1,0 +1,9 @@
+Folio 0072 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0072
+:page: 1063
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Book VIII, 1063): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

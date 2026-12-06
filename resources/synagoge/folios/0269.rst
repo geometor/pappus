@@ -1,0 +1,10 @@
+:folio: 0269
+:page: 1257
+:language: la
+:kind: frontmatter
+:status: ok
+:title: Supplementa IV: Appendix Commentary on Book VII (Hultsch III, p. 1257)
+
+**APPENDIX — AD LIBRUM VII.**
+
+Opening of Friedrich Hultsch's critical Appendix IV commentary and projective lemma diagrams for *Synagoge* Book VII (Vol. III, pp. 1257–1276).

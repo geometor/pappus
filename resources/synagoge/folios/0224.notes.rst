@@ -1,0 +1,9 @@
+Folio 0224 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0224
+:page: 1212
+:kind: frontmatter
+
+Frontmatter / Appendix opener witness leaf (Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1212), Hultsch Vol. III, 1212).

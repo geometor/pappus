@@ -1,0 +1,22 @@
+{
+  "folio": "0063",
+  "edition": "synagoge",
+  "page": "1054",
+  "kind": "body",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0063.g1.png",
+      "svg_file": "0063.g1.svg",
+      "bbox": [
+        382,
+        875,
+        473,
+        357
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Book VIII Prop. 9 — Inclined plane sphere equilibrium geometry (Hultsch III, p. 1054)."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+:folio: 0154
+:page: 1142
+:section: Supplementa I
+:language: el
+:kind: plate
+:status: ok
+:title: Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1142)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa I, p. 1142.
+
+.. picture:: 0154.g1.svg
+   :alt: Supplementa I (Anonymi de figuris isoperimetris, p. 1142) — Equilateral isoperimetric polygon comparison.
+   :caption: Supplementa I (Anonymi de figuris isoperimetris, p. 1142) — Equilateral isoperimetric polygon comparison.

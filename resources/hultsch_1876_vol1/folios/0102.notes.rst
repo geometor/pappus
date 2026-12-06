@@ -1,0 +1,9 @@
+Folio 0102 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0102
+:page: 69
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. I, p. 69) outside the curated Greek propositions of Book III.

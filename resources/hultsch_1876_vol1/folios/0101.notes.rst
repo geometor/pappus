@@ -1,0 +1,12 @@
+Folio 0101 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0101
+:page: 68
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. I, p. 68) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_03/cube_duplication, synagoge/book_03/medieties_definitions
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. I (Berlin: Weidmann, 1876).

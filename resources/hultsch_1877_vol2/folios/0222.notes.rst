@@ -1,0 +1,9 @@
+Folio 0222 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0222
+:page: 677
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. II, p. 677) outside the curated Greek propositions of Book VII.

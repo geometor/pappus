@@ -1,0 +1,13 @@
+:folio: 0242
+:page: 1230
+:section: Supplementa IV (Appendix)
+:language: la
+:kind: plate
+:status: ok
+:title: Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1230)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa IV (Appendix), p. 1230.
+
+.. picture:: 0242.g1.svg
+   :alt: Appendix IV (p. 1230) — Book IV Prop. 34 angle trisection chord and conchoid auxiliary diagram.
+   :caption: Appendix IV (p. 1230) — Book IV Prop. 34 angle trisection chord and conchoid auxiliary diagram.

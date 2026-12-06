@@ -1,0 +1,12 @@
+Folio 0225 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0225
+:page: 680
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. II, p. 680) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_07/three_four_line_locus, synagoge/book_07/pappus_guldinus_centroid
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. II (Berlin: Weidmann, 1877).

@@ -1,0 +1,22 @@
+{
+  "folio": "0154",
+  "edition": "synagoge",
+  "page": "1142",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0154.g1.png",
+      "svg_file": "0154.g1.svg",
+      "bbox": [
+        495,
+        1234,
+        819,
+        414
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Supplementa I (Anonymi de figuris isoperimetris, p. 1142) — Equilateral isoperimetric polygon comparison."
+    }
+  ]
+}

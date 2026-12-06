@@ -1,0 +1,12 @@
+Folio 0089 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0089
+:page: 56
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. I, p. 56) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_03/locus_hierarchy, synagoge/book_03/cube_duplication
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. I (Berlin: Weidmann, 1876).

@@ -1,7 +1,8 @@
 :layout: book
 :title: Book V · Philological & Mathematical Notes
 :order: 91
-:folio: 0250
+:folio: hultsch_1876_vol1:0337
+:folios: hultsch_1876_vol1:0337, synagoge:0246, synagoge:0250
 
 .. _synagoge-b5-notes:
 
@@ -9,9 +10,6 @@ Book V · Philological & Mathematical Notes
 ==========================================
 
 .. rubric:: Historical Reception & Transmission
-
-.. folio:: 0250
-   :page: 1238
 
 1. Transmission of Zenodorus's Lost Treatise
 --------------------------------------------

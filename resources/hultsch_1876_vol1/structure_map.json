@@ -1,0 +1,1940 @@
+{
+  "edition": "hultsch_1876_vol1",
+  "book_docsrc": "synagoge",
+  "title": "Pappi Alexandrini Collectionis quae supersunt — Vol. I (Books II–V, ed. F. Hultsch, 1876)",
+  "books": {
+    "book_03": {
+      "summary_title": "Book III · Analytical Summary & Invariant Audit",
+      "summary_order": "90",
+      "summary_anchors": [
+        "synagoge-b3-summary"
+      ],
+      "notes_title": "Book III · Philological & Mathematical Notes",
+      "notes_order": "91",
+      "notes_anchors": [
+        "synagoge-b3-notes"
+      ],
+      "folios": "hultsch_1876_vol1:0063, synagoge:0224, synagoge:0232",
+      "svgs": []
+    },
+    "book_04": {
+      "summary_title": "Book IV · Analytical Summary & Invariant Audit",
+      "summary_order": "90",
+      "summary_anchors": [
+        "synagoge-b4-summary"
+      ],
+      "notes_title": "Book IV · Philological & Mathematical Notes",
+      "notes_order": "91",
+      "notes_anchors": [
+        "synagoge-b4-notes"
+      ],
+      "folios": "hultsch_1876_vol1:0209, synagoge:0235, synagoge:0242",
+      "svgs": [
+        "0242.g1.svg"
+      ]
+    },
+    "book_05": {
+      "summary_title": "Book V · Analytical Summary & Invariant Audit",
+      "summary_order": "90",
+      "summary_anchors": [
+        "synagoge-b5-summary"
+      ],
+      "notes_title": "Book V · Philological & Mathematical Notes",
+      "notes_order": "91",
+      "notes_anchors": [
+        "synagoge-b5-notes"
+      ],
+      "folios": "hultsch_1876_vol1:0337, synagoge:0246, synagoge:0250",
+      "svgs": []
+    }
+  },
+  "collections": [
+    {
+      "path": "book_03",
+      "meta": {
+        "navigation": "header",
+        "order": "3",
+        "type": "book",
+        "nav_title": "Book III",
+        "breadcrumb_title": "Book III · Three Means",
+        "layout": "book",
+        "book_subtitle": "Pappus of Alexandria · Synagoge III (ed. Hultsch I, pp. 30–84; App. IV, pp. 1212–1222)",
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "folio": "hultsch_1876_vol1:0063",
+        "folios": "hultsch_1876_vol1:0063, synagoge:0224",
+        "excerpt": "Address to Pandrosion, distinction between theorem and problem, threefold classification of geometric loci (plane, solid, linear), Delian cube duplication, classical medieties, and the unified semicircle construction."
+      },
+      "anchors": [
+        "synagoge-b3-en"
+      ],
+      "title": "Book III · Problem Hierarchy & The Three Means",
+      "rubric": "*Μαθηματικὴ Συναγωγή* Γ΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, pp. 30–84)",
+      "intro": [
+        ".. note::\n\n   **Edition Track (English)**: Complete critical English edition of Book III, translated freshly from Hultsch's Greek text. Atomic units cover the address to Pandrosion, the threefold locus hierarchy, the Delian cube-duplication constructions, the classical medieties definitions, and the unified semicircle exhibiting :math:`A \\cdot H = G^2`. Switch tracks above for **Greek (Hultsch 1876)**, **Summary**, or **Notes**."
+      ],
+      "title_page_lines": [
+        "**ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Γ΄**",
+        "*PAPPI ALEXANDRINI COLLECTIONIS LIBER TERTIUS*",
+        "|",
+        "**Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)",
+        "**Addressee**: :person:`Pandrosion of Alexandria <pandrosion>`",
+        "**Critical Greek Edition**: :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, Berlin: Weidmann, 1876, pp. 30–84; Vol. III App. IV, pp. 1212–1222)",
+        "**Latin Editio Princeps**: :cite:`Federico Commandino <commandino:1588>` (Pesaro, 1588)"
+      ],
+      "separator_before_collection": true,
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n   :maxdepth: 1\n   :caption: Book Synthesis\n\n   summary\n   notes"
+      ],
+      "epigraph": {
+        "quotes": [
+          "“Those of the ancients who wished to examine geometric inquiries with precision, most noble Pandrosion, judged it necessary to distinguish a problem from a theorem.”"
+        ],
+        "attribution": "— :person:`Pappus of Alexandria <pappus>`, *Synagoge* Book III, Chapter 1"
+      }
+    },
+    {
+      "path": "book_04",
+      "meta": {
+        "navigation": "header",
+        "order": "4",
+        "type": "book",
+        "nav_title": "Book IV",
+        "breadcrumb_title": "Book IV · Area & Arbelos",
+        "layout": "book",
+        "book_subtitle": "Pappus of Alexandria · Synagoge IV (ed. Hultsch I, pp. 176–232; App. IV, pp. 1223–1230)",
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "folio": "hultsch_1876_vol1:0209",
+        "folios": "hultsch_1876_vol1:0209, synagoge:0235",
+        "excerpt": "Pappus's parallelogram generalization of the Pythagorean theorem on arbitrary triangles and the five-proposition arbelos tangent circle chain establishing y_n = n * d_n."
+      },
+      "anchors": [
+        "synagoge-b4-en"
+      ],
+      "title": "Book IV · Generalized Area Theorem & The Arbelos Circle Chain",
+      "rubric": "*Μαθηματικὴ Συναγωγή* Δ΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, pp. 176–179, 208–232)",
+      "intro": [
+        ".. note::\n\n   **Edition Track (English)**: Complete critical English edition of Book IV's primary gems: Proposition 1 (the affine parallelogram generalization of the Pythagorean theorem) and Propositions 14–18 (broken into five atomic propositions on the shoemaker's knife circle chain with :math:`y_n = n\\,d_n`). Switch tracks above for **Greek (Hultsch 1876)**, **Summary**, or **Notes**."
+      ],
+      "title_page_lines": [
+        "**ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Δ΄**",
+        "*PAPPI ALEXANDRINI COLLECTIONIS LIBER QUARTUS*",
+        "|",
+        "**Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)",
+        "**Critical Greek Edition**: :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, Berlin: Weidmann, 1876, pp. 176–303; Vol. III App. IV, pp. 1223–1230)",
+        "**Latin Editio Princeps**: :cite:`Federico Commandino <commandino:1588>` (Pesaro, 1588)"
+      ],
+      "separator_before_collection": true,
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n   :maxdepth: 1\n   :caption: Book Synthesis\n\n   summary\n   notes"
+      ],
+      "epigraph": {
+        "quotes": [
+          "“And this theorem is far more universal than that proved in the Elements concerning squares on right-angled triangles.”"
+        ],
+        "attribution": "— :person:`Pappus of Alexandria <pappus>`, *Synagoge* Book IV, Proposition 1"
+      }
+    },
+    {
+      "path": "book_05",
+      "meta": {
+        "navigation": "header",
+        "order": "5",
+        "type": "book",
+        "nav_title": "Book V",
+        "breadcrumb_title": "Book V · Bees & Isoperimetry",
+        "layout": "book",
+        "book_subtitle": "Pappus of Alexandria · Synagoge V (ed. Hultsch I, pp. 304–336; App. IV, pp. 1234–1240)",
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "folio": "hultsch_1876_vol1:0337",
+        "folios": "hultsch_1876_vol1:0337, synagoge:0246",
+        "excerpt": "The philosophical preface on the honeycomb geometry of bees, regular planar tessellations, and the atomic propositions of the planar isoperimetric theorem."
+      },
+      "anchors": [
+        "synagoge-b5-en"
+      ],
+      "title": "Book V · On the Geometric Forethought of Bees & Isoperimetry",
+      "rubric": "*Μαθηματικὴ Συναγωγή* Ε΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, pp. 304–336)",
+      "intro": [
+        ".. note::\n\n   **Edition Track (English)**: Complete critical English edition of Book V's planar isoperimetric cycle: the Preface on the Sagacity of Bees and the atomic Propositions establishing :math:`A_{\\text{polygon}} < A_{\\text{regular}} < A_{\\text{more-sided}} < A_{\\text{circle}}`. Switch tracks above for **Greek (Hultsch 1876)**, **Summary**, or **Notes**."
+      ],
+      "title_page_lines": [
+        "**ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ε΄**",
+        "*PAPPI ALEXANDRINI COLLECTIONIS LIBER QUINTUS*",
+        "|",
+        "**Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)",
+        "**Addressee**: :person:`Megethius <megethius>`",
+        "**Critical Greek Edition**: :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, Berlin: Weidmann, 1876, pp. 304–473; Vol. III App. IV, pp. 1234–1240)",
+        "**Latin Editio Princeps**: :cite:`Federico Commandino <commandino:1588>` (Pesaro, 1588)"
+      ],
+      "separator_before_collection": true,
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n   :maxdepth: 1\n   :caption: Book Synthesis\n\n   summary\n   notes"
+      ],
+      "epigraph": {
+        "quotes": [
+          "“The bees, possessing no instruction from geometry, fashion the honeycombs in which they store the celestial dew according to a marvelous geometric forethought.”"
+        ],
+        "attribution": "— :person:`Pappus of Alexandria <pappus>`, *Synagoge* Book V, Chapter 1"
+      }
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "synagoge/book_03/preface",
+      "slug": "book_03/preface",
+      "book": "book_03",
+      "book_label": "Book III",
+      "order": 1,
+      "canonical_id": "Syn. III.1",
+      "canonical_id_el": "Syn. III.1.el",
+      "canonical_id_summary": "Syn. III.1.summary",
+      "canonical_id_notes": "Syn. III.1.notes",
+      "title_en": "Address to Pandrosion: Theorem, Problem, and Diorismos",
+      "title_el": "Προοίμιον πρὸς Πανδροσίονα · Θεώρημα, Πρόβλημα καὶ Διορισμός",
+      "title_summary": "Address to Pandrosion · Methodological Summary",
+      "title_notes": "Address to Pandrosion · Philological & Textual Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Γ΄, κεφ. α΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 30–32 <hultsch-1876>`)",
+      "excerpt": "Pappus's methodological prologue to Pandrosion distinguishing theorems from problems, introducing the diorismos, and critiquing attempted plane solutions to solid problems.",
+      "folios": [
+        "0063",
+        "0065"
+      ],
+      "plate_folios": [],
+      "pages": "30–32",
+      "anchors_en": [
+        "sec-b3-en-pandrosion-hierarchy"
+      ],
+      "anchors_el": [
+        "sec-b3-el-pandrosion-hierarchy"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_03/locus_hierarchy",
+      "slug": "book_03/locus_hierarchy",
+      "book": "book_03",
+      "book_label": "Book III",
+      "order": 2,
+      "canonical_id": "Syn. III.20-21",
+      "canonical_id_el": "Syn. III.20-21.el",
+      "canonical_id_summary": "Syn. III.20-21.summary",
+      "canonical_id_notes": "Syn. III.20-21.notes",
+      "title_en": "The Threefold Hierarchy of Loci: Plane, Solid, and Linear",
+      "title_el": "Διαίρεσις τῶν τριῶν γενῶν · Ἐπίπεδα, Στερεὰ καὶ Γραμμικά",
+      "title_summary": "Threefold Hierarchy of Loci · Summary Table",
+      "title_notes": "Threefold Hierarchy of Loci · Epistemological Commentary",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Γ΄, κεφ. κ΄–κα΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 54–56 <hultsch-1876>`)",
+      "excerpt": "Pappus's authoritative taxonomy dividing all geometric problems into plane (line and circle), solid (conic sections), and linear (higher curves), and prohibiting cross-genus solutions.",
+      "folios": [
+        "0087",
+        "0089"
+      ],
+      "plate_folios": [],
+      "pages": "54–56",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_03/cube_duplication",
+      "slug": "book_03/cube_duplication",
+      "book": "book_03",
+      "book_label": "Book III",
+      "order": 3,
+      "canonical_id": "Syn. III.22-27",
+      "canonical_id_el": "Syn. III.22-27.el",
+      "canonical_id_summary": "Syn. III.22-27.summary",
+      "canonical_id_notes": "Syn. III.22-27.notes",
+      "title_en": "Four Constructions for Two Mean Proportionals",
+      "title_el": "Τῶν δύο μέσων ἀνάλογον εὕρεσις · Ἐρατοσθένης, Νικομήδης, Ἥρων καὶ Πάππος",
+      "title_summary": "Cube Duplication · Summary of Mechanical Methods",
+      "title_notes": "Cube Duplication · Instrumental History Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Γ΄, κεφ. κβ΄–κζ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 56–68 <hultsch-1876>`)",
+      "excerpt": "Pappus's complete presentation of four instrumental constructions for inserting two mean proportionals: Eratosthenes's mesolabe, Nicomedes's conchoid, Hero's rule, and Pappus's own semicircle method.",
+      "folios": [
+        "0089",
+        "0091",
+        "0093",
+        "0095",
+        "0097",
+        "0099",
+        "0101"
+      ],
+      "plate_folios": [],
+      "pages": "56–68",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_03/medieties_definitions",
+      "slug": "book_03/medieties_definitions",
+      "book": "book_03",
+      "book_label": "Book III",
+      "order": 4,
+      "canonical_id": "Syn. III.28-30",
+      "canonical_id_el": "Syn. III.28-30.el",
+      "canonical_id_summary": "Syn. III.28-31.summary",
+      "canonical_id_notes": "Syn. III.28-31.notes",
+      "title_en": "Critique of the Semicircle Claim and Definitions of the Three Medieties",
+      "title_el": "Περὶ τῶν τριῶν πρώτων μεσοτήτων · Ὅροι",
+      "title_summary": "Definitions of the Three Medieties · Summary",
+      "title_notes": "Definitions of the Three Medieties · Neo-Pythagorean Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Γ΄, κεφ. κη΄–λ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 68–72 <hultsch-1876>`)",
+      "excerpt": "Pappus's critique of an incomplete semicircle construction of the three means, followed by his formal definitions of the arithmetic, geometric, and harmonic medieties.",
+      "folios": [
+        "0101",
+        "0103",
+        "0105"
+      ],
+      "plate_folios": [],
+      "pages": "68–72",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_03/prop_01_three_means",
+      "slug": "book_03/prop_01_three_means",
+      "book": "book_03",
+      "book_label": "Book III",
+      "order": 5,
+      "canonical_id": "Syn. III.31-32,42-44",
+      "canonical_id_el": "Syn. III.31-32,42-44.el",
+      "canonical_id_summary": "Syn. III.28-30.summary",
+      "canonical_id_notes": "Syn. III.28-30.notes",
+      "title_en": "Three Classical Means in a Single Semicircle",
+      "title_el": "Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ",
+      "title_summary": "The Three Means · Symbolic Invariants & Algebraic Decomposition",
+      "title_notes": "The Three Means · Philological & Cross-Corpus Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Γ΄, κεφ. λα΄–λβ΄, μβ΄–μδ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 72, 80–84 <hultsch-1876>`)",
+      "excerpt": "Pappus's preliminary geometric-mean lemmas, minimal integer ratios, and unified semicircle construction exhibiting the arithmetic, geometric, and harmonic means together.",
+      "folios": [
+        "0105",
+        "0107",
+        "0113",
+        "0115",
+        "0117"
+      ],
+      "plate_folios": [
+        "0232"
+      ],
+      "pages": "72–84",
+      "anchors_en": [
+        "sec-b3-en-semicircle-means"
+      ],
+      "anchors_el": [
+        "sec-b3-el-semicircle-means"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: /_static/constructions/synagoge_three_means.svg\n   :alt: Πάππου Συναγωγῆς Γ΄ — Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ"
+      ],
+      "svgs": [
+        "0232.g1.svg",
+        "0232.g2.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_03/golden_means",
+      "slug": "book_03/golden_means",
+      "book": "book_03",
+      "book_label": "Book III",
+      "order": 6,
+      "canonical_id": "Syn. III.phi",
+      "canonical_id_el": "Syn. III.phi.el",
+      "canonical_id_summary": "Syn. III.phi.summary",
+      "canonical_id_notes": "Syn. III.phi.notes",
+      "title_en": "Golden-Section Specialization in Q(phi)",
+      "title_el": "Ἡ τοῦ χρυσοῦ λόγου ἰδιότης ἐν τῷ ἡμικυκλίῳ",
+      "title_summary": "Golden Means · Algebraic Invariants & SymPy Closure",
+      "title_notes": "Golden Means · Historical Commentary",
+      "rubric_el": "Πάππου Συναγωγῆς Γ΄ · Ὁ χρυσοῦς λόγος :math:`\\phi` ἐν ταῖς μεσότησιν",
+      "excerpt": "Algebraic closure and geometric properties of Pappus's semicircle means when diameter segments stand in the ratio of the square of the golden ratio (a = 1, b = phi^2).",
+      "folios": [
+        "0115"
+      ],
+      "plate_folios": [],
+      "pages": "82",
+      "anchors_en": [
+        "sec-b3-en-golden-semicircle"
+      ],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: /_static/constructions/synagoge_three_means_golden.svg\n   :alt: Πάππου Συναγωγῆς Γ΄ — Ὁ χρυσοῦς λόγος ἐν τῷ ἡμικυκλίῳ"
+      ],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_04/prop_01_area_theorem",
+      "slug": "book_04/prop_01_area_theorem",
+      "book": "book_04",
+      "book_label": "Book IV",
+      "order": 1,
+      "canonical_id": "Syn. IV.1",
+      "canonical_id_el": "Syn. IV.1.el",
+      "canonical_id_summary": "Syn. IV.1.summary",
+      "canonical_id_notes": "Syn. IV.1.notes",
+      "title_en": "Proposition 1: Generalized Parallelogram Area Theorem",
+      "title_el": "Πρότασις α΄ · Καθολικὸν θεώρημα τῶν παραλληλογράμμων",
+      "title_summary": "Proposition 1 · Exact Symbolic Invariants & 10-Variable Ring",
+      "title_notes": "Proposition 1 · Historical & Modern Affine Commentary",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. α΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 176–178 <hultsch-1876>`)",
+      "excerpt": "Universal affine area theorem erecting arbitrary parallelograms on two sides of an arbitrary triangle, proving their areas sum to the base parallelogram determined by the outer intersection apex.",
+      "folios": [
+        "0209",
+        "0211"
+      ],
+      "plate_folios": [],
+      "pages": "176–178",
+      "anchors_en": [
+        "sec-b4-en-area-theorem"
+      ],
+      "anchors_el": [
+        "sec-b4-el-area-theorem"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: /_static/constructions/pappus_area_theorem.svg\n   :alt: Πάππου Συναγωγῆς Δ΄ α΄ — Καθολικὸν θεώρημα τῶν παραλληλογράμμων"
+      ],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_04/prop_14_18_arbelos",
+      "slug": "book_04/prop_14_18_arbelos",
+      "book": "book_04",
+      "book_label": "Book IV",
+      "order": 2,
+      "canonical_id": "Syn. IV.14-18",
+      "canonical_id_el": "Syn. IV.14-18.el",
+      "canonical_id_summary": "Syn. IV.14-18.summary",
+      "canonical_id_notes": "Syn. IV.14-18.notes",
+      "title_en": "Arbelos Circle Chain: Propositions 14–18",
+      "title_el": "Προτάσεις ιδ΄–ιη΄ · Ἡ ἀρχαία πρότασις περὶ τοῦ ἀρβήλου",
+      "title_summary": "Arbelos Circle Chain · Section Summary",
+      "title_notes": "Arbelos Circle Chain · Inversive Geometry & Historical Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. ιθ΄–κϛ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 208–228 <hultsch-1876>`)",
+      "excerpt": "Section hub for Pappus's five-proposition treatment of the arbelos tangent circle chain establishing y_n = n * d_n without end.",
+      "folios": [
+        "0241"
+      ],
+      "plate_folios": [],
+      "pages": "208",
+      "anchors_en": [
+        "sec-b4-en-arbelos-chain"
+      ],
+      "anchors_el": [
+        "sec-b4-el-arbelos-chain"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: /_static/constructions/pappus_arbelos_chain.svg\n   :alt: Πάππου Συναγωγῆς Δ΄ ιδ΄–ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ"
+      ],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem",
+      "slug": "book_04/prop_14_18_arbelos/prop_14_arbelos_theorem",
+      "book": "book_04",
+      "book_label": "Book IV",
+      "order": 1,
+      "canonical_id": "Syn. IV.14",
+      "canonical_id_el": "Syn. IV.14.el",
+      "canonical_id_summary": "Syn. IV.14.summary",
+      "canonical_id_notes": "Syn. IV.14.notes",
+      "title_en": "Proposition 14: The Ancient Theorem on the Arbelos",
+      "title_el": "Πρότασις ιδ΄ · Ἡ ἀρχαία πρότασις περὶ τοῦ ἀρβήλου",
+      "title_summary": "Proposition 14 · Theorem Statement Summary",
+      "title_notes": "Proposition 14 · Historical Provenance Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. ιθ΄ · Πρότασις ιδ΄ (:cite:`Hultsch I, p. 208 <hultsch-1876>`)",
+      "excerpt": "Statement of the ancient arbelos circle-chain theorem (y_n = n * d_n) and its equivalence across internally and externally tangent semicircles.",
+      "folios": [
+        "0241"
+      ],
+      "plate_folios": [],
+      "pages": "208",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord",
+      "slug": "book_04/prop_14_18_arbelos/prop_15_radical_chord",
+      "book": "book_04",
+      "book_label": "Book IV",
+      "order": 2,
+      "canonical_id": "Syn. IV.15",
+      "canonical_id_el": "Syn. IV.15.el",
+      "canonical_id_summary": "Syn. IV.15.summary",
+      "canonical_id_notes": "Syn. IV.15.notes",
+      "title_en": "Proposition 15: Tangent Circles and Radical Axis",
+      "title_el": "Πρότασις ιε΄ · Περὶ ἐφαπτομένων κύκλων",
+      "title_summary": "Proposition 15 · Homothetic Pole Summary",
+      "title_notes": "Proposition 15 · Apollonian Tangency Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. κ΄–κβ΄ · Πρότασις ιε΄ (:cite:`Hultsch I, pp. 208–212 <hultsch-1876>`)",
+      "excerpt": "First arbelos lemma proving that the secant chord joining the contact points of a circle tangent to two tangent circles meets their line of centers at the radical tangent pole.",
+      "folios": [
+        "0241",
+        "0243",
+        "0245"
+      ],
+      "plate_folios": [
+        "0238"
+      ],
+      "pages": "208–212",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0238.g1.svg\n   :alt: Πάππου Συναγωγῆς Δ΄ ιε΄ — Ἐφαπτόμενοι κύκλοι"
+      ],
+      "svgs": [
+        "0238.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude",
+      "slug": "book_04/prop_14_18_arbelos/prop_16_single_circle_altitude",
+      "book": "book_04",
+      "book_label": "Book IV",
+      "order": 3,
+      "canonical_id": "Syn. IV.16",
+      "canonical_id_el": "Syn. IV.16.el",
+      "canonical_id_summary": "Syn. IV.16.summary",
+      "canonical_id_notes": "Syn. IV.16.notes",
+      "title_en": "Proposition 16: Altitude Relation for an Inscribed Circle",
+      "title_el": "Πρότασις ιϛ΄ · Περὶ τοῦ ὕψους ἑνὸς ἐγγεγραμμένου κύκλου",
+      "title_summary": "Proposition 16 · Base-Segment Ratio Summary",
+      "title_notes": "Proposition 16 · Commentary Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. κγ΄–κδ΄ · Πρότασις ιϛ΄ (:cite:`Hultsch I, pp. 212–218 <hultsch-1876>`)",
+      "excerpt": "Second arbelos lemma expressing the perpendicular height of a circle tangent to two nested semicircles in terms of the intercepted base segments.",
+      "folios": [
+        "0245",
+        "0247",
+        "0249",
+        "0251"
+      ],
+      "plate_folios": [],
+      "pages": "212–218",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio",
+      "slug": "book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio",
+      "book": "book_04",
+      "book_label": "Book IV",
+      "order": 4,
+      "canonical_id": "Syn. IV.17",
+      "canonical_id_el": "Syn. IV.17.el",
+      "canonical_id_summary": "Syn. IV.17.summary",
+      "canonical_id_notes": "Syn. IV.17.notes",
+      "title_en": "Proposition 17: Adjacent Circle Altitude Recurrence",
+      "title_el": "Πρότασις ιζ΄ · Ἀναλογία τῶν ἐφεξῆς ἐφαπτομένων κύκλων",
+      "title_summary": "Proposition 17 · Inductive Step Summary",
+      "title_notes": "Proposition 17 · Recurrence Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. κε΄ · Πρότασις ιζ΄ (:cite:`Hultsch I, pp. 218–224 <hultsch-1876>`)",
+      "excerpt": "Third arbelos lemma establishing the exact inductive step (y_n + d_n) / d_n = y_{n+1} / d_{n+1} for two mutually tangent circles inside the arbelos.",
+      "folios": [
+        "0251",
+        "0253",
+        "0255",
+        "0257"
+      ],
+      "plate_folios": [
+        "0240"
+      ],
+      "pages": "218–224",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": [
+        "0240.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain",
+      "slug": "book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain",
+      "book": "book_04",
+      "book_label": "Book IV",
+      "order": 5,
+      "canonical_id": "Syn. IV.18",
+      "canonical_id_el": "Syn. IV.18.el",
+      "canonical_id_summary": "Syn. IV.18.summary",
+      "canonical_id_notes": "Syn. IV.18.notes",
+      "title_en": "Proposition 18: Induction for the Infinite Circle Chain",
+      "title_el": "Πρότασις ιη΄ · Ἡ ἐπὶ τὸ ἄπειρον ἐπαγωγὴ τῶν κύκλων",
+      "title_summary": "Proposition 18 · Exact Rational Coordinates & Focal Ellipse",
+      "title_notes": "Proposition 18 · Infinity in Ancient Synthetic Proof",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. κϛ΄–κζ΄ · Πρότασις ιη΄ (:cite:`Hultsch I, pp. 224–230 <hultsch-1876>`)",
+      "excerpt": "Complete inductive proof of the endless tangent circle chain in the arbelos (y_n = n * d_n), exact rational coordinates for (r1, r2) = (2, 1), and the focal ellipse of centers.",
+      "folios": [
+        "0257",
+        "0259",
+        "0261",
+        "0263"
+      ],
+      "plate_folios": [],
+      "pages": "224–230",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: /_static/constructions/pappus_arbelos_chain.svg\n   :alt: Πάππου Συναγωγῆς Δ΄ ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ"
+      ],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_05/preface_bees",
+      "slug": "book_05/preface_bees",
+      "book": "book_05",
+      "book_label": "Book V",
+      "order": 1,
+      "canonical_id": "Syn. V.preface",
+      "canonical_id_el": "Syn. V.preface.el",
+      "canonical_id_summary": "Syn. V.preface.summary",
+      "canonical_id_notes": "Syn. V.preface.notes",
+      "title_en": "Preface to Megethius: On the Sagacity of Bees",
+      "title_el": "Προοίμιον πρὸς Μεγέθιον · Περὶ τῆς τῶν μελισσῶν προνοίας",
+      "title_summary": "Preface on Bees · Tessellation Invariants Summary",
+      "title_notes": "Preface on Bees · Historical & Philosophical Commentary",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. α΄–γ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 304–308 <hultsch-1876>`)",
+      "excerpt": "Pappus's prologue to Megethius on the geometric forethought of bees, proving why only equilateral triangles, squares, and hexagons tile the plane.",
+      "folios": [
+        "0337",
+        "0339",
+        "0341"
+      ],
+      "plate_folios": [],
+      "pages": "304–308",
+      "anchors_en": [
+        "sec-b5-en-bees-preface"
+      ],
+      "anchors_el": [
+        "sec-b5-el-bees-preface"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_05/prop_01_isoperimetric_polygons",
+      "slug": "book_05/prop_01_isoperimetric_polygons",
+      "book": "book_05",
+      "book_label": "Book V",
+      "order": 2,
+      "canonical_id": "Syn. V.1",
+      "canonical_id_el": "Syn. V.1.el",
+      "canonical_id_summary": "Syn. V.1.summary",
+      "canonical_id_notes": "Syn. V.1.notes",
+      "title_en": "Proposition 1: Isoperimetric Regular Polygons",
+      "title_el": "Πρότασις α΄ · Τῶν ἰσοπεριμέτρων πολυγώνων μεῖζον τὸ πολυγωνιώτερον",
+      "title_summary": "Proposition 1 · Apothem Monotonicity Summary",
+      "title_notes": "Proposition 1 · Historical Commentary Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. δ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 308–310 <hultsch-1876>`)",
+      "excerpt": "Proof that among regular polygons of equal perimeter, the polygon with more angles encloses the greater area.",
+      "folios": [
+        "0341",
+        "0343"
+      ],
+      "plate_folios": [],
+      "pages": "308–310",
+      "anchors_en": [
+        "sec-b5-en-isoperimetric-propositions"
+      ],
+      "anchors_el": [
+        "sec-b5-el-isoperimetric-propositions"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: /_static/constructions/honeycomb_isoperimetry.svg\n   :alt: Πάππου Συναγωγῆς Ε΄ α΄ & Η΄ κγ΄ — Ἰσοπερίμετρα πολύγωνα"
+      ],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_05/prop_02_circle_exceeds_polygons",
+      "slug": "book_05/prop_02_circle_exceeds_polygons",
+      "book": "book_05",
+      "book_label": "Book V",
+      "order": 3,
+      "canonical_id": "Syn. V.2",
+      "canonical_id_el": "Syn. V.2.el",
+      "canonical_id_summary": "Syn. V.2.summary",
+      "canonical_id_notes": "Syn. V.2.notes",
+      "title_en": "Proposition 2: Circle Exceeds Isoperimetric Regular Polygons",
+      "title_el": "Πρότασις β΄ · Κύκλος παντὸς ἰσοπεριμέτρου πολυγώνου μείζων",
+      "title_summary": "Proposition 2 · Circle Extremum Summary",
+      "title_notes": "Proposition 2 · Archimedean Bounds Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ε΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 310–312 <hultsch-1876>`)",
+      "excerpt": "Demonstration via Archimedes that a circle strictly exceeds in area any regular polygon of equal perimeter.",
+      "folios": [
+        "0343",
+        "0345"
+      ],
+      "plate_folios": [
+        "0170"
+      ],
+      "pages": "310–312",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0170.g1.svg\n   :alt: Πάππου Συναγωγῆς Ε΄ β΄ — Κύκλος καὶ περιγεγραμμένον πολύγωνον"
+      ],
+      "svgs": [
+        "0170.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_05/prop_03_sector_tangent_inequality",
+      "slug": "book_05/prop_03_sector_tangent_inequality",
+      "book": "book_05",
+      "book_label": "Book V",
+      "order": 4,
+      "canonical_id": "Syn. V.3",
+      "canonical_id_el": "Syn. V.3.el",
+      "canonical_id_summary": "Syn. V.3.summary",
+      "canonical_id_notes": "Syn. V.3.notes",
+      "title_en": "Propositions 3–4: Area of the Circle & Triangle Construction Lemma",
+      "title_el": "Πρότασις γ΄–δ΄ · Τὸ ἐμβαδὸν τοῦ κύκλου καὶ τὸ τριγώνου λῆμμα",
+      "title_summary": "Propositions 3–4 · Circle Area & Triangle Lemma Summary",
+      "title_notes": "Propositions 3–4 · Archimedean & Isoperimetric Lemmas Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ϛ΄–ι΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 312–318 <hultsch-1876>`)",
+      "excerpt": "Independent exhaustion proof that a circle equals half the rectangle of its circumference and radius, followed by the triangle construction lemma for non-regular polygons.",
+      "folios": [
+        "0345",
+        "0347",
+        "0349",
+        "0351"
+      ],
+      "plate_folios": [
+        "0249"
+      ],
+      "pages": "312–318",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0249.g1.svg\n   :alt: Πάππου Συναγωγῆς Ε΄ γ΄ — Λόγος τομέων καὶ γωνιῶν"
+      ],
+      "svgs": [
+        "0249.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_05/prop_04_isosceles_extremum",
+      "slug": "book_05/prop_04_isosceles_extremum",
+      "book": "book_05",
+      "book_label": "Book V",
+      "order": 5,
+      "canonical_id": "Syn. V.4",
+      "canonical_id_el": "Syn. V.4.el",
+      "canonical_id_summary": "Syn. V.4.summary",
+      "canonical_id_notes": "Syn. V.4.notes",
+      "title_en": "Proposition 4: Isosceles Triangle Area Extremum",
+      "title_el": "Πρότασις ε΄ · Τὸ ἰσοσκελὲς τρίγωνον μέγιστον ἐπὶ τῆς αὐτῆς βάσεως",
+      "title_summary": "Proposition 4 · Triangle Symmetrization Summary",
+      "title_notes": "Proposition 4 · Variational & Ellipse Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ια΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 318–322 <hultsch-1876>`)",
+      "excerpt": "Proof that among triangles upon the same base having equal sum of the other two sides, the isosceles triangle is greatest, and the more isosceles is always greater.",
+      "folios": [
+        "0351",
+        "0353",
+        "0355"
+      ],
+      "plate_folios": [
+        "0157"
+      ],
+      "pages": "318–322",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0157.g1.svg\n   :alt: Πάππου Συναγωγῆς Ε΄ δ΄ — Τὸ ἰσοσκελὲς τρίγωνον μέγιστον"
+      ],
+      "svgs": [
+        "0157.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_05/prop_06_equilateral_extremum",
+      "slug": "book_05/prop_06_equilateral_extremum",
+      "book": "book_05",
+      "book_label": "Book V",
+      "order": 6,
+      "canonical_id": "Syn. V.6",
+      "canonical_id_el": "Syn. V.6.el",
+      "canonical_id_summary": "Syn. V.6.summary",
+      "canonical_id_notes": "Syn. V.6.notes",
+      "title_en": "Propositions 6–7: Similar Right & Isosceles Triangle Sums",
+      "title_el": "Πρότασις ϛ΄–ζ΄ · Ὅμοια ὀρθογώνια καὶ ἰσοσκελῆ τρίγωνα",
+      "title_summary": "Propositions 6–7 · Similar Triangles & Area Sum Summary",
+      "title_notes": "Propositions 6–7 · Commentary Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ιβ΄–ιδ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 322–328 <hultsch-1876>`)",
+      "excerpt": "Lemma on the sum of similar right-angled triangles and proof that two similar isosceles triangles exceed two dissimilar isoperimetric isosceles triangles on the same bases.",
+      "folios": [
+        "0355",
+        "0357",
+        "0359",
+        "0361"
+      ],
+      "plate_folios": [
+        "0154"
+      ],
+      "pages": "322–328",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0154.g1.svg\n   :alt: Πάππου Συναγωγῆς Ε΄ ϛ΄ — Ἰσόπλευρον πολύγωνον"
+      ],
+      "svgs": [
+        "0154.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_05/prop_10_equiangular_extremum",
+      "slug": "book_05/prop_10_equiangular_extremum",
+      "book": "book_05",
+      "book_label": "Book V",
+      "order": 7,
+      "canonical_id": "Syn. V.10",
+      "canonical_id_el": "Syn. V.10.el",
+      "canonical_id_summary": "Syn. V.10.summary",
+      "canonical_id_notes": "Syn. V.10.notes",
+      "title_en": "Propositions 8–10: Equilateral & Equiangular Polygon Extremum",
+      "title_el": "Πρότασις η΄–ι΄ · Τὸ ἰσόπλευρον καὶ ἰσογώνιον πολύγωνον μέγιστον",
+      "title_summary": "Propositions 8–10 · Equiangularity Closure Summary",
+      "title_notes": "Propositions 8–10 · Extremal Synthesis Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ιε΄–ιθ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 328–334 <hultsch-1876>`)",
+      "excerpt": "Completion of the planar isoperimetric chain proving that among polygons of equal perimeter and equal number of sides, the greatest must be both equilateral and equiangular, and hence exceeded by the circle.",
+      "folios": [
+        "0361",
+        "0363",
+        "0365",
+        "0367"
+      ],
+      "plate_folios": [
+        "0250"
+      ],
+      "pages": "328–334",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0250.g1.svg\n   :alt: Πάππου Συναγωγῆς Ε΄ ι΄ — Τὸ ἰσογώνιον πεντάγωνον"
+      ],
+      "svgs": [
+        "0250.g1.svg"
+      ]
+    }
+  ],
+  "folios": {
+    "0062": {
+      "page": "29",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 29)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0063": {
+      "page": "30",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0063 (Hultsch I, p. 30)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/preface"
+    },
+    "0064": {
+      "page": "31",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 31)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0065": {
+      "page": "32",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0065 (Hultsch I, p. 32)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/preface"
+    },
+    "0066": {
+      "page": "33",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 33)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0067": {
+      "page": "34",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 34)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0068": {
+      "page": "35",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 35)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0069": {
+      "page": "36",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 36)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0070": {
+      "page": "37",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 37)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0071": {
+      "page": "38",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 38)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0072": {
+      "page": "39",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 39)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0073": {
+      "page": "40",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 40)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0074": {
+      "page": "41",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 41)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0075": {
+      "page": "42",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 42)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0076": {
+      "page": "43",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 43)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0077": {
+      "page": "44",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 44)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0078": {
+      "page": "45",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 45)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0079": {
+      "page": "46",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 46)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0080": {
+      "page": "47",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 47)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0081": {
+      "page": "48",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 48)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0082": {
+      "page": "49",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 49)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0083": {
+      "page": "50",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 50)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0084": {
+      "page": "51",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 51)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0085": {
+      "page": "52",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 52)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0086": {
+      "page": "53",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 53)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0087": {
+      "page": "54",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0087 (Hultsch I, p. 54)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/locus_hierarchy"
+    },
+    "0088": {
+      "page": "55",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 55)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0089": {
+      "page": "56",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0089 (Hultsch I, p. 56)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/locus_hierarchy"
+    },
+    "0090": {
+      "page": "57",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 57)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0091": {
+      "page": "58",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0091 (Hultsch I, p. 58)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/cube_duplication"
+    },
+    "0092": {
+      "page": "59",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 59)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0093": {
+      "page": "60",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0093 (Hultsch I, p. 60)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/cube_duplication"
+    },
+    "0094": {
+      "page": "61",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 61)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0095": {
+      "page": "62",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0095 (Hultsch I, p. 62)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/cube_duplication"
+    },
+    "0096": {
+      "page": "63",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 63)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0097": {
+      "page": "64",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0097 (Hultsch I, p. 64)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/cube_duplication"
+    },
+    "0098": {
+      "page": "65",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 65)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0099": {
+      "page": "66",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0099 (Hultsch I, p. 66)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/cube_duplication"
+    },
+    "0100": {
+      "page": "67",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 67)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0101": {
+      "page": "68",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0101 (Hultsch I, p. 68)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/cube_duplication"
+    },
+    "0102": {
+      "page": "69",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 69)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0103": {
+      "page": "70",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0103 (Hultsch I, p. 70)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/medieties_definitions"
+    },
+    "0104": {
+      "page": "71",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 71)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0105": {
+      "page": "72",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0105 (Hultsch I, p. 72)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/medieties_definitions"
+    },
+    "0106": {
+      "page": "73",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 73)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0107": {
+      "page": "74",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0107 (Hultsch I, p. 74)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/prop_01_three_means"
+    },
+    "0108": {
+      "page": "75",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 75)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0109": {
+      "page": "76",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 76)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0110": {
+      "page": "77",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 77)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0111": {
+      "page": "78",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 78)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0112": {
+      "page": "79",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 79)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0113": {
+      "page": "80",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0113 (Hultsch I, p. 80)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/prop_01_three_means"
+    },
+    "0114": {
+      "page": "81",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 81)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0115": {
+      "page": "82",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0115 (Hultsch I, p. 82)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/prop_01_three_means"
+    },
+    "0116": {
+      "page": "83",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 83)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0117": {
+      "page": "84",
+      "section": "Book III",
+      "title": "Synagoge Book III — Greek Folio 0117 (Hultsch I, p. 84)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_03/prop_01_three_means"
+    },
+    "0118": {
+      "page": "85",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 85)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0119": {
+      "page": "86",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — unselected Greek leaf (p. 86)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0120": {
+      "page": "87",
+      "section": "Book III",
+      "title": "Hultsch Vol. I Book III — Latin translation (p. 87)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0208": {
+      "page": "175",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 175)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0209": {
+      "page": "176",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0209 (Hultsch I, p. 176)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_01_area_theorem"
+    },
+    "0210": {
+      "page": "177",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 177)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0211": {
+      "page": "178",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0211 (Hultsch I, p. 178)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_01_area_theorem"
+    },
+    "0212": {
+      "page": "179",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 179)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0213": {
+      "page": "180",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — unselected Greek leaf (p. 180)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0214": {
+      "page": "181",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 181)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0240": {
+      "page": "207",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 207)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0241": {
+      "page": "208",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0241 (Hultsch I, p. 208)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos"
+    },
+    "0242": {
+      "page": "209",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 209)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0243": {
+      "page": "210",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0243 (Hultsch I, p. 210)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord"
+    },
+    "0244": {
+      "page": "211",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 211)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0245": {
+      "page": "212",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0245 (Hultsch I, p. 212)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord"
+    },
+    "0246": {
+      "page": "213",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 213)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0247": {
+      "page": "214",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0247 (Hultsch I, p. 214)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude"
+    },
+    "0248": {
+      "page": "215",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 215)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0249": {
+      "page": "216",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0249 (Hultsch I, p. 216)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude"
+    },
+    "0250": {
+      "page": "217",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 217)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0251": {
+      "page": "218",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0251 (Hultsch I, p. 218)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude"
+    },
+    "0252": {
+      "page": "219",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 219)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0253": {
+      "page": "220",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0253 (Hultsch I, p. 220)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio"
+    },
+    "0254": {
+      "page": "221",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 221)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0255": {
+      "page": "222",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0255 (Hultsch I, p. 222)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio"
+    },
+    "0256": {
+      "page": "223",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 223)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0257": {
+      "page": "224",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0257 (Hultsch I, p. 224)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio"
+    },
+    "0258": {
+      "page": "225",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 225)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0259": {
+      "page": "226",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0259 (Hultsch I, p. 226)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain"
+    },
+    "0260": {
+      "page": "227",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 227)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0261": {
+      "page": "228",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0261 (Hultsch I, p. 228)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain"
+    },
+    "0262": {
+      "page": "229",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 229)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0263": {
+      "page": "230",
+      "section": "Book IV",
+      "title": "Synagoge Book IV — Greek Folio 0263 (Hultsch I, p. 230)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_18_infinite_circle_chain"
+    },
+    "0264": {
+      "page": "231",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 231)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0265": {
+      "page": "232",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — unselected Greek leaf (p. 232)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0266": {
+      "page": "233",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 233)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0267": {
+      "page": "234",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — unselected Greek leaf (p. 234)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0268": {
+      "page": "235",
+      "section": "Book IV",
+      "title": "Hultsch Vol. I Book IV — Latin translation (p. 235)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0336": {
+      "page": "303",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 303)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0337": {
+      "page": "304",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0337 (Hultsch I, p. 304)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/preface_bees"
+    },
+    "0338": {
+      "page": "305",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 305)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0339": {
+      "page": "306",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0339 (Hultsch I, p. 306)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/preface_bees"
+    },
+    "0340": {
+      "page": "307",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 307)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0341": {
+      "page": "308",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0341 (Hultsch I, p. 308)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/preface_bees"
+    },
+    "0342": {
+      "page": "309",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 309)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0343": {
+      "page": "310",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0343 (Hultsch I, p. 310)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_01_isoperimetric_polygons"
+    },
+    "0344": {
+      "page": "311",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 311)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0345": {
+      "page": "312",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0345 (Hultsch I, p. 312)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_02_circle_exceeds_polygons"
+    },
+    "0346": {
+      "page": "313",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 313)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0347": {
+      "page": "314",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0347 (Hultsch I, p. 314)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_03_sector_tangent_inequality"
+    },
+    "0348": {
+      "page": "315",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 315)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0349": {
+      "page": "316",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0349 (Hultsch I, p. 316)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_03_sector_tangent_inequality"
+    },
+    "0350": {
+      "page": "317",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 317)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0351": {
+      "page": "318",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0351 (Hultsch I, p. 318)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_03_sector_tangent_inequality"
+    },
+    "0352": {
+      "page": "319",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 319)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0353": {
+      "page": "320",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0353 (Hultsch I, p. 320)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_04_isosceles_extremum"
+    },
+    "0354": {
+      "page": "321",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 321)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0355": {
+      "page": "322",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0355 (Hultsch I, p. 322)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_04_isosceles_extremum"
+    },
+    "0356": {
+      "page": "323",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 323)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0357": {
+      "page": "324",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0357 (Hultsch I, p. 324)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_06_equilateral_extremum"
+    },
+    "0358": {
+      "page": "325",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 325)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0359": {
+      "page": "326",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0359 (Hultsch I, p. 326)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_06_equilateral_extremum"
+    },
+    "0360": {
+      "page": "327",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 327)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0361": {
+      "page": "328",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0361 (Hultsch I, p. 328)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_06_equilateral_extremum"
+    },
+    "0362": {
+      "page": "329",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 329)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0363": {
+      "page": "330",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0363 (Hultsch I, p. 330)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_10_equiangular_extremum"
+    },
+    "0364": {
+      "page": "331",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 331)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0365": {
+      "page": "332",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0365 (Hultsch I, p. 332)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_10_equiangular_extremum"
+    },
+    "0366": {
+      "page": "333",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 333)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0367": {
+      "page": "334",
+      "section": "Book V",
+      "title": "Synagoge Book V — Greek Folio 0367 (Hultsch I, p. 334)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_05/prop_10_equiangular_extremum"
+    },
+    "0368": {
+      "page": "335",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 335)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0369": {
+      "page": "336",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — unselected Greek leaf (p. 336)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0370": {
+      "page": "337",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 337)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0371": {
+      "page": "338",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — unselected Greek leaf (p. 338)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0372": {
+      "page": "339",
+      "section": "Book V",
+      "title": "Hultsch Vol. I Book V — Latin translation (p. 339)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    }
+  }
+}

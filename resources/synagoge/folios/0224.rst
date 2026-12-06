@@ -1,0 +1,10 @@
+:folio: 0224
+:page: 1212
+:language: la
+:kind: frontmatter
+:status: ok
+:title: Supplementa IV: Commentariorum in Pappi Collectionem Appendix (Opening, Ad II–III)
+
+**IV. COMMENTARIORUM IN PAPPI COLLECTIONEM APPENDIX.**
+
+*II Propos. 14 p. 3:* Opening of Friedrich Hultsch's critical Appendix IV commentary on Books II and III (Vol. III, pp. 1212–1222).

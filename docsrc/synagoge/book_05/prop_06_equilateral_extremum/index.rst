@@ -4,6 +4,7 @@
 :title: Propositions 6–7: Similar Right & Isosceles Triangle Sums
 :canonical_id: Syn. V.6
 :folio: hultsch_1876_vol1:0355
+:folios: hultsch_1876_vol1:0355, hultsch_1876_vol1:0357, hultsch_1876_vol1:0359, hultsch_1876_vol1:0361, synagoge:0154
 :excerpt: Lemma on the sum of similar right-angled triangles and proof that two similar isosceles triangles exceed two dissimilar isoperimetric isosceles triangles on the same bases.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -11,9 +12,6 @@ Propositions 6–7: Similar Right & Isosceles Triangle Sums
 =========================================================
 
 .. rubric:: *Synagoge* Book V, Chs. 12–14 (:cite:`Hultsch I, pp. 322–328 <hultsch-1876>`) · Original English Translation
-
-.. folio:: hultsch_1876_vol1:0355
-   :page: 322
 
 .. enunciation::
 
@@ -33,9 +31,6 @@ Propositions 6–7: Similar Right & Isosceles Triangle Sums
 
    Let :math:`\Delta ZB` and :math:`BA\Gamma` be similar isosceles triangles,
 
-.. folio:: hultsch_1876_vol1:0357
-   :page: 324
-
 .. step::
 
    and upon the same bases let :math:`\Delta EB` and :math:`B\Lambda\Gamma` be other isosceles triangles isoperimetric with :math:`\Delta ZB` and :math:`BA\Gamma`, yet necessarily dissimilar [because their angles are unequal];
@@ -51,9 +46,6 @@ Propositions 6–7: Similar Right & Isosceles Triangle Sums
 
    **14.** Since, then, :math:`\Delta EB` and :math:`B\Lambda\Gamma` equal :math:`\Delta ZB` and :math:`BA\Gamma` (for they are supposed
 
-.. folio:: hultsch_1876_vol1:0359
-   :page: 326
-
 .. step::
 
    :term:`isoperimetric <isoperimetros>`), their halves :math:`EB` and :math:`B\Lambda`, that is, :math:`\Theta B` and :math:`B\Lambda`, also equal :math:`ZB` and :math:`BA`;
@@ -65,16 +57,9 @@ Propositions 6–7: Similar Right & Isosceles Triangle Sums
    Now triangles under the same height are to one another as their bases (:just:`VI.1`); therefore as :math:`HE` is to :math:`HZ`, so are the halves of the triangles :math:`EHB` to :math:`ZHB` and the whole triangles [their doubles] :math:`\Delta EB` to :math:`\Delta ZB`, while as :math:`\Lambda M` is to :math:`MA`, so is :math:`M\Lambda\Gamma` to :math:`MA\Gamma`,
    and the double :math:`B\Lambda\Gamma` to :math:`BA\Gamma`. *Componendo*, therefore,
 
-.. folio:: hultsch_1876_vol1:0361
-   :page: 328
-
 .. step::
 
    triangles :math:`\Delta EB` and :math:`B\Lambda\Gamma` have to triangles :math:`\Delta ZB` and :math:`AB\Gamma` the same ratio as :math:`EH` and :math:`\Lambda M` combined to :math:`ZH` and :math:`AM` (for this also follows immediately). And :math:`EH` and :math:`\Lambda M` together are less than :math:`ZH` and :math:`AM` together; therefore triangles :math:`\Delta EB` and :math:`B\Lambda\Gamma` together are also less than triangles :math:`\Delta ZB` and :math:`BA\Gamma` together.
-
-.. picture:: 0154.g1.png
-   :alt: Archival woodcut plate 0154.g1 — Equal-perimeter regular vs non-regular polygon comparison (Hultsch III, p. 1142 / Anonymi)
-   :caption: Original Hultsch bitmap (folio 0154, p. 1142): Anonymi De Figuris comparison of inscribed polygons with equal perimeter arcs.
 
 .. picture:: 0154.g1.svg
    :alt: Calibrated interactive vector plate 0154.g1 — Equal-perimeter polygon comparison

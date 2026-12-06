@@ -1,0 +1,9 @@
+Folio 0340 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0340
+:page: 307
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. I, p. 307) outside the curated Greek propositions of Book V.

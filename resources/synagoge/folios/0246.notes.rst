@@ -1,0 +1,9 @@
+Folio 0246 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0246
+:page: 1234
+:kind: frontmatter
+
+Frontmatter / Appendix opener witness leaf (Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1234), Hultsch Vol. III, 1234).

@@ -1,0 +1,36 @@
+{
+  "folio": "0276",
+  "edition": "synagoge",
+  "page": "1264",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0276.g1.png",
+      "svg_file": "0276.g1.svg",
+      "bbox": [
+        345,
+        383,
+        438,
+        328
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Appendix IV (p. 1264) — Concurrent-ray cross-ratio diagram accompanying Book VII Lemma III / Prop. 141."
+    },
+    {
+      "id": "g2",
+      "file": "0276.g2.png",
+      "svg_file": "0276.g2.svg",
+      "bbox": [
+        345,
+        1122,
+        438,
+        178
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Appendix IV (p. 1264) — Parallel-carrier cross-ratio / hexagon diagram (Book VII Prop. 138 / 143)."
+    }
+  ]
+}

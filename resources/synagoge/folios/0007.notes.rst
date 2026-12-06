@@ -1,0 +1,9 @@
+Folio 0007 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0007
+:page: [Blank]
+:kind: blank
+
+Blank flyleaf or verso scan (0007) in Hultsch Vol. III (1878).

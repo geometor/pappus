@@ -1,0 +1,12 @@
+Folio 0107 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0107
+:page: 1096
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. III, p. 1096) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_08/heni_diastemati, synagoge/book_08/prop_23_seven_hexagons
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878).

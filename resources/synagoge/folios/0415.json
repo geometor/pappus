@@ -1,0 +1,36 @@
+{
+  "folio": "0415",
+  "edition": "synagoge",
+  "page": "Index p. 141",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0415.g1.png",
+      "svg_file": "0415.g1.svg",
+      "bbox": [
+        910,
+        862,
+        473,
+        356
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Vol. III Tomus II Index Graecitatis (p. 141) — Complete quadrilateral hyption configuration."
+    },
+    {
+      "id": "g2",
+      "file": "0415.g2.png",
+      "svg_file": "0415.g2.svg",
+      "bbox": [
+        910,
+        1423,
+        619,
+        356
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Vol. III Tomus II Index Graecitatis (p. 141) — Complete quadrilateral paryption configurations."
+    }
+  ]
+}

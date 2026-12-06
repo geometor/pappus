@@ -1,7 +1,8 @@
 :layout: book
 :title: Book VIII · Philological & Mathematical Notes
 :order: 91
-:folio: 0107
+:folio: synagoge:0031
+:folios: synagoge:0031, synagoge:0107
 
 .. _synagoge-b8-notes:
 
@@ -9,9 +10,6 @@ Book VIII · Philological & Mathematical Notes
 =============================================
 
 .. rubric:: Inclined-Plane Statics, Fixed-Aperture Constructions & Alexandrian Engineering
-
-.. folio:: 0107
-   :page: 1096
 
 1. Pappus's Inclined Plane (Prop. 9) vs. Stevin and Galileo (*Hultsch III, pp. 1054–1058*)
 ------------------------------------------------------------------------------------------

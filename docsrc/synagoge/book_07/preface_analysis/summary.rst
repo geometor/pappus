@@ -4,15 +4,13 @@
 :title: Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary
 :canonical_id: Syn. VII.preface.summary
 :folio: hultsch_1877_vol2:0179
+:folios: hultsch_1877_vol2:0179, hultsch_1877_vol2:0181
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary
 ================================================================
 
 .. rubric:: The Alexandrian Analytical Method
-
-.. folio:: hultsch_1877_vol2:0179
-   :page: 634
 
 1. The Two Movements of Mathematical Reasoning
 ----------------------------------------------

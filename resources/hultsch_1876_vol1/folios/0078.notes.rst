@@ -1,0 +1,9 @@
+Folio 0078 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0078
+:page: 45
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. I, p. 45) outside the curated Greek propositions of Book III.

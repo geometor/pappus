@@ -1,3 +1,11 @@
+0.3.0 (2026-12-05)
+------------------
+
+- Standardized all three Friedrich Hultsch archival witness volumes (``resources/hultsch_1876_vol1/`` — 132 scans, 46 body folios; ``resources/hultsch_1877_vol2/`` — 47 scans, 12 body folios; ``resources/synagoge/`` — 445 scans, 62 content folios, 27 NCC-calibrated diagram crops/SVGs) into the canonical flat ``folios/`` Digital Scriptorium architecture with exact ``[x, y, w, h]`` bounding boxes, complete ``structure_map.json`` and ``folio_map.json``, and full ``publish folio`` side-by-side reviewability.
+- Implemented deterministic three-edition assembler (``geometor.pappus.assemble``) compiling ``docsrc/synagoge/`` (6 collection containers, 35 units across Books III, IV, V, VII, VIII) strictly from ``resources/``, with footer-only qualified ``:folios:`` badges (582/582 resolved), book-root summary, cross-folio Greek hyphen healing, verified Euclid InterSphinx links, and cold-rebuild byte-for-byte parity tests across all 185 assembled files (``tests/test_assemble.py``).
+- Retired legacy ``extracted_text/`` and ``extracted_graphics/`` directories and pruned 27 superseded raster diagram PNGs from ``docsrc/synagoge/`` while preserving them in ``resources/synagoge/folios/`` for side-by-side folio review.
+- Verified with ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` issues, ``0`` advisories), ``pytest`` (70 passed), ``ruff`` (0 issues), and clean Sphinx build (0 warnings).
+
 0.2.5 (2026-11-29)
 ------------------
 

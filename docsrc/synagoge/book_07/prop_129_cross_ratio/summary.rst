@@ -4,15 +4,13 @@
 :title: Proposition 129 · Cross-Ratio Invariance Summary
 :canonical_id: Syn. VII.129.summary
 :folio: hultsch_1877_vol2:0416
+:folios: hultsch_1877_vol2:0416, hultsch_1877_vol2:0418, synagoge:0276, synagoge:0278
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Proposition 129 · Cross-Ratio Invariance Summary
 ================================================
 
 .. rubric:: Exact Symbolic Audit & ``geometor.pappus`` Verification
-
-.. folio:: hultsch_1877_vol2:0416
-   :page: 870
 
 1. Definition of the Cross-Ratio
 --------------------------------

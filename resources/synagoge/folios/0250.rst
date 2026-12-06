@@ -1,0 +1,13 @@
+:folio: 0250
+:page: 1238
+:section: Supplementa IV (Appendix)
+:language: la
+:kind: plate
+:status: ok
+:title: Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1238)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa IV (Appendix), p. 1238.
+
+.. picture:: 0250.g1.svg
+   :alt: Appendix IV (p. 1238) — Equiangular polygon extremum diagram (Book V Prop. 10).
+   :caption: Appendix IV (p. 1238) — Equiangular polygon extremum diagram (Book V Prop. 10).

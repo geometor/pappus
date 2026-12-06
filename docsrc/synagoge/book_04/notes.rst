@@ -1,7 +1,8 @@
 :layout: book
 :title: Book IV · Philological & Mathematical Notes
 :order: 91
-:folio: 0242
+:folio: hultsch_1876_vol1:0209
+:folios: hultsch_1876_vol1:0209, synagoge:0235, synagoge:0242
 
 .. _synagoge-b4-notes:
 
@@ -9,9 +10,6 @@ Book IV · Philological & Mathematical Notes
 ===========================================
 
 .. rubric:: Historical Reception, Transmission & Higher Curves
-
-.. folio:: 0242
-   :page: 1230
 
 1. The Lost Preface to Book IV
 ------------------------------
@@ -21,7 +19,7 @@ In *Codex Vaticanus Graecus* 218, Book IV begins abruptly with Proposition 1 wit
 2. Pappus's Theorem and the Shear Principle
 -------------------------------------------
 
-Pappus's proof of Proposition 1 relies entirely on Euclid's shear proposition (*Elements* I.35). By applying shear twice on each side through intermediate parallelograms :math:`AB\text{-}HA` and :math:`AC\text{-}HA`, the areas transfer without metric computation.
+Pappus's proof of Proposition 1 relies entirely on Euclid's shear proposition (:ref:`Elements I.35 <euclid:i.35>`). By applying shear twice on each side through intermediate parallelograms :math:`AB\text{-}HA` and :math:`AC\text{-}HA`, the areas transfer without metric computation.
 
 3. The Shoemaker's Knife in Antiquity
 -------------------------------------
@@ -32,10 +30,6 @@ The term *arbelos* (*ἄρβηλος*, shoemaker's knife) appears first in the :
 -------------------------------------------------------------------
 
 In Chapters 29–68 (*Hultsch I pp. 230–303*), Pappus records the spiral of :person:`Archimedes <archimedes>`, the quadratrix of :person:`Dinostratus <dinostratus>`, and three constructions for trisecting an arbitrary rectilinear angle via hyperbola and the :term:`conchoid <neusis>` of :person:`Nicomedes <nicomedes>`:
-
-.. picture:: 0242.g1.png
-   :alt: Archival woodcut plate 0242.g1 — Angle trisection chord and conchoid auxiliary diagram (Hultsch III, p. 1230)
-   :caption: Original Hultsch bitmap (folio 0242, p. 1230): Book IV Proposition 34 angle trisection construction lines.
 
 .. picture:: 0242.g1.svg
    :alt: Calibrated interactive vector plate 0242.g1 — Angle trisection diagram

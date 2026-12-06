@@ -1,0 +1,9 @@
+Folio 0224 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0224
+:page: 679
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. II, p. 679) outside the curated Greek propositions of Book VII.

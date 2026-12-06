@@ -1,0 +1,9 @@
+Folio 0100 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0100
+:page: 67
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. I, p. 67) outside the curated Greek propositions of Book III.

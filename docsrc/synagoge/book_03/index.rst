@@ -1,13 +1,15 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 3
-:type: book
 :nav_title: Book III
 :breadcrumb_title: Book III · Three Means
-:layout: book
+:title: Book III · Problem Hierarchy & The Three Means
 :book_subtitle: Pappus of Alexandria · Synagoge III (ed. Hultsch I, pp. 30–84; App. IV, pp. 1212–1222)
 :author: Pappus of Alexandria
 :year: c. 340 CE
-:folio: 0224
+:folios: hultsch_1876_vol1:0063, synagoge:0224
+:folio: hultsch_1876_vol1:0063
 :excerpt: Address to Pandrosion, distinction between theorem and problem, threefold classification of geometric loci (plane, solid, linear), Delian cube duplication, classical medieties, and the unified semicircle construction.
 
 .. _synagoge-b3-en:
@@ -16,13 +18,6 @@ Book III · Problem Hierarchy & The Three Means
 ==============================================
 
 .. rubric:: *Μαθηματικὴ Συναγωγή* Γ΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, pp. 30–84)
-
-.. folio:: 0224
-   :page: 1212
-
-.. note::
-
-   **Edition Track (English)**: Complete critical English edition of Book III, translated freshly from Hultsch's Greek text. Atomic units cover the address to Pandrosion, the threefold locus hierarchy, the Delian cube-duplication constructions, the classical medieties definitions, and the unified semicircle exhibiting :math:`A \cdot H = G^2`. Switch tracks above for **Greek (Hultsch 1876)**, **Summary**, or **Notes**.
 
 .. container:: title-page
 
@@ -39,6 +34,10 @@ Book III · Problem Hierarchy & The Three Means
    “Those of the ancients who wished to examine geometric inquiries with precision, most noble Pandrosion, judged it necessary to distinguish a problem from a theorem.”
 
    — :person:`Pappus of Alexandria <pappus>`, *Synagoge* Book III, Chapter 1
+
+.. note::
+
+   **Edition Track (English)**: Complete critical English edition of Book III, translated freshly from Hultsch's Greek text. Atomic units cover the address to Pandrosion, the threefold locus hierarchy, the Delian cube-duplication constructions, the classical medieties definitions, and the unified semicircle exhibiting :math:`A \cdot H = G^2`. Switch tracks above for **Greek (Hultsch 1876)**, **Summary**, or **Notes**.
 
 ----
 

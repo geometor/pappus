@@ -1,0 +1,9 @@
+Folio 0423 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0423
+:page: 877
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. II, p. 877) outside the curated Greek propositions of Book VII.

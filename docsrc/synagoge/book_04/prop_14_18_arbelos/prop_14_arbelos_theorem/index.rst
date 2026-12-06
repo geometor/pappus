@@ -4,6 +4,7 @@
 :title: Proposition 14: The Ancient Theorem on the Arbelos
 :canonical_id: Syn. IV.14
 :folio: hultsch_1876_vol1:0241
+:folios: hultsch_1876_vol1:0241
 :excerpt: Statement of the ancient arbelos circle-chain theorem (y_n = n * d_n) and its equivalence across internally and externally tangent semicircles.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -11,9 +12,6 @@ Proposition 14: The Ancient Theorem on the Arbelos
 ==================================================
 
 .. rubric:: *Synagoge* Book IV, Ch. 19 / Prop. 14 (:cite:`Hultsch I, p. 208 <hultsch-1876>`) · Original English Translation
-
-.. folio:: hultsch_1876_vol1:0241
-   :page: 208
 
 .. enunciation::
 

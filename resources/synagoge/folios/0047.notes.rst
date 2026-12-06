@@ -1,0 +1,12 @@
+Folio 0047 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0047
+:page: 1038
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. III, p. 1038) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_08/center_of_gravity, synagoge/book_08/prop_02_cyclic_centroid
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878).

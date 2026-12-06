@@ -1,0 +1,13 @@
+:folio: 0108
+:page: 1097
+:section: Book VIII
+:language: la
+:kind: plate
+:status: ok
+:title: Synagoge Book VIII (Latin, Hultsch III, p. 1097)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Book VIII, p. 1097.
+
+.. picture:: 0108.g1.svg
+   :alt: Book VIII Prop. 23 — Seven congruent regular hexagons inscribed in a circle (Hultsch III, p. 1097).
+   :caption: Book VIII Prop. 23 — Seven congruent regular hexagons inscribed in a circle (Hultsch III, p. 1097).

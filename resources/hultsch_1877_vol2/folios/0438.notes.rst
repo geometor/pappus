@@ -1,0 +1,9 @@
+Folio 0438 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0438
+:page: 892
+:kind: bound_with
+
+Non-published witness leaf (unselected Greek leaf, Hultsch Vol. II, p. 892) outside the curated Greek propositions of Book VII.

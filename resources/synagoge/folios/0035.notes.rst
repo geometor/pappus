@@ -1,0 +1,12 @@
+Folio 0035 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0035
+:page: 1026
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. III, p. 1026) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_08/preface_mechanics
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878).

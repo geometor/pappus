@@ -1,0 +1,9 @@
+Folio 0302 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0302
+:page: [Blank]
+:kind: blank
+
+Blank flyleaf or verso scan (0302) in Hultsch Vol. III (1878).

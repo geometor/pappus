@@ -1,7 +1,8 @@
 :layout: book
 :title: Book III · Analytical Summary & Invariant Audit
 :order: 90
-:folio: 0232
+:folio: hultsch_1876_vol1:0063
+:folios: hultsch_1876_vol1:0063, synagoge:0224, synagoge:0232
 
 .. _synagoge-b3-summary:
 
@@ -9,9 +10,6 @@ Book III · Summary & Exact Symbolic Audit
 =========================================
 
 .. rubric:: Structural Argument Map & ``geometor.pappus`` Symbolic Verification
-
-.. folio:: 0232
-   :page: 1220
 
 1. Methodological Architecture (*Hultsch I, pp. 30–68*)
 -------------------------------------------------------

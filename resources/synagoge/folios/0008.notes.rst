@@ -1,0 +1,9 @@
+Folio 0008 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0008
+:page: [i]
+:kind: frontmatter
+
+Frontmatter / Appendix opener witness leaf (Half-Title: Pappi Alexandrini Collectio, Volumen III, Hultsch Vol. III, [i]).

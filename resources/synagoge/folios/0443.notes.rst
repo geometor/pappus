@@ -1,0 +1,9 @@
+Folio 0443 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0443
+:page: [Binding]
+:kind: archive_boilerplate
+
+Archive digitization notice, library stamp, or physical binding cover scan (0443).

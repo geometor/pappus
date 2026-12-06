@@ -1,0 +1,22 @@
+{
+  "folio": "0278",
+  "edition": "synagoge",
+  "page": "1266",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0278.g1.png",
+      "svg_file": "0278.g1.svg",
+      "bbox": [
+        327,
+        1519,
+        583,
+        436
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Appendix IV (p. 1266) — Dual transversal cross-ratio pencil invariant diagram (Lemma XVIII)."
+    }
+  ]
+}

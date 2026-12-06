@@ -1,0 +1,12 @@
+Folio 0154 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0154
+:page: 1142
+:kind: plate
+
+Archival diagram witness folio (Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1142), Hultsch Vol. III, 1142).
+
+- Calibrated diagrams: 0154.g1.svg
+- Raster crop `.g*.png` retained in `resources/synagoge/folios/` for archival audit; calibrated `.g*.svg` published in `docsrc/synagoge/`.

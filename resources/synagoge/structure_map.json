@@ -1,0 +1,3989 @@
+{
+  "edition": "synagoge",
+  "book_docsrc": "synagoge",
+  "title": "Pappi Alexandrini Collectionis quae supersunt — Vol. III (Book VIII, Supplementa & Index, ed. F. Hultsch, 1878)",
+  "books": {
+    "book_08": {
+      "summary_title": "Book VIII · Analytical Summary & Invariant Audit",
+      "summary_order": "90",
+      "summary_anchors": [
+        "synagoge-b8-summary"
+      ],
+      "notes_title": "Book VIII · Philological & Mathematical Notes",
+      "notes_order": "91",
+      "notes_anchors": [
+        "synagoge-b8-notes"
+      ],
+      "folios": "synagoge:0031, synagoge:0107",
+      "svgs": []
+    }
+  },
+  "collections": [
+    {
+      "path": "index.rst",
+      "meta": {
+        "navigation": "header",
+        "order": "1",
+        "type": "book",
+        "nav_title": "Mathematical Collection",
+        "breadcrumb_title": "Mathematical Collection",
+        "layout": "book",
+        "book_title": "Mathematical Collection",
+        "book_subtitle": "Μαθηματικὴ Συναγωγή — Pappus of Alexandria (Books III, IV, V, VII & VIII, ed. Hultsch)",
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_label": "ca. 340 CE",
+        "edition_year": "1876",
+        "folio": "synagoge:0031",
+        "folios": "hultsch_1876_vol1:0063, hultsch_1877_vol2:0179, synagoge:0031",
+        "tracks": "English: index | Greek: title-el | Summary: summary",
+        "excerpt": "Pappus's late-antique Alexandrian compendium synthesizing the Greek Treasury of Analysis, projective cross-ratio and hexagon lemmas, semicircle means, arbelos circle chains, and architectonic mechanics.",
+        "kicker": "Bilingual Critical Edition · Books III, IV, V, VII & VIII · 35 Atomic Units",
+        "description": "Surveys classical geometry and mechanics from Friedrich Hultsch's Greek text and Federico Commandino's Latin edition: semicircle means, the arbelos circle chain, honeycomb isoperimetry, the…",
+        "card_image": "_static/constructions/pappus_arbelos_chain.svg"
+      },
+      "anchors": [
+        "synagoge-codex"
+      ],
+      "title": "Mathematical Collection",
+      "rubric": "*Μαθηματικὴ Συναγωγή* (*Synagoge*) — Pappus of Alexandria",
+      "title_page_lines": [
+        ":person:`PAPPUS OF ALEXANDRIA <pappus>`",
+        "*(fl. c. 320–340 CE · Alexandria, Roman Egypt)*",
+        "|",
+        "**MATHEMATICAL COLLECTION (SYNAGOGE)**",
+        "*(Μαθηματικὴ Συναγωγή / Collectio Mathematica)*",
+        "Books III, IV, V, VII & VIII · 5 Books · 35 Atomic Units",
+        "Critical Greek Text of Friedrich Hultsch (:cite:`1876–1878 <hultsch:1876>`) & Commandino Latin Collation (:cite:`1558 <commandino:1588>`)",
+        "Original English Translation, Analytical Summaries & Exact Symbolic Models"
+      ],
+      "separator_before_collection": true,
+      "collection_heading": "Books",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "Editorial & Translation Provenance\n----------------------------------\n\n* **Primary Greek Edition** — :cite:`Friedrich Hultsch <hultsch:1876>`, *Pappi Alexandrini Collectionis quae supersunt*, 3 vols., Berlin: Weidmann, 1876–1878 (*Public Domain*; established from *Codex Vaticanus Graecus* 218).\n* **Renaissance Latin Editio Princeps** — :cite:`Federico Commandino <commandino:1588>`, *Pappi Alexandrini Mathematicae Collectiones*, Pesaro: Hieronymus Concordia, 1588 (*Public Domain*).\n* **Public-Domain Historical Commentary** — :cite:`Sir Thomas Little Heath <heath:1921>`, *A History of Greek Mathematics*, Vol. II, Ch. XIX (*Pappus of Alexandria*, pp. 355–439), Oxford: Clarendon Press, 1921 (*Public Domain*).\n* **100% Original English Translation** — Every English track in this codex is translated freshly from Hultsch's Greek text by **GEOMETOR**; no copyrighted modern translations (*Jones 1986, Cuomo 2000, Sefrin-Weis 2010, Ver Eecke 1933*) are reproduced.",
+        "Scholarly Apparatus\n-------------------\n\n* :doc:`/concordance/index` — Bidirectional mapping across Hultsch pagination, sister **GEOMETOR** codices, and ``geometor.pappus`` symbolic modules.\n* :doc:`/bibliography/index` — Critical editions, ancient treatises of the *Treasury of Analysis*, and modern projective literature.\n* :doc:`people/index` — Biographical register of classical, Hellenistic, late-antique, and modern geometers.\n* :doc:`glossary` — Polytonic Greek & Latin technical mathematical lexicon.",
+        ".. toctree::\n   :hidden:\n   :maxdepth: 1\n   :caption: Apparatus\n\n   concordance\n   people/index\n   glossary",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title Pages\n\n   title-el\n   summary"
+      ]
+    },
+    {
+      "path": "book_08",
+      "meta": {
+        "navigation": "header",
+        "order": "8",
+        "type": "book",
+        "nav_title": "Book VIII",
+        "breadcrumb_title": "Book VIII · Architectonic Mechanics",
+        "layout": "book",
+        "book_subtitle": "Pappus of Alexandria · Synagoge VIII (ed. Hultsch III, pp. 1022–1102)",
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "folio": "synagoge:0031",
+        "folios": "synagoge:0031",
+        "excerpt": "Pappus's masterwork on architectonic mechanics broken into atomic propositions: theoretical vs. manual mechanics, centroid invariance (Props. 1–4), inclined plane (Prop. 9), Hero's Baroulkos (Prop. 10), fixed-compass constructions, and seven hexagons in a circle (Prop. 23)."
+      },
+      "anchors": [
+        "synagoge-b8-en"
+      ],
+      "title": "Book VIII · Architectonic Mechanics & Inscribed Hexagons",
+      "rubric": "*Μαθηματικὴ Συναγωγή* Η΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1878>` (Vol. III, pp. 1022–1102)",
+      "intro": [
+        ".. note::\n\n   **Edition Track (English)**: Complete critical English edition of Book VIII's mechanical and instrumental treatises: the Preface to Hermodorus, Center of Gravity & Triangle Medians (Prop. 1), Cyclic Centroid Invariance (Prop. 2), Similar Centroid Triangles (Prop. 3), the Inclined Plane (Prop. 9), Hero's *Baroulkos* gear train (Props. 10–11), Single-Compass Constructions, and Seven Congruent Regular Hexagons in a Circle (Prop. 23). Switch tracks above for **Greek (Hultsch 1878)**, **Summary**, or **Notes**."
+      ],
+      "title_page_lines": [
+        "**ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Η΄**",
+        "*PAPPI ALEXANDRINI COLLECTIONIS LIBER OCTAVUS*",
+        "|",
+        "**Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)",
+        "**Addressee**: :person:`Hermodorus <hermodorus>`",
+        "**Critical Greek Edition**: :cite:`Friedrich Hultsch <hultsch:1878>` (Vol. III, Berlin: Weidmann, 1878, pp. 1022–1174)",
+        "**Latin Editio Princeps**: :cite:`Federico Commandino <commandino:1588>` (Pesaro, 1588)"
+      ],
+      "separator_before_collection": true,
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n   :maxdepth: 1\n   :caption: Book Synthesis\n\n   summary\n   notes"
+      ],
+      "epigraph": {
+        "quotes": [
+          "“The science of mechanics, my son Hermodorus, being serviceable for many great matters in human life, has rightly been deemed worthy of the highest esteem by philosophers, and is zealously pursued by nearly all who devote themselves to mathematical learning.”"
+        ],
+        "attribution": "— :person:`Pappus of Alexandria <pappus>`, *Synagoge* Book VIII, Chapter 1"
+      }
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "synagoge/book_08/preface_mechanics",
+      "slug": "book_08/preface_mechanics",
+      "book": "book_08",
+      "book_label": "Book VIII",
+      "order": 1,
+      "canonical_id": "Syn. VIII.1-4",
+      "canonical_id_el": "Syn. VIII.1-4.el",
+      "canonical_id_summary": "Syn. VIII.1-4.summary",
+      "canonical_id_notes": "Syn. VIII.1-4.notes",
+      "title_en": "Preface to Hermodorus: Architectonic Mechanics",
+      "title_el": "Προοίμιον πρὸς Ἑρμόδωρον · Μηχανικὴ θεωρία",
+      "title_summary": "Preface to Hermodorus · Mechanics Summary",
+      "title_notes": "Preface to Hermodorus · Carpus & Vatican MS 218 Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, κεφ. α΄–δ΄ (:cite:`Hultsch III, pp. 1022–1028 <hultsch:1878>`)",
+      "excerpt": "Pappus's architectural prologue on the rational vs. manual division of mechanics, the defense of Archimedean mechanics by Carpus of Antioch, and the classification of machine-makers.",
+      "folios": [
+        "0031",
+        "0033",
+        "0035",
+        "0037"
+      ],
+      "plate_folios": [],
+      "pages": "1022–1028",
+      "anchors_en": [
+        "sec-b8-en-preface-gravity"
+      ],
+      "anchors_el": [
+        "sec-b8-el-preface-gravity"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_08/center_of_gravity",
+      "slug": "book_08/center_of_gravity",
+      "book": "book_08",
+      "book_label": "Book VIII",
+      "order": 2,
+      "canonical_id": "Syn. VIII.5-10",
+      "canonical_id_el": "Syn. VIII.5-10.el",
+      "canonical_id_summary": "Syn. VIII.5-10.summary",
+      "canonical_id_notes": "Syn. VIII.5-10.notes",
+      "title_en": "Center of Gravity and Proposition 1: Triangle Medians",
+      "title_el": "Ὅρος κέντρου βάρους καὶ Πρότασις α΄",
+      "title_summary": "Center of Gravity & Prop. 1 · Summary",
+      "title_notes": "Center of Gravity & Prop. 1 · Archimedean Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, κεφ. ε΄ καὶ Πρότασις α΄ (:cite:`Hultsch III, pp. 1030–1038 <hultsch:1878>`)",
+      "excerpt": "Pappus's purely geometric suspension definition of the center of gravity (Ch. 5) and Proposition 1 proving centroid properties via triangle medians.",
+      "folios": [
+        "0039",
+        "0041",
+        "0043",
+        "0045",
+        "0047"
+      ],
+      "plate_folios": [],
+      "pages": "1030–1038",
+      "anchors_en": [
+        "sec-b8-en-inclined-baroulkos"
+      ],
+      "anchors_el": [
+        "sec-b8-el-inclined-baroulkos"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0045.g1.svg\n   :alt: Πάππου Συναγωγῆς Η΄ α΄ — Κέντρον βάρους τριγώνου"
+      ],
+      "svgs": [
+        "0045.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_08/prop_02_cyclic_centroid",
+      "slug": "book_08/prop_02_cyclic_centroid",
+      "book": "book_08",
+      "book_label": "Book VIII",
+      "order": 3,
+      "canonical_id": "Syn. VIII.prop2",
+      "canonical_id_el": "Syn. VIII.prop2.el",
+      "canonical_id_summary": "Syn. VIII.prop2.summary",
+      "canonical_id_notes": "Syn. VIII.prop2.notes",
+      "title_en": "Proposition 2: Cyclic Triangle Centroid Invariance",
+      "title_el": "Πρότασις β΄ · Ταὐτότης τοῦ κέντρου βάρους ἐγγεγραμμένου τριγώνου",
+      "title_summary": "Proposition 2 · Affine Barycentric Invariance",
+      "title_notes": "Proposition 2 · Historical Reception Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, Πρότασις β΄ (:cite:`Hultsch III, pp. 1038–1040 <hultsch:1878>`)",
+      "excerpt": "Proof that subdividing the three sides of any triangle in the same cyclic ratio produces an inscribed triangle sharing the identical center of gravity.",
+      "folios": [
+        "0047",
+        "0049"
+      ],
+      "plate_folios": [
+        "0048"
+      ],
+      "pages": "1038–1040",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0048.g1.svg\n   :alt: Πάππου Συναγωγῆς Η΄ β΄ — Ταὐτότης κέντρου βάρους"
+      ],
+      "svgs": [
+        "0048.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_08/prop_03_similar_centroid",
+      "slug": "book_08/prop_03_similar_centroid",
+      "book": "book_08",
+      "book_label": "Book VIII",
+      "order": 4,
+      "canonical_id": "Syn. VIII.prop3",
+      "canonical_id_el": "Syn. VIII.prop3.el",
+      "canonical_id_summary": "Syn. VIII.prop3.summary",
+      "canonical_id_notes": "Syn. VIII.prop3.notes",
+      "title_en": "Proposition 3: Similar Centroid Triangles",
+      "title_el": "Προτάσεις γ΄–δ΄ · Ὅμοια τρίγωνα καὶ κέντρα βάρους",
+      "title_summary": "Proposition 3 · Similar Centroid Scaling Summary",
+      "title_notes": "Proposition 3 · Commentary Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, Προτάσεις γ΄–δ΄ (:cite:`Hultsch III, pp. 1040–1048 <hultsch-1878>`)",
+      "excerpt": "Auxiliary similarity and proportional centroid lemma (Props. 3–4) for unequal-parallel triangles sharing collinear centroids.",
+      "folios": [
+        "0049",
+        "0051",
+        "0053",
+        "0055"
+      ],
+      "plate_folios": [],
+      "pages": "1040–1046",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0049.g1.svg\n   :alt: Πάππου Συναγωγῆς Η΄ γ΄ — Ὅμοια τρίγωνα"
+      ],
+      "svgs": [
+        "0049.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_08/prop_09_inclined_plane",
+      "slug": "book_08/prop_09_inclined_plane",
+      "book": "book_08",
+      "book_label": "Book VIII",
+      "order": 5,
+      "canonical_id": "Syn. VIII.9",
+      "canonical_id_el": "Syn. VIII.9.el",
+      "canonical_id_summary": "Syn. VIII.9.summary",
+      "canonical_id_notes": "Syn. VIII.9.notes",
+      "title_en": "Proposition 9: Equilibrium on the Inclined Plane",
+      "title_el": "Πρότασις θ΄ · Ἐπὶ τοῦ κεκλιμένου ἐπιπέδου",
+      "title_summary": "Proposition 9 · Inclined Plane Model Summary",
+      "title_notes": "Proposition 9 · Pappus vs. Stevin & Galileo Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, Πρότασις θ΄ (:cite:`Hultsch III, pp. 1054–1058 <hultsch:1878>`)",
+      "excerpt": "Antiquity's sole surviving geometric analysis of equilibrium on an inclined plane, modeling the weight as an overhanging sphere and reducing it to an equivalent lever.",
+      "folios": [
+        "0063",
+        "0065",
+        "0067"
+      ],
+      "plate_folios": [],
+      "pages": "1054–1058",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": [
+        "0063.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_08/prop_10_baroulkos",
+      "slug": "book_08/prop_10_baroulkos",
+      "book": "book_08",
+      "book_label": "Book VIII",
+      "order": 6,
+      "canonical_id": "Syn. VIII.10-11",
+      "canonical_id_el": "Syn. VIII.10-11.el",
+      "canonical_id_summary": "Syn. VIII.10-11.summary",
+      "canonical_id_notes": "Syn. VIII.10-11.notes",
+      "title_en": "Propositions 10–11: Archimedes's Lever Saying and Hero's Baroulkos",
+      "title_el": "Προτάσεις ι΄–ια΄ · Ὁ Βαρουλκὸς τοῦ Ἥρωνος καὶ αἱ πέντε δυνάμεις",
+      "title_summary": "Baroulkos Gear Train · Mechanical Advantage Summary",
+      "title_notes": "Baroulkos · Greek Witness to Hero's Mechanics Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, Προτάσεις ι΄–ια΄ (:cite:`Hultsch III, pp. 1060–1068 <hultsch:1878>`)",
+      "excerpt": "Archimedes's famous lever boast preserved in Greek alongside Hero of Alexandria's compound toothed-wheel Baroulkos lifting 1,000 talents with 5 talents and reducing the five simple machines.",
+      "folios": [
+        "0069",
+        "0071",
+        "0073",
+        "0075",
+        "0077",
+        "0079",
+        "0081"
+      ],
+      "plate_folios": [
+        "0065",
+        "0074"
+      ],
+      "pages": "1060–1072",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0071.g1.svg\n   :alt: Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος (διανυσματικὸν σχῆμα)"
+      ],
+      "svgs": [
+        "0065.g1.svg",
+        "0071.g1.svg",
+        "0074.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_08/heni_diastemati",
+      "slug": "book_08/heni_diastemati",
+      "book": "book_08",
+      "book_label": "Book VIII",
+      "order": 7,
+      "canonical_id": "Syn. VIII.13-22",
+      "canonical_id_el": "Syn. VIII.13-22.el",
+      "canonical_id_summary": "Syn. VIII.13-22.summary",
+      "canonical_id_notes": "Syn. VIII.13-22.notes",
+      "title_en": "Single-Compass Constructions and Five-Point Conics",
+      "title_el": "Προβλήματα ὀργανικὰ καὶ τὰ ἑνὶ διαστήματι γραφόμενα",
+      "title_summary": "Single-Compass & Five-Point Conics · Summary",
+      "title_notes": "Single-Compass Geometry · Islamic & Renaissance Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, κεφ. κζ΄–μα΄ (:cite:`Hultsch III, pp. 1072–1096 <hultsch-1878>`)",
+      "excerpt": "Instrumental geometry in Book VIII: restoring cylinder diameters (Prop. 13), five-point conics on cylindrical sections (Prop. 14), and constructions executed with a single fixed compass opening (heni diastemati).",
+      "folios": [
+        "0081",
+        "0083",
+        "0085",
+        "0087",
+        "0089",
+        "0091",
+        "0093",
+        "0095",
+        "0099",
+        "0101",
+        "0103",
+        "0105",
+        "0107"
+      ],
+      "plate_folios": [],
+      "pages": "1072–1096",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": [
+        "0083.g1.svg",
+        "0087.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_08/prop_23_seven_hexagons",
+      "slug": "book_08/prop_23_seven_hexagons",
+      "book": "book_08",
+      "book_label": "Book VIII",
+      "order": 8,
+      "canonical_id": "Syn. VIII.23",
+      "canonical_id_el": "Syn. VIII.23.el",
+      "canonical_id_summary": "Syn. VIII.23.summary",
+      "canonical_id_notes": "Syn. VIII.23.notes",
+      "title_en": "Proposition 23: Seven Congruent Regular Hexagons Inscribed in a Circle",
+      "title_el": "Πρότασις κγ΄ · Ἑπτὰ ἑξάγωνα εἰς κύκλον",
+      "title_summary": "Proposition 23 · Seven Hexagons Symbolic Summary",
+      "title_notes": "Proposition 23 · Analysis vs. Empirical Trial Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, κεφ. μβ΄–μδ΄ (:cite:`Hultsch III, pp. 1096–1102 <hultsch-1878>`)",
+      "excerpt": "Proposition 23: geometric analysis and synthesis inscribing seven congruent regular hexagons in a circle with exact circumradius relation R^2 = 7 s_6^2.",
+      "folios": [
+        "0107",
+        "0109",
+        "0113",
+        "0115"
+      ],
+      "plate_folios": [
+        "0108"
+      ],
+      "pages": "1096–1102",
+      "anchors_en": [
+        "sec-b8-en-rusty-seven-hexagons"
+      ],
+      "anchors_el": [
+        "sec-b8-el-seven-hexagons"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: /_static/constructions/honeycomb_isoperimetry.svg\n   :alt: Πάππου Συναγωγῆς Η΄ κγ΄ — Εἰς τὸν δοθέντα κύκλον ἑπτὰ ἑξάγωνα ἰσόπλευρα ἐγγράψαι"
+      ],
+      "svgs": [
+        "0108.g1.svg"
+      ]
+    }
+  ],
+  "folios": {
+    "0001": {
+      "page": "[Google Books]",
+      "section": "Archive Notice",
+      "title": "Google Books Digitization Notice",
+      "language": "en",
+      "kind": "archive_boilerplate",
+      "unit": ""
+    },
+    "0002": {
+      "page": "[Cover]",
+      "section": "Binding",
+      "title": "Front Binding Cover",
+      "language": "la",
+      "kind": "archive_boilerplate",
+      "unit": ""
+    },
+    "0003": {
+      "page": "[Paste-down]",
+      "section": "Binding",
+      "title": "Radcliffe Library Paste-down Label",
+      "language": "la",
+      "kind": "archive_boilerplate",
+      "unit": ""
+    },
+    "0004": {
+      "page": "[Endpaper]",
+      "section": "Binding",
+      "title": "Front Endpaper",
+      "language": "la",
+      "kind": "archive_boilerplate",
+      "unit": ""
+    },
+    "0005": {
+      "page": "[Barcode]",
+      "section": "Binding",
+      "title": "Library Barcode Sheet (600047101J)",
+      "language": "la",
+      "kind": "archive_boilerplate",
+      "unit": ""
+    },
+    "0006": {
+      "page": "[Blank]",
+      "section": "Frontmatter",
+      "title": "Blank Flyleaf / Verso",
+      "language": "la",
+      "kind": "blank",
+      "unit": ""
+    },
+    "0007": {
+      "page": "[Blank]",
+      "section": "Frontmatter",
+      "title": "Blank Flyleaf / Verso",
+      "language": "la",
+      "kind": "blank",
+      "unit": ""
+    },
+    "0008": {
+      "page": "[i]",
+      "section": "Frontmatter",
+      "title": "Half-Title: Pappi Alexandrini Collectio, Volumen III",
+      "language": "la",
+      "kind": "frontmatter",
+      "unit": "synagoge"
+    },
+    "0009": {
+      "page": "[Blank]",
+      "section": "Frontmatter",
+      "title": "Blank Flyleaf / Verso",
+      "language": "la",
+      "kind": "blank",
+      "unit": ""
+    },
+    "0010": {
+      "page": "[iii]",
+      "section": "Frontmatter",
+      "title": "Title Page: Pappi Alexandrini Collectionis quae supersunt, Vol. III Tomus I (1878)",
+      "language": "la",
+      "kind": "frontmatter",
+      "unit": "synagoge"
+    },
+    "0011": {
+      "page": "[Blank]",
+      "section": "Frontmatter",
+      "title": "Blank Flyleaf / Verso",
+      "language": "la",
+      "kind": "blank",
+      "unit": ""
+    },
+    "0012": {
+      "page": "[v]",
+      "section": "Frontmatter",
+      "title": "Contents: Hoc tomo continentur (Vol. III Tomus I)",
+      "language": "la",
+      "kind": "frontmatter",
+      "unit": "synagoge"
+    },
+    "0013": {
+      "page": "p. 6 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0013)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0014": {
+      "page": "p. 7 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0014)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0015": {
+      "page": "p. 8 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0015)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0016": {
+      "page": "p. 9 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0016)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0017": {
+      "page": "p. 10 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0017)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0018": {
+      "page": "p. 11 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0018)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0019": {
+      "page": "p. 12 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0019)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0020": {
+      "page": "p. 13 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0020)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0021": {
+      "page": "p. 14 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0021)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0022": {
+      "page": "p. 15 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0022)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0023": {
+      "page": "p. 16 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0023)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0024": {
+      "page": "p. 17 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0024)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0025": {
+      "page": "p. 18 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0025)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0026": {
+      "page": "p. 19 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0026)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0027": {
+      "page": "p. 20 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0027)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0028": {
+      "page": "p. 21 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0028)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0029": {
+      "page": "p. 22 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0029)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0030": {
+      "page": "p. 23 (Praefatio)",
+      "section": "Praefatio",
+      "title": "Hultsch Vol. III Praefatio (folio 0030)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0031": {
+      "page": "1022",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1022)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/preface_mechanics"
+    },
+    "0032": {
+      "page": "1023",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1023)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0033": {
+      "page": "1024",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1024)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/preface_mechanics"
+    },
+    "0034": {
+      "page": "1025",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1025)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0035": {
+      "page": "1026",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1026)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/preface_mechanics"
+    },
+    "0036": {
+      "page": "1027",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1027)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0037": {
+      "page": "1028",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1028)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/preface_mechanics"
+    },
+    "0038": {
+      "page": "1029",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1029)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0039": {
+      "page": "1030",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1030)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/center_of_gravity"
+    },
+    "0040": {
+      "page": "1031",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1031)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0041": {
+      "page": "1032",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1032)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/center_of_gravity"
+    },
+    "0042": {
+      "page": "1033",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1033)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0043": {
+      "page": "1034",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1034)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/center_of_gravity"
+    },
+    "0044": {
+      "page": "1035",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1035)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0045": {
+      "page": "1036",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1036)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/center_of_gravity"
+    },
+    "0046": {
+      "page": "1037",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1037)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0047": {
+      "page": "1038",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1038)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/center_of_gravity"
+    },
+    "0048": {
+      "page": "1039",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1039)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_08/prop_02_cyclic_centroid"
+    },
+    "0049": {
+      "page": "1040",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1040)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_02_cyclic_centroid"
+    },
+    "0050": {
+      "page": "1041",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1041)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0051": {
+      "page": "1042",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1042)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_03_similar_centroid"
+    },
+    "0052": {
+      "page": "1043",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1043)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0053": {
+      "page": "1044",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1044)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_03_similar_centroid"
+    },
+    "0054": {
+      "page": "1045",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1045)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0055": {
+      "page": "1046",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1046)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_03_similar_centroid"
+    },
+    "0056": {
+      "page": "1047",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1047)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0057": {
+      "page": "1048",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1048)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0058": {
+      "page": "1049",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1049)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0059": {
+      "page": "1050",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1050)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0060": {
+      "page": "1051",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1051)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0061": {
+      "page": "1052",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1052)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0062": {
+      "page": "1053",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1053)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0063": {
+      "page": "1054",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1054)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_09_inclined_plane"
+    },
+    "0064": {
+      "page": "1055",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1055)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0065": {
+      "page": "1056",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1056)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_09_inclined_plane"
+    },
+    "0066": {
+      "page": "1057",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1057)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0067": {
+      "page": "1058",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1058)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_09_inclined_plane"
+    },
+    "0068": {
+      "page": "1059",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1059)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0069": {
+      "page": "1060",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1060)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_10_baroulkos"
+    },
+    "0070": {
+      "page": "1061",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1061)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0071": {
+      "page": "1062",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1062)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_10_baroulkos"
+    },
+    "0072": {
+      "page": "1063",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1063)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0073": {
+      "page": "1064",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1064)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_10_baroulkos"
+    },
+    "0074": {
+      "page": "1065",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1065)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_08/prop_10_baroulkos"
+    },
+    "0075": {
+      "page": "1066",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1066)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_10_baroulkos"
+    },
+    "0076": {
+      "page": "1067",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1067)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0077": {
+      "page": "1068",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1068)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_10_baroulkos"
+    },
+    "0078": {
+      "page": "1069",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1069)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0079": {
+      "page": "1070",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1070)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_10_baroulkos"
+    },
+    "0080": {
+      "page": "1071",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1071)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0081": {
+      "page": "1072",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1072)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_10_baroulkos"
+    },
+    "0082": {
+      "page": "1073",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1073)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0083": {
+      "page": "1074",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1074)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0084": {
+      "page": "1075",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1075)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0085": {
+      "page": "1076",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1076)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0086": {
+      "page": "1077",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1077)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0087": {
+      "page": "1078",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1078)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0088": {
+      "page": "1079",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1079)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0089": {
+      "page": "1080",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1080)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0090": {
+      "page": "1081",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1081)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0091": {
+      "page": "1082",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1082)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0092": {
+      "page": "1083",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1083)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0093": {
+      "page": "1084",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1084)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0094": {
+      "page": "1085",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1085)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0095": {
+      "page": "1086",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1086)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0096": {
+      "page": "1087",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1087)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0097": {
+      "page": "1086",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1086)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0098": {
+      "page": "1087",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1087)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0099": {
+      "page": "1088",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1088)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0100": {
+      "page": "1089",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1089)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0101": {
+      "page": "1090",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1090)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0102": {
+      "page": "1091",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1091)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0103": {
+      "page": "1092",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1092)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0104": {
+      "page": "1093",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1093)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0105": {
+      "page": "1094",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1094)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0106": {
+      "page": "1095",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1095)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0107": {
+      "page": "1096",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1096)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/heni_diastemati"
+    },
+    "0108": {
+      "page": "1097",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1097)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_08/prop_23_seven_hexagons"
+    },
+    "0109": {
+      "page": "1098",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1098)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_23_seven_hexagons"
+    },
+    "0110": {
+      "page": "1099",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1099)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0111": {
+      "page": "1098",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1098)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0112": {
+      "page": "1099",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1099)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0113": {
+      "page": "1100",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1100)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_23_seven_hexagons"
+    },
+    "0114": {
+      "page": "1101",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1101)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0115": {
+      "page": "1102",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1102)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_08/prop_23_seven_hexagons"
+    },
+    "0116": {
+      "page": "1103",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1103)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0117": {
+      "page": "1104",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1104)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0118": {
+      "page": "1105",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1105)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0119": {
+      "page": "1106",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1106)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0120": {
+      "page": "1107",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1107)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0121": {
+      "page": "1108",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1108)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0122": {
+      "page": "1109",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1109)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0123": {
+      "page": "1110",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1110)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0124": {
+      "page": "1111",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1111)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0125": {
+      "page": "1112",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1112)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0126": {
+      "page": "1113",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1113)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0127": {
+      "page": "1114",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1114)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0128": {
+      "page": "1115",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1115)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0129": {
+      "page": "1116",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1116)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0130": {
+      "page": "1117",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1117)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0131": {
+      "page": "1118",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1118)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0132": {
+      "page": "1119",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1119)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0133": {
+      "page": "1120",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1120)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0134": {
+      "page": "1121",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1121)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0135": {
+      "page": "1122",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1122)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0136": {
+      "page": "1123",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1123)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0137": {
+      "page": "1124",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1124)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0138": {
+      "page": "1125",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1125)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0139": {
+      "page": "1126",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1126)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0140": {
+      "page": "1127",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1127)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0141": {
+      "page": "1128",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1128)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0142": {
+      "page": "1129",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1129)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0143": {
+      "page": "1130",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1130)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0144": {
+      "page": "1131",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1131)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0145": {
+      "page": "1132",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1132)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0146": {
+      "page": "1133",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Latin, Hultsch III, p. 1133)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0147": {
+      "page": "1134",
+      "section": "Book VIII",
+      "title": "Synagoge Book VIII (Greek, Hultsch III, p. 1134)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0148": {
+      "page": "1136",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1136)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0149": {
+      "page": "1137",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1137)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0150": {
+      "page": "1138",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1138)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0151": {
+      "page": "1139",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1139)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0152": {
+      "page": "1140",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1140)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0153": {
+      "page": "1141",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1141)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0154": {
+      "page": "1142",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1142)",
+      "language": "el",
+      "kind": "plate",
+      "unit": "synagoge/book_05/prop_06_equilateral_extremum"
+    },
+    "0155": {
+      "page": "1143",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1143)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0156": {
+      "page": "1144",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1144)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0157": {
+      "page": "1145",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1145)",
+      "language": "el",
+      "kind": "plate",
+      "unit": "synagoge/book_05/prop_04_isosceles_extremum"
+    },
+    "0158": {
+      "page": "1146",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1146)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0159": {
+      "page": "1147",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1147)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0160": {
+      "page": "1148",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1148)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0161": {
+      "page": "1149",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1149)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0162": {
+      "page": "1150",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1150)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0163": {
+      "page": "1151",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1151)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0164": {
+      "page": "1152",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1152)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0165": {
+      "page": "1153",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1153)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0166": {
+      "page": "1154",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1154)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0167": {
+      "page": "1155",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1155)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0168": {
+      "page": "1156",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1156)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0169": {
+      "page": "1157",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1157)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0170": {
+      "page": "1158",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1158)",
+      "language": "el",
+      "kind": "plate",
+      "unit": "synagoge/book_05/prop_02_circle_exceeds_polygons"
+    },
+    "0171": {
+      "page": "1159",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1159)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0172": {
+      "page": "1160",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1160)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0173": {
+      "page": "1161",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1161)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0174": {
+      "page": "1162",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1162)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0175": {
+      "page": "1163",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1163)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0176": {
+      "page": "1164",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1164)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0177": {
+      "page": "1165",
+      "section": "Supplementa I",
+      "title": "Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1165)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0178": {
+      "page": "1166",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1166)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0179": {
+      "page": "1167",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1167)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0180": {
+      "page": "1168",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1168)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0181": {
+      "page": "1169",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1169)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0182": {
+      "page": "1170",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1170)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0183": {
+      "page": "1171",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1171)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0184": {
+      "page": "1172",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1172)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0185": {
+      "page": "1173",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1173)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0186": {
+      "page": "1174",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1174)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0187": {
+      "page": "1175",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1175)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0188": {
+      "page": "1176",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1176)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0189": {
+      "page": "1177",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1177)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0190": {
+      "page": "1178",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1178)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0191": {
+      "page": "1179",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1179)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0192": {
+      "page": "1180",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1180)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0193": {
+      "page": "1181",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1181)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0194": {
+      "page": "1182",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1182)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0195": {
+      "page": "1183",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1183)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0196": {
+      "page": "1184",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1184)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0197": {
+      "page": "1185",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1185)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0198": {
+      "page": "1186",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1186)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0199": {
+      "page": "1187",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1187)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0200": {
+      "page": "1188",
+      "section": "Supplementa II",
+      "title": "Scholia in Pappum (Hultsch III, p. 1188)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0201": {
+      "page": "1189",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1189)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0202": {
+      "page": "1190",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1190)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0203": {
+      "page": "1191",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1191)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0204": {
+      "page": "1192",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1192)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0205": {
+      "page": "1193",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1193)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0206": {
+      "page": "1194",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1194)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0207": {
+      "page": "1195",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1195)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0208": {
+      "page": "1196",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1196)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0209": {
+      "page": "1197",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1197)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0210": {
+      "page": "1198",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1198)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0211": {
+      "page": "1199",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1199)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0212": {
+      "page": "1200",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1200)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0213": {
+      "page": "1201",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1201)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0214": {
+      "page": "1202",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1202)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0215": {
+      "page": "1203",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1203)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0216": {
+      "page": "1204",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1204)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0217": {
+      "page": "1205",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1205)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0218": {
+      "page": "1206",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1206)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0219": {
+      "page": "1207",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1207)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0220": {
+      "page": "1208",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1208)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0221": {
+      "page": "1209",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1209)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0222": {
+      "page": "1210",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1210)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0223": {
+      "page": "1211",
+      "section": "Supplementa III",
+      "title": "Zenodori Commentarius de Figuris Isometris (Hultsch III, p. 1211)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0224": {
+      "page": "1212",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1212)",
+      "language": "la",
+      "kind": "frontmatter",
+      "unit": "synagoge"
+    },
+    "0225": {
+      "page": "1213",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1213)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0226": {
+      "page": "1214",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1214)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0227": {
+      "page": "1215",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1215)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0228": {
+      "page": "1216",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1216)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0229": {
+      "page": "1217",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1217)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0230": {
+      "page": "1218",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1218)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0231": {
+      "page": "1219",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1219)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0232": {
+      "page": "1220",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1220)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_03/prop_01_three_means"
+    },
+    "0233": {
+      "page": "1221",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1221)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0234": {
+      "page": "1222",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1222)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0235": {
+      "page": "1223",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1223)",
+      "language": "la",
+      "kind": "frontmatter",
+      "unit": "synagoge"
+    },
+    "0236": {
+      "page": "1224",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1224)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0237": {
+      "page": "1225",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1225)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0238": {
+      "page": "1226",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1226)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord"
+    },
+    "0239": {
+      "page": "1227",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1227)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0240": {
+      "page": "1228",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1228)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio"
+    },
+    "0241": {
+      "page": "1229",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1229)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0242": {
+      "page": "1230",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1230)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_04"
+    },
+    "0243": {
+      "page": "1231",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1231)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0244": {
+      "page": "1232",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1232)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0245": {
+      "page": "1233",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1233)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0246": {
+      "page": "1234",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1234)",
+      "language": "la",
+      "kind": "frontmatter",
+      "unit": "synagoge"
+    },
+    "0247": {
+      "page": "1235",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1235)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0248": {
+      "page": "1236",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1236)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0249": {
+      "page": "1237",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1237)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_05/prop_03_sector_tangent_inequality"
+    },
+    "0250": {
+      "page": "1238",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1238)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_05/prop_10_equiangular_extremum"
+    },
+    "0251": {
+      "page": "1239",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1239)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0252": {
+      "page": "1240",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1240)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0253": {
+      "page": "1241",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1241)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0254": {
+      "page": "1242",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1242)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0255": {
+      "page": "1243",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1243)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0256": {
+      "page": "1244",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1244)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0257": {
+      "page": "1245",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1245)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0258": {
+      "page": "1246",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1246)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0259": {
+      "page": "1247",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1247)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0260": {
+      "page": "1248",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1248)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0261": {
+      "page": "1249",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1249)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0262": {
+      "page": "1250",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1250)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0263": {
+      "page": "1251",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1251)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0264": {
+      "page": "1252",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1252)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0265": {
+      "page": "1253",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1253)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0266": {
+      "page": "1254",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1254)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0267": {
+      "page": "1255",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1255)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0268": {
+      "page": "1256",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1256)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0269": {
+      "page": "1257",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1257)",
+      "language": "la",
+      "kind": "frontmatter",
+      "unit": "synagoge"
+    },
+    "0270": {
+      "page": "1258",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1258)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0271": {
+      "page": "1259",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1259)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_07/pappus_guldinus_centroid"
+    },
+    "0272": {
+      "page": "1260",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1260)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0273": {
+      "page": "1261",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1261)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0274": {
+      "page": "1262",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1262)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0275": {
+      "page": "1263",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1263)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0276": {
+      "page": "1264",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1264)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_07/prop_129_cross_ratio"
+    },
+    "0277": {
+      "page": "1265",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1265)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0278": {
+      "page": "1266",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1266)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_07/prop_129_cross_ratio"
+    },
+    "0279": {
+      "page": "1267",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1267)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0280": {
+      "page": "1268",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1268)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0281": {
+      "page": "1269",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1269)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_07/prop_131_harmonic"
+    },
+    "0282": {
+      "page": "1270",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1270)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0283": {
+      "page": "1271",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1271)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0284": {
+      "page": "1272",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1272)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0285": {
+      "page": "1273",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1273)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0286": {
+      "page": "1274",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1274)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0287": {
+      "page": "1275",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1275)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0288": {
+      "page": "1276",
+      "section": "Supplementa IV (Appendix)",
+      "title": "Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1276)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0289": {
+      "page": "1277",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1277)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0290": {
+      "page": "1278",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1278)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0291": {
+      "page": "1279",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1279)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0292": {
+      "page": "1280",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1280)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0293": {
+      "page": "1281",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1281)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0294": {
+      "page": "1282",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1282)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0295": {
+      "page": "1283",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1283)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0296": {
+      "page": "1284",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1284)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0297": {
+      "page": "1285",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1285)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0298": {
+      "page": "1286",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1286)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0299": {
+      "page": "1287",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1287)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0300": {
+      "page": "1288",
+      "section": "Supplementa V–VI",
+      "title": "Variae Scripturae & Corrigenda (Hultsch III, p. 1288)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0301": {
+      "page": "[Tomus II Title]",
+      "section": "Tomus II",
+      "title": "Title Page: Voluminis III Tomus II (Index Graecitatis, 1878)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0302": {
+      "page": "[Blank]",
+      "section": "Tomus II",
+      "title": "Blank Verso of Tomus II Title Page",
+      "language": "la",
+      "kind": "blank",
+      "unit": ""
+    },
+    "0303": {
+      "page": "Tomus II Praefatio (1)",
+      "section": "Tomus II",
+      "title": "Hultsch Vol. III Tomus II Praefatio",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0304": {
+      "page": "Tomus II Praefatio (2)",
+      "section": "Tomus II",
+      "title": "Hultsch Vol. III Tomus II Praefatio",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0305": {
+      "page": "Tomus II Praefatio (3)",
+      "section": "Tomus II",
+      "title": "Hultsch Vol. III Tomus II Praefatio",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0306": {
+      "page": "Tomus II Praefatio (4)",
+      "section": "Tomus II",
+      "title": "Hultsch Vol. III Tomus II Praefatio",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0307": {
+      "page": "Tomus II f. 1",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0307)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0308": {
+      "page": "Tomus II f. 2",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0308)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0309": {
+      "page": "Tomus II f. 3",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0309)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0310": {
+      "page": "Tomus II f. 4",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0310)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0311": {
+      "page": "Tomus II f. 5",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0311)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0312": {
+      "page": "Tomus II f. 6",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0312)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0313": {
+      "page": "Tomus II f. 7",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0313)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0314": {
+      "page": "Tomus II f. 8",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0314)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0315": {
+      "page": "Tomus II f. 9",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0315)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0316": {
+      "page": "Tomus II f. 10",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0316)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0317": {
+      "page": "Tomus II f. 11",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0317)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0318": {
+      "page": "Tomus II f. 12",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0318)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0319": {
+      "page": "Tomus II f. 13",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0319)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0320": {
+      "page": "Tomus II f. 14",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0320)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0321": {
+      "page": "Tomus II f. 15",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0321)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0322": {
+      "page": "Tomus II f. 16",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0322)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0323": {
+      "page": "Tomus II f. 17",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0323)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0324": {
+      "page": "Tomus II f. 18",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0324)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0325": {
+      "page": "Tomus II f. 19",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0325)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0326": {
+      "page": "Tomus II f. 20",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0326)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0327": {
+      "page": "Tomus II f. 21",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0327)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0328": {
+      "page": "Tomus II f. 22",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0328)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0329": {
+      "page": "Tomus II f. 23",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0329)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0330": {
+      "page": "Tomus II f. 24",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0330)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0331": {
+      "page": "Tomus II f. 25",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0331)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0332": {
+      "page": "Tomus II f. 26",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0332)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0333": {
+      "page": "Tomus II f. 27",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0333)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0334": {
+      "page": "Tomus II f. 28",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0334)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0335": {
+      "page": "Tomus II f. 29",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0335)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0336": {
+      "page": "Tomus II f. 30",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0336)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0337": {
+      "page": "Tomus II f. 31",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0337)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0338": {
+      "page": "Tomus II f. 32",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0338)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0339": {
+      "page": "Tomus II f. 33",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0339)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0340": {
+      "page": "Tomus II f. 34",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0340)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0341": {
+      "page": "Tomus II f. 35",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0341)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0342": {
+      "page": "Tomus II f. 36",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0342)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0343": {
+      "page": "Tomus II f. 37",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0343)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0344": {
+      "page": "Tomus II f. 38",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0344)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0345": {
+      "page": "Tomus II f. 39",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0345)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0346": {
+      "page": "Tomus II f. 40",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0346)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0347": {
+      "page": "Tomus II f. 41",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0347)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0348": {
+      "page": "Tomus II f. 42",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0348)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0349": {
+      "page": "Tomus II f. 43",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0349)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0350": {
+      "page": "Tomus II f. 44",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0350)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0351": {
+      "page": "Tomus II f. 45",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0351)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0352": {
+      "page": "Tomus II f. 46",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0352)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0353": {
+      "page": "Tomus II f. 47",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0353)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0354": {
+      "page": "Tomus II f. 48",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0354)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0355": {
+      "page": "Tomus II f. 49",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0355)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0356": {
+      "page": "Tomus II f. 50",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0356)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0357": {
+      "page": "Tomus II f. 51",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0357)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0358": {
+      "page": "Tomus II f. 52",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0358)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0359": {
+      "page": "Tomus II f. 53",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0359)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0360": {
+      "page": "Tomus II f. 54",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0360)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0361": {
+      "page": "Tomus II f. 55",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0361)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0362": {
+      "page": "Tomus II f. 56",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0362)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0363": {
+      "page": "Tomus II f. 57",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0363)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0364": {
+      "page": "Tomus II f. 58",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0364)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0365": {
+      "page": "Tomus II f. 59",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0365)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0366": {
+      "page": "Tomus II f. 60",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0366)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0367": {
+      "page": "Tomus II f. 61",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0367)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0368": {
+      "page": "Tomus II f. 62",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0368)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0369": {
+      "page": "Tomus II f. 63",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0369)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0370": {
+      "page": "Tomus II f. 64",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0370)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0371": {
+      "page": "Tomus II f. 65",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0371)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0372": {
+      "page": "Tomus II f. 66",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0372)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0373": {
+      "page": "Tomus II f. 67",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0373)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0374": {
+      "page": "Tomus II f. 68",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0374)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0375": {
+      "page": "Tomus II f. 69",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0375)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0376": {
+      "page": "Tomus II f. 70",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0376)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0377": {
+      "page": "Tomus II f. 71",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0377)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0378": {
+      "page": "Tomus II f. 72",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0378)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0379": {
+      "page": "Tomus II f. 73",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0379)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0380": {
+      "page": "Tomus II f. 74",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0380)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0381": {
+      "page": "Tomus II f. 75",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0381)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0382": {
+      "page": "Tomus II f. 76",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0382)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0383": {
+      "page": "Tomus II f. 77",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0383)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0384": {
+      "page": "Tomus II f. 78",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0384)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0385": {
+      "page": "Tomus II f. 79",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0385)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0386": {
+      "page": "Tomus II f. 80",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0386)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0387": {
+      "page": "Tomus II f. 81",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0387)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0388": {
+      "page": "Tomus II f. 82",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0388)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0389": {
+      "page": "Tomus II f. 83",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0389)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0390": {
+      "page": "Tomus II f. 84",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0390)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0391": {
+      "page": "Tomus II f. 85",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0391)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0392": {
+      "page": "Tomus II f. 86",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0392)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0393": {
+      "page": "Tomus II f. 87",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0393)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0394": {
+      "page": "Tomus II f. 88",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0394)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0395": {
+      "page": "Tomus II f. 89",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0395)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0396": {
+      "page": "Tomus II f. 90",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0396)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0397": {
+      "page": "Tomus II f. 91",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0397)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0398": {
+      "page": "Tomus II f. 92",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0398)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0399": {
+      "page": "Tomus II f. 93",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0399)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0400": {
+      "page": "Tomus II f. 94",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0400)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0401": {
+      "page": "Tomus II f. 95",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0401)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0402": {
+      "page": "Tomus II f. 96",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0402)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0403": {
+      "page": "Tomus II f. 97",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0403)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0404": {
+      "page": "Tomus II f. 98",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0404)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0405": {
+      "page": "Tomus II f. 99",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0405)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0406": {
+      "page": "Tomus II f. 100",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0406)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0407": {
+      "page": "Tomus II f. 101",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0407)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0408": {
+      "page": "Tomus II f. 102",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0408)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0409": {
+      "page": "Tomus II f. 103",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0409)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0410": {
+      "page": "Tomus II f. 104",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0410)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0411": {
+      "page": "Tomus II f. 105",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0411)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0412": {
+      "page": "Tomus II f. 106",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0412)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0413": {
+      "page": "Tomus II f. 107",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0413)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0414": {
+      "page": "Tomus II f. 108",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0414)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0415": {
+      "page": "Index p. 141",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis p. 141 (Hyption & Paryption Figures)",
+      "language": "la",
+      "kind": "plate",
+      "unit": "synagoge/book_07/prop_139_intersecting_hexagon"
+    },
+    "0416": {
+      "page": "Tomus II f. 110",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0416)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0417": {
+      "page": "Tomus II f. 111",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0417)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0418": {
+      "page": "Tomus II f. 112",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0418)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0419": {
+      "page": "Tomus II f. 113",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0419)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0420": {
+      "page": "Tomus II f. 114",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0420)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0421": {
+      "page": "Tomus II f. 115",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0421)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0422": {
+      "page": "Tomus II f. 116",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0422)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0423": {
+      "page": "Tomus II f. 117",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0423)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0424": {
+      "page": "Tomus II f. 118",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0424)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0425": {
+      "page": "Tomus II f. 119",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0425)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0426": {
+      "page": "Tomus II f. 120",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0426)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0427": {
+      "page": "Tomus II f. 121",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0427)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0428": {
+      "page": "Tomus II f. 122",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0428)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0429": {
+      "page": "Tomus II f. 123",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0429)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0430": {
+      "page": "Tomus II f. 124",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0430)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0431": {
+      "page": "Tomus II f. 125",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0431)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0432": {
+      "page": "Tomus II f. 126",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0432)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0433": {
+      "page": "Tomus II f. 127",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0433)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0434": {
+      "page": "Tomus II f. 128",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0434)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0435": {
+      "page": "Tomus II f. 129",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0435)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0436": {
+      "page": "Tomus II f. 130",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0436)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0437": {
+      "page": "Tomus II f. 131",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0437)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0438": {
+      "page": "Tomus II f. 132",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0438)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0439": {
+      "page": "Tomus II f. 133",
+      "section": "Tomus II (Index Graecitatis)",
+      "title": "Index Graecitatis & Indices (Vol. III Tomus II, scan 0439)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0440": {
+      "page": "[Blank]",
+      "section": "Backmatter",
+      "title": "Blank Back Flyleaf",
+      "language": "la",
+      "kind": "blank",
+      "unit": ""
+    },
+    "0441": {
+      "page": "[Blank]",
+      "section": "Backmatter",
+      "title": "Blank Back Flyleaf",
+      "language": "la",
+      "kind": "blank",
+      "unit": ""
+    },
+    "0442": {
+      "page": "[Blank]",
+      "section": "Backmatter",
+      "title": "Blank Back Flyleaf",
+      "language": "la",
+      "kind": "blank",
+      "unit": ""
+    },
+    "0443": {
+      "page": "[Binding]",
+      "section": "Binding",
+      "title": "Back Endpaper / Cover (scan 0443)",
+      "language": "la",
+      "kind": "archive_boilerplate",
+      "unit": ""
+    },
+    "0444": {
+      "page": "[Binding]",
+      "section": "Binding",
+      "title": "Back Endpaper / Cover (scan 0444)",
+      "language": "la",
+      "kind": "archive_boilerplate",
+      "unit": ""
+    },
+    "0445": {
+      "page": "[Binding]",
+      "section": "Binding",
+      "title": "Back Endpaper / Cover (scan 0445)",
+      "language": "la",
+      "kind": "archive_boilerplate",
+      "unit": ""
+    }
+  }
+}

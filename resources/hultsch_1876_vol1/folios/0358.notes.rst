@@ -1,0 +1,9 @@
+Folio 0358 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0358
+:page: 325
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. I, p. 325) outside the curated Greek propositions of Book V.

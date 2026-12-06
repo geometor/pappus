@@ -1,7 +1,8 @@
 :layout: book
 :title: Book VII · Analytical Summary & Invariant Audit
 :order: 90
-:folio: 0278
+:folio: hultsch_1877_vol2:0179
+:folios: hultsch_1877_vol2:0179, synagoge:0269, synagoge:0278
 
 .. _synagoge-b7-summary:
 
@@ -9,9 +10,6 @@ Book VII · Summary & Exact Symbolic Audit
 =========================================
 
 .. rubric:: Epistemological Framework & Projective Geometry
-
-.. folio:: 0278
-   :page: 1266
 
 1. Analysis vs. Synthesis (*Hultsch II pp. 634–636*)
 ----------------------------------------------------

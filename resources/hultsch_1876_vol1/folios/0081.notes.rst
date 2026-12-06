@@ -1,0 +1,9 @@
+Folio 0081 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0081
+:page: 48
+:kind: bound_with
+
+Non-published witness leaf (unselected Greek leaf, Hultsch Vol. I, p. 48) outside the curated Greek propositions of Book III.

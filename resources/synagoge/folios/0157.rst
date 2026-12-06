@@ -1,0 +1,13 @@
+:folio: 0157
+:page: 1145
+:section: Supplementa I
+:language: el
+:kind: plate
+:status: ok
+:title: Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1145)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa I, p. 1145.
+
+.. picture:: 0157.g1.svg
+   :alt: Supplementa I (Anonymi de figuris isoperimetris, p. 1145) — Isosceles vs. scalene isoperimetric triangles.
+   :caption: Supplementa I (Anonymi de figuris isoperimetris, p. 1145) — Isosceles vs. scalene isoperimetric triangles.

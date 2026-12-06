@@ -1,0 +1,22 @@
+{
+  "folio": "0249",
+  "edition": "synagoge",
+  "page": "1237",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0249.g1.png",
+      "svg_file": "0249.g1.svg",
+      "bbox": [
+        600,
+        825,
+        565,
+        434
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Appendix IV (p. 1237) — Circular sector and tangent inequality diagram (Book V Prop. 3)."
+    }
+  ]
+}

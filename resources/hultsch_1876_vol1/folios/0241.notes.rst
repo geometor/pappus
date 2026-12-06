@@ -1,0 +1,12 @@
+Folio 0241 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0241
+:page: 208
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. I, p. 208) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_04/prop_14_18_arbelos, synagoge/book_04/prop_14_18_arbelos/prop_14_arbelos_theorem, synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. I (Berlin: Weidmann, 1876).

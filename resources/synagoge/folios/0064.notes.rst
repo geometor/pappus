@@ -1,0 +1,9 @@
+Folio 0064 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0064
+:page: 1055
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Book VIII, 1055): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

@@ -1,0 +1,12 @@
+Folio 0343 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0343
+:page: 310
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. I, p. 310) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_05/prop_01_isoperimetric_polygons, synagoge/book_05/prop_02_circle_exceeds_polygons
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. I (Berlin: Weidmann, 1876).

@@ -1,0 +1,12 @@
+Folio 0105 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0105
+:page: 1094
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. III, p. 1094) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_08/heni_diastemati
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878).

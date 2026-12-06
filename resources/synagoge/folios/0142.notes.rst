@@ -1,0 +1,9 @@
+Folio 0142 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0142
+:page: 1129
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Book VIII, 1129): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

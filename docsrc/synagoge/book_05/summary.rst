@@ -1,7 +1,8 @@
 :layout: book
 :title: Book V · Analytical Summary & Invariant Audit
 :order: 90
-:folio: 0250
+:folio: hultsch_1876_vol1:0337
+:folios: hultsch_1876_vol1:0337, synagoge:0246, synagoge:0250
 
 .. _synagoge-b5-summary:
 
@@ -9,9 +10,6 @@ Book V · Summary & Exact Symbolic Audit
 =======================================
 
 .. rubric:: Structural Decomposition & Symbolic Verification
-
-.. folio:: 0250
-   :page: 1238
 
 1. Planar Tessellation Constraints (*Ch. 2, Hultsch I p. 306*)
 --------------------------------------------------------------

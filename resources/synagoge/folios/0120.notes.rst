@@ -1,0 +1,9 @@
+Folio 0120 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0120
+:page: 1107
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Book VIII, 1107): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

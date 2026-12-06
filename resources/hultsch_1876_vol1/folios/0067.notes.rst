@@ -1,0 +1,9 @@
+Folio 0067 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0067
+:page: 34
+:kind: bound_with
+
+Non-published witness leaf (unselected Greek leaf, Hultsch Vol. I, p. 34) outside the curated Greek propositions of Book III.

@@ -1,0 +1,9 @@
+Folio 0085 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0085
+:page: 52
+:kind: bound_with
+
+Non-published witness leaf (unselected Greek leaf, Hultsch Vol. I, p. 52) outside the curated Greek propositions of Book III.

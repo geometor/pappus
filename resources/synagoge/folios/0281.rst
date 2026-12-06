@@ -1,0 +1,13 @@
+:folio: 0281
+:page: 1269
+:section: Supplementa IV (Appendix)
+:language: la
+:kind: plate
+:status: ok
+:title: Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1269)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa IV (Appendix), p. 1269.
+
+.. picture:: 0281.g1.svg
+   :alt: Appendix IV (p. 1269) — Harmonic division of four collinear points (Book VII Prop. 131).
+   :caption: Appendix IV (p. 1269) — Harmonic division of four collinear points (Book VII Prop. 131).

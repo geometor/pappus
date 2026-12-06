@@ -1,0 +1,12 @@
+:folio: 0008
+:page: [i]
+:language: la
+:kind: frontmatter
+:status: ok
+:title: Half-Title: Pappi Alexandrini Collectio, Volumen III
+
+PAPPI ALEXANDRINI
+
+**COLLECTIO.**
+
+VOLUMEN III.
