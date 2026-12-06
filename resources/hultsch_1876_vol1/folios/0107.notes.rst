@@ -1,0 +1,12 @@
+Folio 0107 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0107
+:page: 74
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. I, p. 74) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_03/prop_01_three_means
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. I (Berlin: Weidmann, 1876).

@@ -1,0 +1,9 @@
+Folio 0027 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0027
+:page: p. 20 (Praefatio)
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Praefatio, p. 20 (Praefatio)): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

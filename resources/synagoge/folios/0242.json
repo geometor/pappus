@@ -1,0 +1,22 @@
+{
+  "folio": "0242",
+  "edition": "synagoge",
+  "page": "1230",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0242.g1.png",
+      "svg_file": "0242.g1.svg",
+      "bbox": [
+        345,
+        821,
+        547,
+        465
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Appendix IV (p. 1230) — Book IV Prop. 34 angle trisection chord and conchoid auxiliary diagram."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Folio 0180 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0180
+:page: 635
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. II, p. 635) outside the curated Greek propositions of Book VII.

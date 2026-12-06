@@ -1,0 +1,13 @@
+:folio: 0074
+:page: 1065
+:section: Book VIII
+:language: la
+:kind: plate
+:status: ok
+:title: Synagoge Book VIII (Latin, Hultsch III, p. 1065)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Book VIII, p. 1065.
+
+.. picture:: 0074.g1.svg
+   :alt: Book VIII Prop. 10 — Hero's Baroulkos gear train with worm screw and crank handle (Hultsch III, p. 1065).
+   :caption: Book VIII Prop. 10 — Hero's Baroulkos gear train with worm screw and crank handle (Hultsch III, p. 1065).

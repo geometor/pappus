@@ -4,15 +4,13 @@
 :title: Three- and Multi-Line Locus · Summary
 :canonical_id: Syn. VII.36-39.summary
 :folio: hultsch_1877_vol2:0221
+:folios: hultsch_1877_vol2:0221, hultsch_1877_vol2:0223, hultsch_1877_vol2:0225
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Three- and Multi-Line Locus · Summary
 =====================================
 
 .. rubric:: Algebraic Degree & Compound Ratios
-
-.. folio:: hultsch_1877_vol2:0221
-   :page: 676
 
 * **3-Line Locus**: :math:`d_1 \cdot d_2 = k \cdot d_3^2` (conic section).
 * **4-Line Locus**: :math:`d_1 \cdot d_2 = k \cdot d_3 \cdot d_4` (conic section).

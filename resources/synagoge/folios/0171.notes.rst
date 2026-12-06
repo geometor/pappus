@@ -1,0 +1,9 @@
+Folio 0171 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0171
+:page: 1159
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Supplementa I, 1159): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

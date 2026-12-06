@@ -1,0 +1,58 @@
+Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary
+================================================================
+
+.. rubric:: The Alexandrian Analytical Method
+
+1. The Two Movements of Mathematical Reasoning
+----------------------------------------------
+
+* **Analysis** (*ἀνάλυσις*): Heuristic backward resolution from target to known truths (divided into *theoretical* and *problematic* branches).
+* **Synthesis** (*σύνθεσις*): Forward deductive demonstration from principles back to the target construction.
+
+2. Structure of the 33-Book Analytical Canon
+--------------------------------------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 15 35 25 25
+
+   * - Author
+     - Treatise
+     - Books
+     - Locus Genus
+   * - :person:`Euclid <euclid>`
+     - *Data*
+     - 1 book
+     - Plane
+   * - :person:`Apollonius <apollonius>`
+     - *Cutting Off of a Ratio* & *Area*
+     - 4 books
+     - Plane / Determinate
+   * - Apollonius
+     - *Determinate Section* & *Tangencies*
+     - 4 books
+     - Plane
+   * - Euclid
+     - *Porisms*
+     - 3 books
+     - Projective / Invariance
+   * - Apollonius
+     - *Inclinations (Neuseis)* & *Plane Loci*
+     - 4 books
+     - Plane / Solid
+   * - Apollonius
+     - *Conics*
+     - 8 books
+     - Solid
+   * - :person:`Aristaeus <aristaeus>`
+     - *Solid Loci*
+     - 5 books
+     - Solid (Conics)
+   * - Euclid
+     - *Surface Loci*
+     - 2 books
+     - Linear (Surfaces)
+   * - :person:`Eratosthenes <eratosthenes>`
+     - *On Means*
+     - 2 books
+     - Solid / Mesolabe

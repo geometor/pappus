@@ -4,15 +4,13 @@
 :title: Proposition 139 · Intersecting Carriers Summary
 :canonical_id: Syn. VII.139.summary
 :folio: hultsch_1877_vol2:0432
+:folios: hultsch_1877_vol2:0432, synagoge:0415
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Proposition 139 · Intersecting Carriers Summary
 ===============================================
 
 .. rubric:: Exact Symbolic Audit & ``geometor.pappus`` Verification
-
-.. folio:: hultsch_1877_vol2:0432
-   :page: 886
 
 .. picture:: /_static/constructions/pappus_hexagon.svg
    :alt: Synagoge Book VII Proposition 139 — Pappus's General Intersecting-Carrier Hexagon Theorem

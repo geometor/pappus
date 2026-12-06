@@ -3,16 +3,14 @@
 :type: book
 :title: Proposition 23 · Seven Hexagons Symbolic Summary
 :canonical_id: Syn. VIII.23.summary
-:folio: 0107
+:folio: synagoge:0107
+:folios: synagoge:0107, synagoge:0109, synagoge:0113, synagoge:0115, synagoge:0108
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Proposition 23 · Seven Hexagons Symbolic Summary
 ================================================
 
 .. rubric:: Exact Symbolic Audit over :math:`\mathbb{Q}(\sqrt{3}, \sqrt{7})`
-
-.. folio:: 0107
-   :page: 1096
 
 In :func:`geometor.pappus.construct_honeycomb_isoperimetry` with hexagon side :math:`s_6 = 2`:
 

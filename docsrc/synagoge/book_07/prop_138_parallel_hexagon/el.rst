@@ -4,15 +4,13 @@
 :title: Πρότασις ρλη΄ · Παράλληλοι εὐθεῖαι
 :canonical_id: Syn. VII.138.el
 :folio: hultsch_1877_vol2:0430
+:folios: hultsch_1877_vol2:0430, synagoge:0276
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Πρότασις ρλη΄ · Παράλληλοι εὐθεῖαι
-===================================
+==================================
 
 .. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. σϛ΄, Πρότασις ρλη΄ (:cite:`Hultsch II, p. 884 <hultsch-1877>`)
-
-.. folio:: hultsch_1877_vol2:0430
-   :page: 884
 
 .. picture:: /_static/constructions/pappus_parallel_steiner.svg
    :alt: Πάππου Συναγωγῆς Ζ΄ ρλη΄ — Παράλληλοι εὐθεῖαι καὶ σημεῖον Στάινερ S+

@@ -1,7 +1,8 @@
 :layout: book
 :title: Book VII · Philological & Mathematical Notes
 :order: 91
-:folio: 0278
+:folio: hultsch_1877_vol2:0179
+:folios: hultsch_1877_vol2:0179, synagoge:0269, synagoge:0278
 
 .. _synagoge-b7-notes:
 
@@ -9,9 +10,6 @@ Book VII · Philological & Mathematical Notes
 ============================================
 
 .. rubric:: Textual History & Projective Axiomatics
-
-.. folio:: 0278
-   :page: 1266
 
 1. Euclid's Lost *Porisms*
 --------------------------

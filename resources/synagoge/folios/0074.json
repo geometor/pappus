@@ -1,0 +1,22 @@
+{
+  "folio": "0074",
+  "edition": "synagoge",
+  "page": "1065",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0074.g1.png",
+      "svg_file": "0074.g1.svg",
+      "bbox": [
+        309,
+        876,
+        1111,
+        383
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Book VIII Prop. 10 — Hero's Baroulkos gear train with worm screw and crank handle (Hultsch III, p. 1065)."
+    }
+  ]
+}

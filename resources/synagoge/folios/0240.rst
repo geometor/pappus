@@ -1,0 +1,13 @@
+:folio: 0240
+:page: 1228
+:section: Supplementa IV (Appendix)
+:language: la
+:kind: plate
+:status: ok
+:title: Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1228)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa IV (Appendix), p. 1228.
+
+.. picture:: 0240.g1.svg
+   :alt: Appendix IV (p. 1228) — Adjacent arbelos circles altitude ratio lemma (Book IV Prop. 17).
+   :caption: Appendix IV (p. 1228) — Adjacent arbelos circles altitude ratio lemma (Book IV Prop. 17).

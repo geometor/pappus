@@ -1,0 +1,12 @@
+Folio 0048 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0048
+:page: 1039
+:kind: plate
+
+Archival diagram witness folio (Synagoge Book VIII (Latin, Hultsch III, p. 1039), Hultsch Vol. III, 1039).
+
+- Calibrated diagrams: 0048.g1.svg
+- Raster crop `.g*.png` retained in `resources/synagoge/folios/` for archival audit; calibrated `.g*.svg` published in `docsrc/synagoge/`.

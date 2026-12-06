@@ -1,0 +1,12 @@
+Folio 0250 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0250
+:page: 1238
+:kind: plate
+
+Archival diagram witness folio (Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1238), Hultsch Vol. III, 1238).
+
+- Calibrated diagrams: 0250.g1.svg
+- Raster crop `.g*.png` retained in `resources/synagoge/folios/` for archival audit; calibrated `.g*.svg` published in `docsrc/synagoge/`.

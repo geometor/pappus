@@ -1,0 +1,9 @@
+Folio 0002 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0002
+:page: [Cover]
+:kind: archive_boilerplate
+
+Archive digitization notice, library stamp, or physical binding cover scan (0002).

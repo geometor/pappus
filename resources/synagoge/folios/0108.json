@@ -1,0 +1,22 @@
+{
+  "folio": "0108",
+  "edition": "synagoge",
+  "page": "1097",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0108.g1.png",
+      "svg_file": "0108.g1.svg",
+      "bbox": [
+        473,
+        1259,
+        838,
+        821
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Book VIII Prop. 23 — Seven congruent regular hexagons inscribed in a circle (Hultsch III, p. 1097)."
+    }
+  ]
+}

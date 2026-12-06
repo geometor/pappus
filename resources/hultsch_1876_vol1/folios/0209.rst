@@ -1,0 +1,21 @@
+:folio: 0209
+:page: 176
+:book: Book IV
+:unit: synagoge/book_04/prop_01_area_theorem
+:language: el
+:kind: body
+:status: ok
+:title: Synagoge Book IV — Greek Folio 0209 (Hultsch p. 176)
+
+.. note::
+
+   In Hultsch's Greek lettering the apex angle is at :math:`B` with base :math:`A\Gamma` and meeting apex :math:`\Theta`; in the interactive diagram above, the vertex is labeled :g:`A <g1:A>` on base :math:`BC` with meeting apex :g:`H <g1:H>`.
+
+**1. α΄.** Ἐὰν ᾖ τρίγωνον τὸ ΑΒΓ (:g:`ABC <g1:< A B C >>`), καὶ ἀπὸ τῶν ΑΒ ΒΓ ἀναγραφῇ τυχόντα παραλληλόγραμμα τὰ ΑΒΔΕ (:g:`ABDE <g1:< A B D E >>`) ΒΓΖΗ (:g:`ACFG <g1:< A C F G >>`),
+καὶ αἱ ΔΕ (:g:`DE <g1:[ D E ]>`) ΖΗ (:g:`FG <g1:[ F G ]>`) ἐκβληθῶσιν ἐπὶ τὸ Θ (:g:`H <g1:H>`), καὶ ἐπιζευχθῇ ἡ ΘΒ (:g:`HA <g1:[ H A ]>`), γίνεται τὰ ΑΒΔΕ ΒΓΖΗ παραλληλόγραμμα ἴσα
+τῷ ὑπὸ τῶν ΑΓ ΘΒ περιεχομένῳ παραλληλογράμμῳ (:g:`BCML <g1:< B C M L >>`) ἐν γωνίᾳ ἥ ἐστιν ἴση συναμφοτέρῳ τῇ ὑπὸ ΒΑΓ ΔΘΒ.
+
+Ἐκβεβλήσθω γὰρ ἡ ΘΒ (:g:`HA <g1:[ H A ]>`) ἐπὶ τὸ Κ (:g:`J <g1:J>`),
+καὶ διὰ τῶν Α Γ τῇ ΘΚ παράλληλοι ἤχθωσαν αἱ ΑΛ (:g:`BL <g1:[ B L ]>`) ΓΜ (:g:`CM <g1:[ C M ]>`), καὶ ἐπεζεύχθω ἡ ΛΜ. ἐπεὶ παραλληλόγραμμόν ἐστιν τὸ ΑΛΘΒ, αἱ ΑΛ ΘΒ
+ἴσαι τέ εἰσιν καὶ παράλληλοι. ὁμοίως καὶ αἱ ΜΓ ΘΒ ἴσαι τέ εἰσιν καὶ παράλληλοι, ὥστε καὶ αἱ ΛΑ ΜΓ ἴσαι τέ εἰσιν καὶ παράλληλοι (:just:`I.30`).
+καὶ αἱ ΛΜ ΑΓ ἄρα ἴσαι τε καὶ παράλληλοί εἰσιν (:just:`I.33`)· παραλληλόγραμμον ἄρα ἐστὶν τὸ ΑΛΜΓ (:g:`BCML <g1:< B C M L >>`) ἐν γωνίᾳ τῇ ὑπὸ ΛΑΓ, τουτέστιν συναμφοτέρῳ

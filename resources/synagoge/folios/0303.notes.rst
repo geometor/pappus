@@ -1,0 +1,9 @@
+Folio 0303 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0303
+:page: Tomus II Praefatio (1)
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Tomus II, Tomus II Praefatio (1)): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

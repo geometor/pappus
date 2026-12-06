@@ -1,0 +1,9 @@
+Folio 0269 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0269
+:page: 1257
+:kind: frontmatter
+
+Frontmatter / Appendix opener witness leaf (Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1257), Hultsch Vol. III, 1257).

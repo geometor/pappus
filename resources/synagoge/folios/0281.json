@@ -1,0 +1,22 @@
+{
+  "folio": "0281",
+  "edition": "synagoge",
+  "page": "1269",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0281.g1.png",
+      "svg_file": "0281.g1.svg",
+      "bbox": [
+        555,
+        1280,
+        683,
+        212
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Appendix IV (p. 1269) — Harmonic division of four collinear points (Book VII Prop. 131)."
+    }
+  ]
+}

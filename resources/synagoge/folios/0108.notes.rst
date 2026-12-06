@@ -1,0 +1,12 @@
+Folio 0108 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0108
+:page: 1097
+:kind: plate
+
+Archival diagram witness folio (Synagoge Book VIII (Latin, Hultsch III, p. 1097), Hultsch Vol. III, 1097).
+
+- Calibrated diagrams: 0108.g1.svg
+- Raster crop `.g*.png` retained in `resources/synagoge/folios/` for archival audit; calibrated `.g*.svg` published in `docsrc/synagoge/`.

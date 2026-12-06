@@ -1,0 +1,17 @@
+:folio: 0415
+:page: Index p. 141
+:section: Tomus II (Index Graecitatis)
+:language: la
+:kind: plate
+:status: ok
+:title: Index Graecitatis p. 141 (Hyption & Paryption Figures)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Tomus II (Index Graecitatis), p. Index p. 141.
+
+.. picture:: 0415.g1.svg
+   :alt: Vol. III Tomus II Index Graecitatis (p. 141) — Complete quadrilateral hyption configuration.
+   :caption: Vol. III Tomus II Index Graecitatis (p. 141) — Complete quadrilateral hyption configuration.
+
+.. picture:: 0415.g2.svg
+   :alt: Vol. III Tomus II Index Graecitatis (p. 141) — Complete quadrilateral paryption configurations.
+   :caption: Vol. III Tomus II Index Graecitatis (p. 141) — Complete quadrilateral paryption configurations.

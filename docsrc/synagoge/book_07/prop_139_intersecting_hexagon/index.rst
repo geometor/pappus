@@ -4,6 +4,7 @@
 :title: Proposition 139: Pappus's General Hexagon Collinearity Theorem
 :canonical_id: Syn. VII.139
 :folio: hultsch_1877_vol2:0432
+:folios: hultsch_1877_vol2:0432, synagoge:0415
 :excerpt: Lemma XIII to Euclid's Porisms: the celebrated general Pappus Hexagon Theorem on two intersecting carrier lines, generating the 6-line S_3 Steiner configuration.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -13,9 +14,6 @@ Proposition 139: Pappus's General Hexagon Collinearity Theorem
 ==============================================================
 
 .. rubric:: *Synagoge* Book VII, Proposition 139 / Ch. 207 (:cite:`Hultsch II, p. 886 <hultsch-1877>`, Lemma XIII to Euclid's *Porisms*) · Original English Translation
-
-.. folio:: hultsch_1877_vol2:0432
-   :page: 886
 
 .. picture:: /_static/constructions/pappus_hexagon.svg
    :alt: Synagoge Book VII Proposition 139 — Pappus's General Intersecting-Carrier Hexagon Theorem
@@ -33,17 +31,9 @@ as the rectangle :math:`N\Gamma, Z\Delta` is to :math:`N\Delta, Z\Gamma`, so is 
 Archival Complete Quadrilateral Plates (*Hultsch Vol. III, Index Graecitatis, p. 141 / folio 0415*)
 ---------------------------------------------------------------------------------------------------
 
-.. picture:: 0415.g1.png
-   :alt: Archival woodcut plate 0415.g1 — Complete quadrilateral hyption configuration (Hultsch III, Index)
-   :caption: Original Hultsch bitmap (folio 0415): Book VII Porism complete quadrilateral configuration (ὕπτιον / hyption).
-
 .. picture:: 0415.g1.svg
    :alt: Calibrated interactive vector plate 0415.g1 — Complete quadrilateral hyption
    :caption: Calibrated .euclid-graphic vectorization of plate 0415.g1.
-
-.. picture:: 0415.g2.png
-   :alt: Archival woodcut plate 0415.g2 — Complete quadrilateral paryption configurations (Hultsch III, Index)
-   :caption: Original Hultsch bitmap (folio 0415): Book VII Porism dual quadrilateral configurations (παρύπτιον / paryption).
 
 .. picture:: 0415.g2.svg
    :alt: Calibrated interactive vector plate 0415.g2 — Complete quadrilateral paryption

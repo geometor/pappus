@@ -1,0 +1,9 @@
+Folio 0358 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0358
+:page: Tomus II f. 52
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Tomus II (Index Graecitatis), Tomus II f. 52): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

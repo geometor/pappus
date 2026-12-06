@@ -4,6 +4,7 @@
 :title: Propositions 8–10: Equilateral & Equiangular Polygon Extremum
 :canonical_id: Syn. V.10
 :folio: hultsch_1876_vol1:0361
+:folios: hultsch_1876_vol1:0361, hultsch_1876_vol1:0363, hultsch_1876_vol1:0365, hultsch_1876_vol1:0367, synagoge:0250
 :excerpt: Completion of the planar isoperimetric chain proving that among polygons of equal perimeter and equal number of sides, the greatest must be both equilateral and equiangular, and hence exceeded by the circle.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -11,9 +12,6 @@ Propositions 8–10: Equilateral & Equiangular Polygon Extremum
 =============================================================
 
 .. rubric:: *Synagoge* Book V, Chs. 15–19 (:cite:`Hultsch I, pp. 328–334 <hultsch-1876>`) · Original English Translation
-
-.. folio:: hultsch_1876_vol1:0361
-   :page: 328
 
 .. enunciation::
 
@@ -27,9 +25,6 @@ Propositions 8–10: Equilateral & Equiangular Polygon Extremum
    Let triangle :math:`A\Xi B` be constructed out of :math:`AB`, :math:`H\Lambda`, and :math:`\Lambda K` (for it is manifest that its sides fall outside :math:`AEB` because :math:`H\Lambda K` are greater than :math:`AEB`; for :math:`AEB` is half of :math:`H\Theta`, since :math:`AEB` equals :math:`\Gamma Z\Delta`,
    and the four straight lines together equal :math:`H\Theta`, while :math:`HK` is greater than half of :math:`H\Theta`), and out of :math:`\Gamma\Delta` and :math:`KM\Theta` let :math:`\Gamma N\Delta` be constructed (for likewise
 
-.. folio:: hultsch_1876_vol1:0363
-   :page: 330
-
 .. step::
 
    they fall inside).
@@ -42,9 +37,6 @@ Propositions 8–10: Equilateral & Equiangular Polygon Extremum
    (since it is also greater than :math:`\angle \Gamma Z\Delta`). Let :math:`\angle \Pi PT` be placed equal to :math:`E`, and :math:`PT` to :math:`P\Sigma`, and let :math:`\Pi T` be joined; therefore triangle :math:`\Pi PT` is equal and similar to triangle :math:`AEB`. Let :math:`\Pi\Sigma\Upsilon` be produced, let :math:`\Pi\Upsilon` equal :math:`AB`, and let :math:`P\Upsilon` be joined;
    therefore :math:`P\Upsilon` is greater than :math:`P\Sigma` and :math:`PT` (for each of :math:`\Pi P` and :math:`PT` equals :math:`P\Sigma`). Triangle :math:`\Pi PT`, then, is equal and similar to :math:`AEB`, and to :math:`\Pi P\Sigma` triangle :math:`\Pi PT` is either equal, if :math:`T\Sigma` be parallel to :math:`P\Pi` and alternate angles :math:`\angle P\Pi T` and :math:`\angle \Pi T\Sigma` be equal
    (for the triangles are upon the same base
-
-.. folio:: hultsch_1876_vol1:0365
-   :page: 332
 
 .. step::
 
@@ -66,9 +58,6 @@ Propositions 8–10: Equilateral & Equiangular Polygon Extremum
    so that :math:`AZ` and :math:`Z\Gamma` together equal :math:`AB` and :math:`B\Gamma` together by the fourth theorem. Since it was shown three propositions back that among isoperimetric triangles upon the same base the isosceles is greatest, triangle :math:`AZ\Gamma` is greater than :math:`AB\Gamma`. Adding quadrilateral :math:`A\Gamma\Delta E` in common,
    there will be a region :math:`Z\Gamma\Delta EA`, isoperimetric with the greatest :math:`AB\Gamma\Delta E` and having the same number of sides, yet greater than it, which is impossible; therefore :math:`AB\Gamma\Delta E` is equilateral. And it is manifest that the more equilateral is always
 
-.. folio:: hultsch_1876_vol1:0367
-   :page: 334
-
 .. step::
 
    greater; for the more isosceles is also always greater, as was proved three propositions back.
@@ -85,10 +74,6 @@ Propositions 8–10: Equilateral & Equiangular Polygon Extremum
    therefore among :term:`isoperimetric <isoperimetros>` rectilinear figures having equal numbers of sides, the greatest is both equilateral and equiangular.
 
    And it is clear that greatest of all isoperimetric figures is the circle, since it was shown greater than the regular isoperimetric figure, which is both equilateral and equiangular.
-
-.. picture:: 0250.g1.png
-   :alt: Archival woodcut plate 0250.g1 — Equiangular pentagon extremum diagram (Hultsch III, p. 1238)
-   :caption: Original Hultsch bitmap (folio 0250, p. 1238): equilateral vs equiangular pentagon αβγδε comparison of Book V Prop. 10.
 
 .. picture:: 0250.g1.svg
    :alt: Calibrated interactive vector plate 0250.g1 — Equiangular pentagon extremum

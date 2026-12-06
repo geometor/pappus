@@ -1,0 +1,22 @@
+{
+  "folio": "0250",
+  "edition": "synagoge",
+  "page": "1238",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0250.g1.png",
+      "svg_file": "0250.g1.svg",
+      "bbox": [
+        400,
+        629,
+        492,
+        493
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Appendix IV (p. 1238) — Equiangular polygon extremum diagram (Book V Prop. 10)."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Folio 0355 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0355
+:page: 322
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. I, p. 322) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_05/prop_04_isosceles_extremum, synagoge/book_05/prop_06_equilateral_extremum
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. I (Berlin: Weidmann, 1876).

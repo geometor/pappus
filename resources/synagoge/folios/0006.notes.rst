@@ -1,0 +1,9 @@
+Folio 0006 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0006
+:page: [Blank]
+:kind: blank
+
+Blank flyleaf or verso scan (0006) in Hultsch Vol. III (1878).

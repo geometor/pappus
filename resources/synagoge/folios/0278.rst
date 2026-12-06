@@ -1,0 +1,13 @@
+:folio: 0278
+:page: 1266
+:section: Supplementa IV (Appendix)
+:language: la
+:kind: plate
+:status: ok
+:title: Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1266)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa IV (Appendix), p. 1266.
+
+.. picture:: 0278.g1.svg
+   :alt: Appendix IV (p. 1266) — Dual transversal cross-ratio pencil invariant diagram (Lemma XVIII).
+   :caption: Appendix IV (p. 1266) — Dual transversal cross-ratio pencil invariant diagram (Lemma XVIII).

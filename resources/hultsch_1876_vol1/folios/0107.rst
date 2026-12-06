@@ -1,0 +1,11 @@
+:folio: 0107
+:page: 74
+:book: Book III
+:unit: synagoge/book_03/prop_01_three_means
+:language: el
+:kind: body
+:status: ok
+:title: Synagoge Book III — Greek Folio 0107 (Hultsch p. 74)
+
+ἡ ΔΓ, καὶ γίνεται τῶν ΑΒ ΒΖ τρίτη ἀνάλογον ἡ ΒΓ.
+δείκνυται γὰρ ὁμοίως [κατὰ τὰ αὐτὰ] τοῖς προειρημένοις ἐπὶ τῆς μέσης.

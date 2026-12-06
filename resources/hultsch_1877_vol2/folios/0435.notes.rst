@@ -1,0 +1,9 @@
+Folio 0435 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0435
+:page: 889
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. II, p. 889) outside the curated Greek propositions of Book VII.

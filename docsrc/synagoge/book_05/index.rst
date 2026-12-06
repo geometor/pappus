@@ -1,13 +1,15 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 5
-:type: book
 :nav_title: Book V
 :breadcrumb_title: Book V · Bees & Isoperimetry
-:layout: book
+:title: Book V · On the Geometric Forethought of Bees & Isoperimetry
 :book_subtitle: Pappus of Alexandria · Synagoge V (ed. Hultsch I, pp. 304–336; App. IV, pp. 1234–1240)
 :author: Pappus of Alexandria
 :year: c. 340 CE
-:folio: 0246
+:folios: hultsch_1876_vol1:0337, synagoge:0246
+:folio: hultsch_1876_vol1:0337
 :excerpt: The philosophical preface on the honeycomb geometry of bees, regular planar tessellations, and the atomic propositions of the planar isoperimetric theorem.
 
 .. _synagoge-b5-en:
@@ -16,13 +18,6 @@ Book V · On the Geometric Forethought of Bees & Isoperimetry
 ============================================================
 
 .. rubric:: *Μαθηματικὴ Συναγωγή* Ε΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, pp. 304–336)
-
-.. folio:: 0246
-   :page: 1234
-
-.. note::
-
-   **Edition Track (English)**: Complete critical English edition of Book V's planar isoperimetric cycle: the Preface on the Sagacity of Bees and the atomic Propositions establishing :math:`A_{\text{polygon}} < A_{\text{regular}} < A_{\text{more-sided}} < A_{\text{circle}}`. Switch tracks above for **Greek (Hultsch 1876)**, **Summary**, or **Notes**.
 
 .. container:: title-page
 
@@ -39,6 +34,10 @@ Book V · On the Geometric Forethought of Bees & Isoperimetry
    “The bees, possessing no instruction from geometry, fashion the honeycombs in which they store the celestial dew according to a marvelous geometric forethought.”
 
    — :person:`Pappus of Alexandria <pappus>`, *Synagoge* Book V, Chapter 1
+
+.. note::
+
+   **Edition Track (English)**: Complete critical English edition of Book V's planar isoperimetric cycle: the Preface on the Sagacity of Bees and the atomic Propositions establishing :math:`A_{\text{polygon}} < A_{\text{regular}} < A_{\text{more-sided}} < A_{\text{circle}}`. Switch tracks above for **Greek (Hultsch 1876)**, **Summary**, or **Notes**.
 
 ----
 

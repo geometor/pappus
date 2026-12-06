@@ -1,0 +1,9 @@
+Folio 0214 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0214
+:page: 1202
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Supplementa III, 1202): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

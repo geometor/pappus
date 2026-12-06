@@ -4,6 +4,7 @@
 :title: Proposition 4: Isosceles Triangle Area Extremum
 :canonical_id: Syn. V.4
 :folio: hultsch_1876_vol1:0351
+:folios: hultsch_1876_vol1:0351, hultsch_1876_vol1:0353, hultsch_1876_vol1:0355, synagoge:0157
 :excerpt: Proof that among triangles upon the same base having equal sum of the other two sides, the isosceles triangle is greatest, and the more isosceles is always greater.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@ Proposition 4: Isosceles Triangle Area Extremum
 
 .. rubric:: *Synagoge* Book V, Ch. 11 / Prop. 5 (:cite:`Hultsch I, pp. 318–322 <hultsch-1876>`) · Original English Translation
 
-.. folio:: hultsch_1876_vol1:0351
-   :page: 318
-
 .. enunciation::
 
    **11. 5.** Among :term:`isoperimetric <isoperimetros>` triangles having the same base, the isosceles triangle is greatest, and the more isosceles is always greater.
@@ -22,9 +20,6 @@ Proposition 4: Isosceles Triangle Area Extremum
 .. step::
 
    For upon base :math:`B\Gamma` let there be isoperimetric triangles, :math:`AB\Gamma` being isosceles, and :math:`B\Delta\Gamma` more isosceles than :math:`BE\Gamma` (for it is possible to construct this by what was just proved above); I say that :math:`AB\Gamma` is greatest, and :math:`B\Delta\Gamma` is greater than :math:`BE\Gamma`.
-
-.. folio:: hultsch_1876_vol1:0353
-   :page: 320
 
 .. step::
 
@@ -41,17 +36,10 @@ Proposition 4: Isosceles Triangle Area Extremum
    and base :math:`KE` is greater than base :math:`E\Gamma`; therefore :math:`\angle K\Delta E` is greater than :math:`\angle \Gamma\Delta E`; therefore :math:`\angle K\Delta\Gamma` is more than double :math:`\angle \Gamma\Delta E`. And the same angle :math:`\angle K\Delta\Gamma` is less than double :math:`\angle \Delta\Gamma B` (for :math:`\angle \Delta\Gamma B` is greater than :math:`\angle \Delta B\Gamma`;
    for :math:`\angle AB\Gamma` and :math:`\angle A\Gamma B` are equal); therefore :math:`\angle \Delta\Gamma B` is greater than :math:`\angle \Gamma\Delta E`. Let :math:`\angle \Gamma\Delta\Lambda` be constructed on :math:`\Delta\Gamma` at :math:`\Delta` equal to :math:`\angle \Delta\Gamma B`;
 
-.. folio:: hultsch_1876_vol1:0355
-   :page: 322
-
 .. step::
 
    for it is manifest that :math:`\Delta\Lambda` will fall between :math:`\Delta E` and :math:`\Delta K`,
    being parallel to :math:`B\Gamma` because the alternate angles are equal (:just:`I.27`). When :math:`\Gamma E` is produced to meet parallel :math:`\Delta\Lambda` at :math:`\Lambda` and :math:`B\Lambda` is joined, triangle :math:`B\Gamma\Delta` will equal :math:`B\Lambda\Gamma` [upon the same base :math:`\Gamma B` and in the parallels :math:`B\Gamma` and :math:`\Delta\Lambda`], so that triangle :math:`AB\Gamma` is greater than :math:`BE\Gamma`, while :math:`B\Delta\Gamma` is less than :math:`AB\Gamma`.
-
-.. picture:: 0157.g1.png
-   :alt: Archival woodcut plate 0157.g1 — Isosceles vs scalene triangle of equal perimeter on base AG (Hultsch III, p. 1145 / Anonymi)
-   :caption: Original Hultsch bitmap (folio 0157, p. 1145): comparison of isosceles ΔAZG and scalene ΔABG on common base AG.
 
 .. picture:: 0157.g1.svg
    :alt: Calibrated interactive vector plate 0157.g1 — Isosceles triangle extremum

@@ -1,0 +1,9 @@
+Folio 0437 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0437
+:page: 891
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. II, p. 891) outside the curated Greek propositions of Book VII.

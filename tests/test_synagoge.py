@@ -349,7 +349,8 @@ def test_synagoge_codex_rst_and_euclid_concordance_integrity() -> None:
             assert synth_path.is_file(), f"Missing book {synth} in {book_name}"
             synth_text = synth_path.read_text(encoding="utf-8")
             assert ":folio:" in synth_text, f"Missing :folio: badge in {synth_path}"
-            assert ".. folio::" in synth_text, f"Missing .. folio:: directive in {synth_path}"
+            assert ":folios:" in synth_text, f"Missing :folios: frontmatter in {synth_path}"
+            assert ".. folio::" not in synth_text, f"Forbidden inline .. folio:: in {synth_path}"
         for unit in units:
             unit_dir = book_dir / unit
             for track in ("index", "el", "summary", "notes"):
@@ -357,14 +358,19 @@ def test_synagoge_codex_rst_and_euclid_concordance_integrity() -> None:
                 assert track_path.is_file(), f"Missing codex track {track_path}"
                 track_text = track_path.read_text(encoding="utf-8")
                 assert ":folio:" in track_text, f"Missing :folio: badge in {track_path}"
-                assert ".. folio::" in track_text, f"Missing .. folio:: directive in {track_path}"
+                assert ":folios:" in track_text, f"Missing :folios: frontmatter in {track_path}"
+                assert ".. folio::" not in track_text, f"Forbidden inline .. folio:: in {track_path}"
                 leaf_count += 1
     assert leaf_count == 140
 
-    # Verify deployed archival bitmaps and calibrated 5-layer .euclid-graphic SVGs
+    # Verify archival bitmaps live in resources/synagoge/folios/ and calibrated SVGs in docsrc/synagoge/
+    res_folios = repo_root / "resources" / "synagoge" / "folios"
+    assert len(list(res_folios.glob("*.g*.png"))) == 27
+    assert len(list(res_folios.glob("*.g*.svg"))) == 27
+
     png_plates = list(synagoge_dir.rglob("*.g*.png"))
     svg_plates = list(synagoge_dir.rglob("*.g*.svg"))
-    assert len(png_plates) == 27
+    assert len(png_plates) == 0
     assert len(svg_plates) == 27
     for svg_path in svg_plates:
         svg_text = svg_path.read_text(encoding="utf-8")
@@ -393,11 +399,21 @@ def test_synagoge_codex_rst_and_euclid_concordance_integrity() -> None:
 
     # Collect defined anchors across apparatus pages
     defined_anchors: set[str] = set()
-    for app_name in ("bibliography.rst", "people/index.rst", "glossary.rst"):
+    for app_name in ("people/index.rst", "glossary.rst"):
         app_text = (synagoge_dir / app_name).read_text(encoding="utf-8")
         defined_anchors.update(re.findall(r"^\.\. _([a-z0-9-]+):", app_text, flags=re.MULTILINE))
     for person_file in sorted((synagoge_dir / "people").glob("*.rst")):
         defined_anchors.update(re.findall(r"^\.\. _([a-z0-9-]+):", person_file.read_text(encoding="utf-8"), flags=re.MULTILINE))
+    for app_dir in (
+        repo_root / "docsrc" / "bibliography",
+        repo_root / "docsrc" / "sources",
+        repo_root / "docsrc" / "concordance",
+    ):
+        if app_dir.is_dir():
+            for app_file in sorted(app_dir.rglob("*.rst")):
+                defined_anchors.update(
+                    re.findall(r"^\.\. _([a-z0-9-]+):", app_file.read_text(encoding="utf-8"), flags=re.MULTILINE)
+                )
 
     role_pattern = re.compile(r":(cite|person|term):`([^`]+)`")
     for rst_path in synagoge_dir.rglob("*.rst"):

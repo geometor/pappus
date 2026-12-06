@@ -1,0 +1,9 @@
+Folio 0440 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0440
+:page: [Blank]
+:kind: blank
+
+Blank flyleaf or verso scan (0440) in Hultsch Vol. III (1878).

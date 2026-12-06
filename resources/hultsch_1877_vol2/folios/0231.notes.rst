@@ -1,0 +1,9 @@
+Folio 0231 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0231
+:page: 686
+:kind: bound_with
+
+Non-published witness leaf (unselected Greek leaf, Hultsch Vol. II, p. 686) outside the curated Greek propositions of Book VII.

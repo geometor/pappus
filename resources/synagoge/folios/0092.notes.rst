@@ -1,0 +1,9 @@
+Folio 0092 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0092
+:page: 1083
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Book VIII, 1083): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

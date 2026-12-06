@@ -1,0 +1,9 @@
+Folio 0119 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0119
+:page: 86
+:kind: bound_with
+
+Non-published witness leaf (unselected Greek leaf, Hultsch Vol. I, p. 86) outside the curated Greek propositions of Book III.

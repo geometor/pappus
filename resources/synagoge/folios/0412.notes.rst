@@ -1,0 +1,9 @@
+Folio 0412 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0412
+:page: Tomus II f. 106
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Tomus II (Index Graecitatis), Tomus II f. 106): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

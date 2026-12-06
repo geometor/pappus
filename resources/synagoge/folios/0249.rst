@@ -1,0 +1,13 @@
+:folio: 0249
+:page: 1237
+:section: Supplementa IV (Appendix)
+:language: la
+:kind: plate
+:status: ok
+:title: Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1237)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa IV (Appendix), p. 1237.
+
+.. picture:: 0249.g1.svg
+   :alt: Appendix IV (p. 1237) — Circular sector and tangent inequality diagram (Book V Prop. 3).
+   :caption: Appendix IV (p. 1237) — Circular sector and tangent inequality diagram (Book V Prop. 3).

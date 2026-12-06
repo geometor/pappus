@@ -1,0 +1,9 @@
+Folio 0117 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0117
+:page: 1104
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Book VIII, 1104): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

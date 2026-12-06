@@ -1,0 +1,700 @@
+{
+  "edition": "hultsch_1877_vol2",
+  "book_docsrc": "synagoge",
+  "title": "Pappi Alexandrini Collectionis quae supersunt — Vol. II (Books VI–VII, ed. F. Hultsch, 1877)",
+  "books": {
+    "book_07": {
+      "summary_title": "Book VII · Analytical Summary & Invariant Audit",
+      "summary_order": "90",
+      "summary_anchors": [
+        "synagoge-b7-summary"
+      ],
+      "notes_title": "Book VII · Philological & Mathematical Notes",
+      "notes_order": "91",
+      "notes_anchors": [
+        "synagoge-b7-notes"
+      ],
+      "folios": "hultsch_1877_vol2:0179, synagoge:0269, synagoge:0278",
+      "svgs": []
+    }
+  },
+  "collections": [
+    {
+      "path": "book_07",
+      "meta": {
+        "navigation": "header",
+        "order": "7",
+        "type": "book",
+        "nav_title": "Book VII",
+        "breadcrumb_title": "Book VII · Treasury of Analysis",
+        "layout": "book",
+        "book_subtitle": "Pappus of Alexandria · Synagoge VII (ed. Hultsch II, pp. 634–894; App. IV, pp. 1257–1276)",
+        "author": "Pappus of Alexandria",
+        "year": "c. 340 CE",
+        "folio": "hultsch_1877_vol2:0179",
+        "folios": "hultsch_1877_vol2:0179, synagoge:0269",
+        "excerpt": "Pappus's masterwork on the Hellenistic Treasury of Analysis: Analysis vs. Synthesis, the 33-book canon, three- and four-line loci, Pappus–Guldinus centroid rule, cross-ratio invariance (VII.129), harmonic conjugates (VII.131), and hexagon theorems (VII.138–139)."
+      },
+      "anchors": [
+        "synagoge-b7-en"
+      ],
+      "title": "Book VII · The Treasury of Analysis & Projective Lemmas",
+      "rubric": "*Μαθηματικὴ Συναγωγή* Ζ΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1877>` (Vol. II, pp. 634–688, 868–894)",
+      "intro": [
+        ".. note::\n\n   **Edition Track (English)**: Complete critical English edition of Book VII: the Preface to Hermodorus on analysis and synthesis, the three- and four-line locus, the Pappus–Guldinus centroid theorem, cross-ratio invariance (VII.129), complete-quadrilateral harmonic conjugates (VII.131), and the hexagon collinearity theorems (VII.138–139). Switch tracks above for **Greek (Hultsch 1877)**, **Summary**, or **Notes**."
+      ],
+      "title_page_lines": [
+        "**ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ζ΄**",
+        "*PAPPI ALEXANDRINI COLLECTIONIS LIBER SEPTIMUS*",
+        "|",
+        "**Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)",
+        "**Addressee**: :person:`Hermodorus <hermodorus>`",
+        "**Critical Greek Edition**: :cite:`Friedrich Hultsch <hultsch:1877>` (Vol. II, Berlin: Weidmann, 1877, pp. 634–1020; Vol. III App. IV, pp. 1257–1276)",
+        "**Latin Editio Princeps**: :cite:`Federico Commandino <commandino:1588>` (Pesaro, 1588)"
+      ],
+      "separator_before_collection": true,
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n   :maxdepth: 1\n   :caption: Book Synthesis\n\n   summary\n   notes"
+      ],
+      "epigraph": {
+        "quotes": [
+          "“That body of doctrine which is called the Treasury of Analysis, my son Hermodorus, is a specialized mathematical resource prepared for those who wish to acquire the power of discovering solutions to problems.”"
+        ],
+        "attribution": "— :person:`Pappus of Alexandria <pappus>`, *Synagoge* Book VII, Chapter 1"
+      }
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "synagoge/book_07/preface_analysis",
+      "slug": "book_07/preface_analysis",
+      "book": "book_07",
+      "book_label": "Book VII",
+      "order": 1,
+      "canonical_id": "Syn. VII.preface",
+      "canonical_id_el": "Syn. VII.preface.el",
+      "canonical_id_summary": "Syn. VII.preface.summary",
+      "canonical_id_notes": "Syn. VII.preface.notes",
+      "title_en": "Preface to Hermodorus: Analysis, Synthesis, and the Thirty-Three Books",
+      "title_el": "Προοίμιον πρὸς Ἑρμόδωρον · Ἀνάλυσις καὶ Σύνθεσις",
+      "title_summary": "Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary",
+      "title_notes": "Preface to Hermodorus · Historical & Canon Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. α΄–γ΄ (:cite:`ed. F. Hultsch, Vol. II, pp. 634–636 <hultsch-1877>`)",
+      "excerpt": "Pappus's masterly definition of mathematical analysis and synthesis and the complete curriculum of the 33 books comprising the ancient Hellenistic Treasury of Analysis.",
+      "folios": [
+        "0179",
+        "0181"
+      ],
+      "plate_folios": [],
+      "pages": "634–636",
+      "anchors_en": [
+        "sec-b7-en-analysis-synthesis"
+      ],
+      "anchors_el": [
+        "sec-b7-el-analysis-synthesis"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_07/three_four_line_locus",
+      "slug": "book_07/three_four_line_locus",
+      "book": "book_07",
+      "book_label": "Book VII",
+      "order": 2,
+      "canonical_id": "Syn. VII.36-39",
+      "canonical_id_el": "Syn. VII.36-39.el",
+      "canonical_id_summary": "Syn. VII.36-39.summary",
+      "canonical_id_notes": "Syn. VII.36-39.notes",
+      "title_en": "The Three-, Four-, and Multi-Line Locus Problem",
+      "title_el": "Ὁ ἐπὶ τρεῖς, τέσσαρας καὶ πλείους γραμμὰς τόπος",
+      "title_summary": "Three- and Multi-Line Locus · Summary",
+      "title_notes": "Multi-Line Locus · Historical Notes on Descartes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. λγ΄–μ΄ (:cite:`Hultsch II, pp. 676–680 <hultsch-1877>`)",
+      "excerpt": "Pappus's exposition of the three-, four-, and n-line locus problem via compound ratios that launched René Descartes's analytic geometry in 1637.",
+      "folios": [
+        "0221",
+        "0223",
+        "0225"
+      ],
+      "plate_folios": [],
+      "pages": "676–680",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [],
+      "svgs": []
+    },
+    {
+      "unit_id": "synagoge/book_07/pappus_guldinus_centroid",
+      "slug": "book_07/pappus_guldinus_centroid",
+      "book": "book_07",
+      "book_label": "Book VII",
+      "order": 3,
+      "canonical_id": "Syn. VII.40-42",
+      "canonical_id_el": "Syn. VII.40-42.el",
+      "canonical_id_summary": "Syn. VII.40-42.summary",
+      "canonical_id_notes": "Syn. VII.40-42.notes",
+      "title_en": "Pappus–Guldinus Centroid Theorem for Solids of Revolution",
+      "title_el": "Τὸ κεντροβαρικὸν θεώρημα (Πάππου–Γουλδίνου)",
+      "title_summary": "Pappus–Guldinus Centroid Theorem · Summary",
+      "title_notes": "Pappus–Guldinus Centroid Theorem · Authenticity Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. μα΄–μβ΄ (:cite:`Hultsch II, pp. 680–682 <hultsch-1877>`)",
+      "excerpt": "Universal centroid theorem computing the volume and surface area of solids of revolution from compound ratios of revolving areas and centroid path lengths.",
+      "folios": [
+        "0225",
+        "0227"
+      ],
+      "plate_folios": [
+        "0271"
+      ],
+      "pages": "680–682",
+      "anchors_en": [
+        "sec-b7-en-locus-guldin"
+      ],
+      "anchors_el": [
+        "sec-b7-el-guldin"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0271.g1.svg\n   :alt: Πάππου Συναγωγῆς Ζ΄ — Λόγοι εὐθειῶν"
+      ],
+      "svgs": [
+        "0271.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_07/prop_129_cross_ratio",
+      "slug": "book_07/prop_129_cross_ratio",
+      "book": "book_07",
+      "book_label": "Book VII",
+      "order": 4,
+      "canonical_id": "Syn. VII.129",
+      "canonical_id_el": "Syn. VII.129.el",
+      "canonical_id_summary": "Syn. VII.129.summary",
+      "canonical_id_notes": "Syn. VII.129.notes",
+      "title_en": "Proposition 129: Cross-Ratio Invariance Across Central Projection",
+      "title_el": "Πρότασις ρκθ΄ · Ἀναλλοίωτον τοῦ διπλοῦ λόγου",
+      "title_summary": "Proposition 129 · Cross-Ratio Invariance Summary",
+      "title_notes": "Proposition 129 · Cross-Ratio History Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. ρϟϛ΄–ρϟζ΄, Πρότασις ρκθ΄ (:cite:`Hultsch II, pp. 870–872 <hultsch-1877>`)",
+      "excerpt": "Lemma III to Euclid's Porisms: if four concurrent rays cut two transversals, the compound ratio (cross-ratio) of four collinear points is strictly invariant under central projection.",
+      "folios": [
+        "0416",
+        "0418"
+      ],
+      "plate_folios": [
+        "0276",
+        "0278"
+      ],
+      "pages": "870–872",
+      "anchors_en": [
+        "sec-b7-en-cross-ratio"
+      ],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0278.g1.svg\n   :alt: Πάππου Συναγωγῆς Ζ΄ ρκθ΄ — Διπλοῦς λόγος"
+      ],
+      "svgs": [
+        "0276.g1.svg",
+        "0278.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_07/prop_131_harmonic",
+      "slug": "book_07/prop_131_harmonic",
+      "book": "book_07",
+      "book_label": "Book VII",
+      "order": 5,
+      "canonical_id": "Syn. VII.131",
+      "canonical_id_el": "Syn. VII.131.el",
+      "canonical_id_summary": "Syn. VII.131.summary",
+      "canonical_id_notes": "Syn. VII.131.notes",
+      "title_en": "Proposition 131: Complete-Quadrilateral Harmonic Conjugates",
+      "title_el": "Πρότασις ρλα΄ · Ἁρμονικὴ τομὴ ἐπὶ τετραπλεύρου",
+      "title_summary": "Proposition 131 · Harmonic Conjugates Summary",
+      "title_notes": "Proposition 131 · Non-Metric Projective Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. ρϟθ΄, Πρότασις ρλα΄ (:cite:`Hultsch II, pp. 874–876 <hultsch-1877>`)",
+      "excerpt": "Lemma V to Euclid's Porisms: straightedge construction of the fourth harmonic conjugate from a complete quadrilateral and the 81 emergent collinear harmonic tetrads.",
+      "folios": [
+        "0420",
+        "0422"
+      ],
+      "plate_folios": [
+        "0281"
+      ],
+      "pages": "874–876",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: 0281.g1.svg\n   :alt: Πάππου Συναγωγῆς Ζ΄ ρλα΄ — Εὐθεῖαι ἁρμονικῶς τεμνόμεναι"
+      ],
+      "svgs": [
+        "0281.g1.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_07/prop_138_parallel_hexagon",
+      "slug": "book_07/prop_138_parallel_hexagon",
+      "book": "book_07",
+      "book_label": "Book VII",
+      "order": 6,
+      "canonical_id": "Syn. VII.138",
+      "canonical_id_el": "Syn. VII.138.el",
+      "canonical_id_summary": "Syn. VII.138.summary",
+      "canonical_id_notes": "Syn. VII.138.notes",
+      "title_en": "Proposition 138: Pappus Hexagon on Parallel Carriers",
+      "title_el": "Πρότασις ρλη΄ · Παράλληλοι εὐθεῖαι",
+      "title_summary": "Proposition 138 · Parallel Hexagon Summary",
+      "title_notes": "Proposition 138 · Affine Limit & Hessenberg Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. σϛ΄, Πρότασις ρλη΄ (:cite:`Hultsch II, p. 884 <hultsch-1877>`)",
+      "excerpt": "Lemma XII to Euclid's Porisms: Pappus's hexagon theorem when the two carrier lines are parallel, yielding the parallel Steiner star point S+ = (90/73, 38/73).",
+      "folios": [
+        "0430"
+      ],
+      "plate_folios": [
+        "0276"
+      ],
+      "pages": "884",
+      "anchors_en": [],
+      "anchors_el": [],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: /_static/constructions/pappus_parallel_steiner.svg\n   :alt: Πάππου Συναγωγῆς Ζ΄ ρλη΄ — Παράλληλοι εὐθεῖαι καὶ σημεῖον Στάινερ S+"
+      ],
+      "svgs": [
+        "0276.g2.svg"
+      ]
+    },
+    {
+      "unit_id": "synagoge/book_07/prop_139_intersecting_hexagon",
+      "slug": "book_07/prop_139_intersecting_hexagon",
+      "book": "book_07",
+      "book_label": "Book VII",
+      "order": 7,
+      "canonical_id": "Syn. VII.139",
+      "canonical_id_el": "Syn. VII.139.el",
+      "canonical_id_summary": "Syn. VII.139.summary",
+      "canonical_id_notes": "Syn. VII.139.notes",
+      "title_en": "Proposition 139: Pappus's General Hexagon Collinearity Theorem",
+      "title_el": "Πρότασις ρλθ΄ · Συμπίπτουσαι εὐθεῖαι",
+      "title_summary": "Proposition 139 · Intersecting Carriers Summary",
+      "title_notes": "Proposition 139 · Pascal & Hilbert Commutativity Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. σζ΄, Πρότασις ρλθ΄ (:cite:`Hultsch II, p. 886 <hultsch-1877>`)",
+      "excerpt": "Lemma XIII to Euclid's Porisms: the celebrated general Pappus Hexagon Theorem on two intersecting carrier lines, generating the 6-line S_3 Steiner configuration.",
+      "folios": [
+        "0432"
+      ],
+      "plate_folios": [
+        "0415"
+      ],
+      "pages": "886",
+      "anchors_en": [
+        "sec-b7-en-hexagon-theorems"
+      ],
+      "anchors_el": [
+        "sec-b7-el-hexagon-theorems"
+      ],
+      "anchors_summary": [],
+      "anchors_notes": [],
+      "header_pictures_el": [
+        ".. picture:: /_static/constructions/pappus_hexagon.svg\n   :alt: Πάππου Συναγωγῆς Ζ΄ ρλθ΄ — Τὸ τῆς εὐθυγραμμίας θεώρημα ἐπὶ δύο τεμνουσῶν εὐθειῶν"
+      ],
+      "svgs": [
+        "0415.g1.svg",
+        "0415.g2.svg"
+      ]
+    }
+  ],
+  "folios": {
+    "0178": {
+      "page": "633",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 633)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0179": {
+      "page": "634",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0179 (Hultsch II, p. 634)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/preface_analysis"
+    },
+    "0180": {
+      "page": "635",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 635)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0181": {
+      "page": "636",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0181 (Hultsch II, p. 636)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/preface_analysis"
+    },
+    "0182": {
+      "page": "637",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 637)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0183": {
+      "page": "638",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 638)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0184": {
+      "page": "639",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 639)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0185": {
+      "page": "640",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 640)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0186": {
+      "page": "641",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 641)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0220": {
+      "page": "675",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 675)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0221": {
+      "page": "676",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0221 (Hultsch II, p. 676)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/three_four_line_locus"
+    },
+    "0222": {
+      "page": "677",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 677)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0223": {
+      "page": "678",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0223 (Hultsch II, p. 678)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/three_four_line_locus"
+    },
+    "0224": {
+      "page": "679",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 679)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0225": {
+      "page": "680",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0225 (Hultsch II, p. 680)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/three_four_line_locus"
+    },
+    "0226": {
+      "page": "681",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 681)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0227": {
+      "page": "682",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0227 (Hultsch II, p. 682)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/pappus_guldinus_centroid"
+    },
+    "0228": {
+      "page": "683",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 683)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0229": {
+      "page": "684",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 684)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0230": {
+      "page": "685",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 685)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0231": {
+      "page": "686",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 686)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0232": {
+      "page": "687",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 687)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0414": {
+      "page": "868",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 868)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0415": {
+      "page": "869",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 869)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0416": {
+      "page": "870",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0416 (Hultsch II, p. 870)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/prop_129_cross_ratio"
+    },
+    "0417": {
+      "page": "871",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 871)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0418": {
+      "page": "872",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0418 (Hultsch II, p. 872)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/prop_129_cross_ratio"
+    },
+    "0419": {
+      "page": "873",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 873)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0420": {
+      "page": "874",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0420 (Hultsch II, p. 874)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/prop_131_harmonic"
+    },
+    "0421": {
+      "page": "875",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 875)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0422": {
+      "page": "876",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0422 (Hultsch II, p. 876)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/prop_131_harmonic"
+    },
+    "0423": {
+      "page": "877",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 877)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0424": {
+      "page": "878",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 878)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0425": {
+      "page": "879",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 879)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0426": {
+      "page": "880",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 880)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0427": {
+      "page": "881",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 881)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0428": {
+      "page": "882",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 882)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0429": {
+      "page": "883",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 883)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0430": {
+      "page": "884",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0430 (Hultsch II, p. 884)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/prop_138_parallel_hexagon"
+    },
+    "0431": {
+      "page": "885",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 885)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0432": {
+      "page": "886",
+      "section": "Book VII",
+      "title": "Synagoge Book VII — Greek Folio 0432 (Hultsch II, p. 886)",
+      "language": "el",
+      "kind": "body",
+      "unit": "synagoge/book_07/prop_139_intersecting_hexagon"
+    },
+    "0433": {
+      "page": "887",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 887)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0434": {
+      "page": "888",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 888)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0435": {
+      "page": "889",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 889)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0436": {
+      "page": "890",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 890)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0437": {
+      "page": "891",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — Latin translation (p. 891)",
+      "language": "la",
+      "kind": "bound_with",
+      "unit": ""
+    },
+    "0438": {
+      "page": "892",
+      "section": "Book VII",
+      "title": "Hultsch Vol. II Book VII — unselected Greek leaf (p. 892)",
+      "language": "el",
+      "kind": "bound_with",
+      "unit": ""
+    }
+  }
+}

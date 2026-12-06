@@ -1,0 +1,10 @@
+:folio: 0246
+:page: 1234
+:language: la
+:kind: frontmatter
+:status: ok
+:title: Supplementa IV: Appendix Commentary on Book V (Hultsch III, p. 1234)
+
+**APPENDIX — AD LIBRUM V (Propos. 1–10, pp. 309–335).**
+
+Hultsch's critical commentary on *Synagoge* Book V and its comparison with Zenodorus's *De figuris isometris* (Vol. III, pp. 1234–1240).

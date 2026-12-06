@@ -1,0 +1,9 @@
+Folio 0123 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0123
+:page: 1110
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Book VIII, 1110): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

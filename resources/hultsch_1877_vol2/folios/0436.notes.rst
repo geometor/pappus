@@ -1,0 +1,9 @@
+Folio 0436 Philological Notes
+==============================
+
+:edition: hultsch_1877_vol2
+:folio: 0436
+:page: 890
+:kind: bound_with
+
+Non-published witness leaf (unselected Greek leaf, Hultsch Vol. II, p. 890) outside the curated Greek propositions of Book VII.

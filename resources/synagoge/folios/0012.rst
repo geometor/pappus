@@ -1,0 +1,20 @@
+:folio: 0012
+:page: [v]
+:language: la
+:kind: frontmatter
+:status: ok
+:title: Contents: Hoc tomo continentur (Vol. III Tomus I)
+
+**Hoc tomo continentur**
+
+* Praefatio — p. VI–XXII
+* Libri VIII reliquiae et excerpta ex Heronis mechanicis — p. 1022–1135
+
+**SUPPLEMENTA**
+
+* I. Anonymi commentarius de figuris planis isoperimetris — p. 1138–1165
+* II. Scholia in Pappum — p. 1166–1188
+* III. Zenodori commentarius de figuris isometris cum Pappi libro V collatus — p. 1189–1211
+* IV. Commentariorum in Pappi collectionem appendix — p. 1212–1276
+* V. Supplementum variae scripturae e codice Vaticano enotatae — p. 1277–1286
+* VI. Corrigenda — p. 1287–1288

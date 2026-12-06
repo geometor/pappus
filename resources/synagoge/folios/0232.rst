@@ -1,0 +1,17 @@
+:folio: 0232
+:page: 1220
+:section: Supplementa IV (Appendix)
+:language: la
+:kind: plate
+:status: ok
+:title: Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1220)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa IV (Appendix), p. 1220.
+
+.. picture:: 0232.g1.svg
+   :alt: Appendix IV (p. 1220) — Three ordered magnitudes delta, epsilon, zeta of Book III medieties.
+   :caption: Appendix IV (p. 1220) — Three ordered magnitudes delta, epsilon, zeta of Book III medieties.
+
+.. picture:: 0232.g2.svg
+   :alt: Appendix IV (p. 1220) — Proportional triangle auxiliary lemma of Book III Prop. 38.
+   :caption: Appendix IV (p. 1220) — Proportional triangle auxiliary lemma of Book III Prop. 38.

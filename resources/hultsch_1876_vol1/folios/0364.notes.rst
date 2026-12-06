@@ -1,0 +1,9 @@
+Folio 0364 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0364
+:page: 331
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. I, p. 331) outside the curated Greek propositions of Book V.

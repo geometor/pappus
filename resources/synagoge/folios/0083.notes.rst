@@ -1,0 +1,13 @@
+Folio 0083 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0083
+:page: 1074
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. III, p. 1074) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_08/heni_diastemati
+- Calibrated diagrams: 0083.g1.svg
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878).

@@ -1,0 +1,13 @@
+Folio 0065 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0065
+:page: 1056
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. III, p. 1056) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_08/prop_09_inclined_plane
+- Calibrated diagrams: 0065.g1.svg
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878).

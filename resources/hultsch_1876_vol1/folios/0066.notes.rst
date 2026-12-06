@@ -1,0 +1,9 @@
+Folio 0066 Philological Notes
+==============================
+
+:edition: hultsch_1876_vol1
+:folio: 0066
+:page: 33
+:kind: bound_with
+
+Non-published witness leaf (Latin translation, Hultsch Vol. I, p. 33) outside the curated Greek propositions of Book III.

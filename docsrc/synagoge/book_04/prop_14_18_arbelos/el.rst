@@ -4,17 +4,15 @@
 :title: Προτάσεις ιδ΄–ιη΄ · Ἡ ἀρχαία πρότασις περὶ τοῦ ἀρβήλου
 :canonical_id: Syn. IV.14-18.el
 :folio: hultsch_1876_vol1:0241
+:folios: hultsch_1876_vol1:0241
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b4-el-arbelos-chain:
 
 Προτάσεις ιδ΄–ιη΄ · Ἡ ἀρχαία πρότασις περὶ τοῦ ἀρβήλου
-=========================================================
+======================================================
 
 .. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. ιθ΄–κϛ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 208–228 <hultsch-1876>`)
-
-.. folio:: hultsch_1876_vol1:0241
-   :page: 208
 
 .. picture:: /_static/constructions/pappus_arbelos_chain.svg
    :alt: Πάππου Συναγωγῆς Δ΄ ιδ΄–ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ

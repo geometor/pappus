@@ -1,0 +1,12 @@
+Folio 0278 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0278
+:page: 1266
+:kind: plate
+
+Archival diagram witness folio (Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1266), Hultsch Vol. III, 1266).
+
+- Calibrated diagrams: 0278.g1.svg
+- Raster crop `.g*.png` retained in `resources/synagoge/folios/` for archival audit; calibrated `.g*.svg` published in `docsrc/synagoge/`.

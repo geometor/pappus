@@ -1,0 +1,9 @@
+Folio 0243 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0243
+:page: 1231
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Supplementa IV (Appendix), 1231): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

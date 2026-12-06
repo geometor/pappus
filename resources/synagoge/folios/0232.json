@@ -1,0 +1,36 @@
+{
+  "folio": "0232",
+  "edition": "synagoge",
+  "page": "1220",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0232.g1.png",
+      "svg_file": "0232.g1.svg",
+      "bbox": [
+        364,
+        397,
+        218,
+        383
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Appendix IV (p. 1220) — Three ordered magnitudes delta, epsilon, zeta of Book III medieties."
+    },
+    {
+      "id": "g2",
+      "file": "0232.g2.png",
+      "svg_file": "0232.g2.svg",
+      "bbox": [
+        455,
+        1533,
+        910,
+        493
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Appendix IV (p. 1220) — Proportional triangle auxiliary lemma of Book III Prop. 38."
+    }
+  ]
+}

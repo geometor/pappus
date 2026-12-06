@@ -1,0 +1,9 @@
+Folio 0015 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0015
+:page: p. 8 (Praefatio)
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Praefatio, p. 8 (Praefatio)): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

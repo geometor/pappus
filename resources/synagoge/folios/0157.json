@@ -1,0 +1,22 @@
+{
+  "folio": "0157",
+  "edition": "synagoge",
+  "page": "1145",
+  "kind": "plate",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0157.g1.png",
+      "svg_file": "0157.g1.svg",
+      "bbox": [
+        400,
+        739,
+        512,
+        329
+      ],
+      "type": "diagram",
+      "publish_png": false,
+      "caption": "Supplementa I (Anonymi de figuris isoperimetris, p. 1145) — Isosceles vs. scalene isoperimetric triangles."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Folio 0126 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0126
+:page: 1113
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Book VIII, 1113): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

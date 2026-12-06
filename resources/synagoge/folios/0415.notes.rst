@@ -1,0 +1,12 @@
+Folio 0415 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0415
+:page: Index p. 141
+:kind: plate
+
+Archival diagram witness folio (Index Graecitatis p. 141 (Hyption & Paryption Figures), Hultsch Vol. III, Index p. 141).
+
+- Calibrated diagrams: 0415.g1.svg, 0415.g2.svg
+- Raster crop `.g*.png` retained in `resources/synagoge/folios/` for archival audit; calibrated `.g*.svg` published in `docsrc/synagoge/`.

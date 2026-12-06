@@ -1,0 +1,12 @@
+Folio 0271 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0271
+:page: 1259
+:kind: plate
+
+Archival diagram witness folio (Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1259), Hultsch Vol. III, 1259).
+
+- Calibrated diagrams: 0271.g1.svg
+- Raster crop `.g*.png` retained in `resources/synagoge/folios/` for archival audit; calibrated `.g*.svg` published in `docsrc/synagoge/`.

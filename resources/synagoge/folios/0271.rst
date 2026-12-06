@@ -1,0 +1,13 @@
+:folio: 0271
+:page: 1259
+:section: Supplementa IV (Appendix)
+:language: la
+:kind: plate
+:status: ok
+:title: Appendix Commentariorum in Pappi Collectionem (Hultsch III, p. 1259)
+
+Archival diagram witness folio from Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878), Supplementa IV (Appendix), p. 1259.
+
+.. picture:: 0271.g1.svg
+   :alt: Appendix IV (p. 1259) — Compound segment ratio diagram accompanying Ad VII pp. 648–733.
+   :caption: Appendix IV (p. 1259) — Compound segment ratio diagram accompanying Ad VII pp. 648–733.

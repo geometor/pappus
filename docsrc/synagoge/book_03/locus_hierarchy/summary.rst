@@ -4,15 +4,13 @@
 :title: Threefold Hierarchy of Loci · Summary Table
 :canonical_id: Syn. III.20-21.summary
 :folio: hultsch_1876_vol1:0087
+:folios: hultsch_1876_vol1:0087, hultsch_1876_vol1:0089
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Threefold Hierarchy of Loci · Summary Table
 ===========================================
 
 .. rubric:: Plane, Solid & Linear Problem Taxonomy
-
-.. folio:: hultsch_1876_vol1:0087
-   :page: 54
 
 .. list-table::
    :header-rows: 1

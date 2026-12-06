@@ -4,6 +4,7 @@
 :title: Proposition 1: Isoperimetric Regular Polygons
 :canonical_id: Syn. V.1
 :folio: hultsch_1876_vol1:0341
+:folios: hultsch_1876_vol1:0341, hultsch_1876_vol1:0343
 :excerpt: Proof that among regular polygons of equal perimeter, the polygon with more angles encloses the greater area.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -13,9 +14,6 @@ Proposition 1: Isoperimetric Regular Polygons
 =============================================
 
 .. rubric:: *Synagoge* Book V, Ch. 4 / Prop. 1 (:cite:`Hultsch I, pp. 308–310 <hultsch-1876>`) · Original English Translation
-
-.. folio:: hultsch_1876_vol1:0341
-   :page: 308
 
 .. picture:: /_static/constructions/honeycomb_isoperimetry.svg
    :alt: Synagoge Book V Proposition 1 & Book VIII Proposition 23 — Equal-Perimeter Polygons (P = 12) and Seven-Cell Honeycomb Rosette
@@ -31,9 +29,6 @@ Proposition 1: Isoperimetric Regular Polygons
    Let :math:`KM` be placed equal to :math:`\Delta\Lambda`, and let :math:`MH` be joined. And since whatever part the straight line :math:`A\Gamma` is of the perimeter of polygon :math:`AB\Gamma`, that same part is the angle :math:`AH\Gamma` of four right angles (because the polygon is equilateral),
    and likewise whatever part :math:`\Delta Z` is of the perimeter of :math:`\Delta EZ`, that same part is angle :math:`\Delta\Theta Z` of four right angles, and the perimeters are equal to each other and four right angles to four right angles, as :math:`A\Gamma` is to the perimeter of :math:`AB\Gamma`, so is angle :math:`H` to four right angles;
    and as the perimeter of :math:`\Delta EZ`, that is, of :math:`AB\Gamma`, is to :math:`\Delta Z`, so are four right angles to angle :math:`\Delta\Theta Z`.
-
-.. folio:: hultsch_1876_vol1:0343
-   :page: 310
 
 .. step::
 

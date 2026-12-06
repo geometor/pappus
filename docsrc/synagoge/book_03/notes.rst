@@ -1,7 +1,8 @@
 :layout: book
 :title: Book III · Philological & Mathematical Notes
 :order: 91
-:folio: 0232
+:folio: hultsch_1876_vol1:0063
+:folios: hultsch_1876_vol1:0063, synagoge:0224, synagoge:0232
 
 .. _synagoge-b3-notes:
 
@@ -9,9 +10,6 @@ Book III · Philological & Mathematical Notes
 ============================================
 
 .. rubric:: Textual Transmission, Reception & Cross-Corpus Commentary
-
-.. folio:: 0232
-   :page: 1220
 
 1. Pandrosion and Fourth-Century Alexandrian Pedagogy (*Hultsch I, p. 30, l. 3*)
 --------------------------------------------------------------------------------

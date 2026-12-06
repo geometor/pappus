@@ -1,0 +1,9 @@
+Folio 0205 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0205
+:page: 1193
+:kind: bound_with
+
+Out-of-selection witness page in Hultsch Vol. III (Supplementa III, 1193): facing Latin translation, editor's apparatus, scholia, or Tomus II Index Graecitatis.

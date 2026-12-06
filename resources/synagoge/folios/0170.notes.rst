@@ -1,0 +1,12 @@
+Folio 0170 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0170
+:page: 1158
+:kind: plate
+
+Archival diagram witness folio (Anonymi Commentarius de Figuris Planis Isoperimetris (Hultsch III, p. 1158), Hultsch Vol. III, 1158).
+
+- Calibrated diagrams: 0170.g1.svg
+- Raster crop `.g*.png` retained in `resources/synagoge/folios/` for archival audit; calibrated `.g*.svg` published in `docsrc/synagoge/`.

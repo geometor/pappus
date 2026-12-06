@@ -1,0 +1,13 @@
+Folio 0045 Philological Notes
+==============================
+
+:edition: synagoge
+:folio: 0045
+:page: 1036
+:kind: body
+
+Critical Greek witness page (Hultsch Vol. III, p. 1036) verified against 300 DPI Weidmann scan.
+
+- Mapped unit(s): synagoge/book_08/center_of_gravity
+- Calibrated diagrams: 0045.g1.svg
+- Source: Friedrich Hultsch, *Pappi Alexandrini Collectionis quae supersunt*, Vol. III (Berlin: Weidmann, 1878).
