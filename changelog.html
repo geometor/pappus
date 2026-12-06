@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/pappus/changelog.html" />
-  <meta name="description" content="Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and…" />
+  <meta name="description" content="Standardized all three Friedrich Hultsch archival witness volumes (resources/hultsch_1876_vol1/ — 132 scans, 46 body folios; resources/hultsch_1877_vol2/ — 47 scans, 12 body folios…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Changelog — Pappus of Alexandria • GEOMETOR" />
-  <meta property="og:description" content="Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and…" />
+  <meta property="og:description" content="Standardized all three Friedrich Hultsch archival witness volumes (resources/hultsch_1876_vol1/ — 132 scans, 46 body folios; resources/hultsch_1877_vol2/ — 47 scans, 12 body folios…" />
   <meta property="og:url" content="https://geometor.github.io/pappus/changelog.html" />
   <meta property="og:image" content="https://geometor.github.io/pappus/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Pappus of Alexandria — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Changelog — Pappus of Alexandria • GEOMETOR" />
-  <meta name="twitter:description" content="Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and…" />
+  <meta name="twitter:description" content="Standardized all three Friedrich Hultsch archival witness volumes (resources/hultsch_1876_vol1/ — 132 scans, 46 body folios; resources/hultsch_1877_vol2/ — 47 scans, 12 body folios…" />
   <meta name="twitter:image" content="https://geometor.github.io/pappus/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Pappus of Alexandria — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" type="text/css" href="_static/custom.css?v=f442dd77" />
@@ -126,37 +126,46 @@
         <section class="level-1" id="changelog">
         <h1>Changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
         <section class="level-2" id="id1">
-        <h2>0.2.5 (2026-11-29)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <h2>0.3.0 (2026-12-05)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p>Standardized all three Friedrich Hultsch archival witness volumes (<code class="docutils literal notranslate"><span class="pre">resources/hultsch_1876_vol1/</span></code> — 132 scans, 46 body folios; <code class="docutils literal notranslate"><span class="pre">resources/hultsch_1877_vol2/</span></code> — 47 scans, 12 body folios; <code class="docutils literal notranslate"><span class="pre">resources/synagoge/</span></code> — 445 scans, 62 content folios, 27 NCC-calibrated diagram crops/SVGs) into the canonical flat <code class="docutils literal notranslate"><span class="pre">folios/</span></code> Digital Scriptorium architecture with exact <code class="docutils literal notranslate"><span class="pre">[x,</span> <span class="pre">y,</span> <span class="pre">w,</span> <span class="pre">h]</span></code> bounding boxes, complete <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code> and <code class="docutils literal notranslate"><span class="pre">folio_map.json</span></code>, and full <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">folio</span></code> side-by-side reviewability.</p></li>
+        <li><p>Implemented deterministic three-edition assembler (<code class="docutils literal notranslate"><span class="pre">geometor.pappus.assemble</span></code>) compiling <code class="docutils literal notranslate"><span class="pre">docsrc/synagoge/</span></code> (6 collection containers, 35 units across Books III, IV, V, VII, VIII) strictly from <code class="docutils literal notranslate"><span class="pre">resources/</span></code>, with footer-only qualified <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> badges (582/582 resolved), book-root summary, cross-folio Greek hyphen healing, verified Euclid InterSphinx links, and cold-rebuild byte-for-byte parity tests across all 185 assembled files (<code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code>).</p></li>
+        <li><p>Retired legacy <code class="docutils literal notranslate"><span class="pre">extracted_text/</span></code> and <code class="docutils literal notranslate"><span class="pre">extracted_graphics/</span></code> directories and pruned 27 superseded raster diagram PNGs from <code class="docutils literal notranslate"><span class="pre">docsrc/synagoge/</span></code> while preserving them in <code class="docutils literal notranslate"><span class="pre">resources/synagoge/folios/</span></code> for side-by-side folio review.</p></li>
+        <li><p>Verified with <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span> <span class="pre">--check</span></code> (<code class="docutils literal notranslate"><span class="pre">diffs=[]</span></code>), <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">audit-book</span> <span class="pre">--strict</span></code> (<code class="docutils literal notranslate"><span class="pre">0</span></code> issues, <code class="docutils literal notranslate"><span class="pre">0</span></code> advisories), <code class="docutils literal notranslate"><span class="pre">pytest</span></code> (70 passed), <code class="docutils literal notranslate"><span class="pre">ruff</span></code> (0 issues), and clean Sphinx build (0 warnings).</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="id2">
+        <h2>0.2.5 (2026-11-29)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Removed legacy <code class="docutils literal notranslate"><span class="pre">mathjax3_config</span></code> override from <code class="docutils literal notranslate"><span class="pre">docsrc/conf.py</span></code> to inherit <code class="docutils literal notranslate"><span class="pre">photon-platform/publish</span></code> <code class="docutils literal notranslate"><span class="pre">v0.6.0</span></code> MathJax v4 click-to-zoom and unified <code class="docutils literal notranslate"><span class="pre">GeometorStage</span></code> assets; refreshed social banners and rebuilt documentation.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id2">
-        <h2>0.2.4 (2026-11-15)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id3">
+        <h2>0.2.4 (2026-11-15)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Rebuilt codex documentation with <code class="docutils literal notranslate"><span class="pre">photon-platform/publish</span></code> <code class="docutils literal notranslate"><span class="pre">v0.4.6</span></code> so every inline <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVG carries explicit <code class="docutils literal notranslate"><span class="pre">viewBox</span></code> pixel dimensions, per-diagram scoped <code class="docutils literal notranslate"><span class="pre">&lt;style&gt;</span></code> rules, and Nocturnal Codex dark/light theme parity.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id3">
-        <h2>0.2.3 (2026-11-15)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id4">
+        <h2>0.2.3 (2026-11-15)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Ensure canonical GEOMETOR <code class="docutils literal notranslate"><span class="pre">logo.png</span></code> and <code class="docutils literal notranslate"><span class="pre">favicon.ico</span></code> brand assets are provisioned in <code class="docutils literal notranslate"><span class="pre">docsrc/_static/</span></code> and rendered in site headers and browser tabs.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id4">
-        <h2>0.2.2 (2026-11-14)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id5">
+        <h2>0.2.2 (2026-11-14)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Standardized top-level <code class="docutils literal notranslate"><span class="pre">About</span></code> page (<code class="docutils literal notranslate"><span class="pre">docsrc/about/index.rst</span></code> promoted to top header <code class="docutils literal notranslate"><span class="pre">:order:</span> <span class="pre">10</span></code>) with the three-pillar GEOMETOR semantic-extraction mission and archival provenance; retired <code class="docutils literal notranslate"><span class="pre">docsrc/mission/</span></code> stubs cleanly into Home and <code class="docutils literal notranslate"><span class="pre">About</span></code>.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id5">
-        <h2>0.2.1 (2026-11-14)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id6">
+        <h2>0.2.1 (2026-11-14)<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Standardized Book Title Page, top-level header navigation (<code class="docutils literal notranslate"><span class="pre">Book</span></code>, <code class="docutils literal notranslate"><span class="pre">People</span></code>, <code class="docutils literal notranslate"><span class="pre">Bibliography</span></code>, <code class="docutils literal notranslate"><span class="pre">Usage</span></code>), Reader’s Guide (<code class="docutils literal notranslate"><span class="pre">docsrc/usage/</span></code>), featured Author and Translator profiles in People, and English structural terminology.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id6">
-        <h2>0.2.0 (2026-11-12)<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id7">
+        <h2>0.2.0 (2026-11-12)<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Multi-Track *Synagoge* Book Codex</strong> (<code class="docutils literal notranslate"><span class="pre">docsrc/synagoge/</span></code>): Added a 5-unit, 4-track
         (<code class="docutils literal notranslate"><span class="pre">-en</span></code>, <code class="docutils literal notranslate"><span class="pre">-el</span></code>, <code class="docutils literal notranslate"><span class="pre">-summary</span></code>, <code class="docutils literal notranslate"><span class="pre">-notes</span></code>) Book Codex (:layout: <code class="docutils literal notranslate"><span class="pre">book</span></code>) covering
@@ -189,8 +198,8 @@
         comprehensive <code class="docutils literal notranslate"><span class="pre">tests/test_synagoge.py</span></code> verification.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id7">
-        <h2>0.1.0 (2026-11-11)<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id8">
+        <h2>0.1.0 (2026-11-11)<a class="headerlink" href="#id8" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Modernized repository to PEP 621 <code class="docutils literal notranslate"><span class="pre">pyproject.toml</span></code> (<code class="docutils literal notranslate"><span class="pre">name</span> <span class="pre">=</span> <span class="pre">&quot;geometor-pappus&quot;</span></code>, Python <code class="docutils literal notranslate"><span class="pre">&gt;=3.13</span></code>, <code class="docutils literal notranslate"><span class="pre">ruff</span></code> type/docstring enforcement) and <code class="docutils literal notranslate"><span class="pre">src/geometor/pappus/</span></code> namespace layout.</p></li>
         <li><p>Added <code class="docutils literal notranslate"><span class="pre">geometor.pappus.projective</span></code> with exact SymPy cross-ratios, Book VII Prop. 129 central perspectivities, Wildberger quadrances and spreads, algebraic fourth harmonic conjugates, Veronese <span class="math notranslate nohighlight">\(6 \times 6\)</span> coconicity (<code class="docutils literal notranslate"><span class="pre">are_coconic</span></code>, <code class="docutils literal notranslate"><span class="pre">conic_equation_through_points</span></code>), Chasles observer-independent conic cross-ratios (<code class="docutils literal notranslate"><span class="pre">conic_cross_ratio</span></code>), and collinear harmonic/golden range scanners integrated with <code class="docutils literal notranslate"><span class="pre">geometor.divine</span></code>.</p></li>
@@ -201,8 +210,8 @@
         <li><p>Authored interactive Sphinx documentation under <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code> with step-by-step <code class="docutils literal notranslate"><span class="pre">:g:</span></code> walkthroughs and five theorem dossiers.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id8">
-        <h2>0.0.1 (2022-12-22)<a class="headerlink" href="#id8" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id9">
+        <h2>0.0.1 (2022-12-22)<a class="headerlink" href="#id9" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Initial repository scaffold, <code class="docutils literal notranslate"><span class="pre">pappus.py</span></code> six-permutation harmonic exploration, and <code class="docutils literal notranslate"><span class="pre">pappus-3.py</span></code> type-triangle investigation.</p></li>
         </ul>
@@ -262,6 +271,7 @@
         <li><a href="types/person.html">person</a></li>
         <li><a href="types/reference.html">reference</a></li>
         <li><a href="types/source_record.html">source_record</a></li>
+        <li><a href="types/summary.html">summary</a></li>
         <li><a href="types/theorem.html">theorem</a></li>
       </ul>
     </aside>
@@ -285,13 +295,14 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=cb850272"></script>
+  <script src="_static/documentation_options.js?v=e259d695"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>
   <script src="_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>

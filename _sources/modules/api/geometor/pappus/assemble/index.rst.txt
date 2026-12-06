@@ -1,0 +1,163 @@
+geometor.pappus.assemble
+========================
+
+.. py:module:: geometor.pappus.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Pappus's *Synagoge*.
+
+   Compiles 100% of the multi-track *Mathematical Collection* (*Synagoge*, Books III,
+   IV, V, VII & VIII) under ``docsrc/synagoge/`` directly from the three archival
+   Hultsch critical-edition witness directories under ``resources/``:
+
+   1. ``resources/hultsch_1876_vol1/`` (132 scans, 46 Greek body folios) — Books III,
+      IV, and V (3 book containers and 20 atomic units).
+   2. ``resources/hultsch_1877_vol2/`` (47 scans, 12 Greek body folios) — Book VII,
+      *The Treasury of Analysis* (1 book container and 7 atomic units).
+   3. ``resources/synagoge/`` (445 scans, 38 Greek body folios + 7 frontmatter folios +
+      17 diagram plate folios, 27 calibrated ``.euclid-graphic`` SVGs) — Book Root
+      (``index.rst``, ``title-el.rst``, ``summary.rst``) and Book VIII, *Architectonic
+      Mechanics* (1 book container and 8 atomic units).
+
+   Usage::
+
+       python -m geometor.pappus.assemble --check
+       python -m geometor.pappus.assemble
+       python -m geometor.pappus.assemble --edition hultsch_1876_vol1
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.pappus.assemble.BOOK_DOCSRC
+   geometor.pappus.assemble.EDITIONS
+   geometor.pappus.assemble.assemble_book
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   geometor.pappus.assemble.EditionConfig
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.pappus.assemble.default_repo_root
+   geometor.pappus.assemble.slice_folio_for_unit
+   geometor.pappus.assemble.compile_unit_greek_body
+   geometor.pappus.assemble.assemble_edition
+   geometor.pappus.assemble.assemble_all
+   geometor.pappus.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'synagoge'
+
+
+.. py:class:: EditionConfig
+
+   Declarative assembly metadata for one Hultsch *Synagoge* witness volume.
+
+
+   .. py:attribute:: edition_slug
+      :type:  str
+
+
+   .. py:attribute:: volume_label
+      :type:  str
+
+
+   .. py:attribute:: book_docsrc
+      :type:  str
+      :value: 'synagoge'
+
+
+
+   .. py:attribute:: owns_root
+      :type:  bool
+      :value: False
+
+
+
+.. py:data:: EDITIONS
+   :type:  dict[str, EditionConfig]
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/pappus`` repository.
+
+
+.. py:function:: slice_folio_for_unit(folio_text: str, target_unit_id: str, *, book_docsrc: str = BOOK_DOCSRC) -> list[str]
+
+   Extract the exact RST lines belonging to ``target_unit_id`` from a folio file.
+
+   Shared boundary folios declare ``.. unit-break:: <book>/<slug>`` between units;
+   lines before the first ``.. unit-break::`` belong to the folio's ``:unit:`` header.
+
+   :param folio_text: Raw contents of ``folios/<NNNN>.rst``.
+   :param target_unit_id: Canonical unit identifier (e.g. ``synagoge/book_03/preface``).
+   :param book_docsrc: Book docsrc directory name used to qualify bare ``:unit:`` slugs.
+
+   :returns: List of RST lines belonging to ``target_unit_id``.
+
+
+.. py:function:: compile_unit_greek_body(unit: dict[str, Any], folios_dir: pathlib.Path) -> tuple[str, list[str]]
+
+   Compile de-paginated Greek RST body for one unit from ``folios/<NNNN>.rst``.
+
+   Heals cross-folio hyphenated Greek words and mid-sentence folio turns cleanly while
+   preserving inline ``.. picture::`` directives wired at the folio layer.
+
+   :param unit: Unit metadata dictionary from ``structure_map.json["units"]``.
+   :param folios_dir: Path to ``resources/<edition>/folios/``.
+
+   :returns: Tuple ``(compiled_rst_body, referenced_local_svgs)``.
+
+
+.. py:function:: assemble_edition(edition_slug: str, repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Deterministically audit and compile one Hultsch *Synagoge* witness edition.
+
+   :param edition_slug: Key in ``EDITIONS`` (``hultsch_1876_vol1``, ``hultsch_1877_vol2``,
+                        or ``synagoge``).
+   :param repo_root: Repository root override (defaults to detected ``geometor/pappus``).
+   :param write: Write compiled files to ``docsrc/synagoge/`` when True.
+   :param check: Dry-run verification mode (forces ``write=False`` and fails if diffs exist).
+
+   :returns: JSON-serializable assembly report dictionary compatible with ``publish assemble``.
+
+
+.. py:data:: assemble_book
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble every Hultsch *Synagoge* witness edition registered in ``EDITIONS``.
+
+   :param repo_root: Repository root override.
+   :param write: Write compiled files when True.
+   :param check: Dry-run diff check mode.
+
+   :returns: Combined report covering all three Hultsch editions.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.pappus.assemble``.
+
+   :param argv: Optional command-line argument list.
+
+   :returns: Zero exit code on success, non-zero on audit or drift failure.
+
+

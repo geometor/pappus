@@ -485,7 +485,7 @@
       "title": "Changelog",
       "url": "https://geometor.github.io/pappus/changelog.html",
       "kicker": "GEOMETOR • pappus",
-      "description": "Removed legacy mathjax3_config override from docsrc/conf.py to inherit photon-platform/publish v0.6.0 MathJax v4 click-to-zoom and unified GeometorStage assets; refreshed social banners and rebuilt documentation.",
+      "description": "Standardized all three Friedrich Hultsch archival witness volumes (resources/hultsch_1876_vol1/ — 132 scans, 46 body folios; resources/hultsch_1877_vol2/ — 47 scans, 12 body folios; resources/synagoge/ — 445 scans, 62 content folios, 27…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "Changelog"
@@ -624,6 +624,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "geometor.pappus.__main__"
+    },
+    "modules/api/geometor/pappus/assemble/index": {
+      "id": "modules/api/geometor/pappus/assemble/index",
+      "docname": "modules/api/geometor/pappus/assemble/index",
+      "type": "article",
+      "title": "geometor.pappus.assemble",
+      "url": "https://geometor.github.io/pappus/modules/api/geometor/pappus/assemble/",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Deterministic source-first Book Codex assembler for Pappus’s Synagoge.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "geometor.pappus.assemble"
     },
     "modules/api/geometor/pappus/constructions/index": {
       "id": "modules/api/geometor/pappus/constructions/index",
@@ -795,7 +807,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/pappus/sources/",
       "kicker": "GEOMETOR • pappus",
-      "description": "Mathematical Collection is transcribed directly from Public Domain archival scans indexed in resources/synagoge/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description": "Mathematical Collection is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "Sources",
@@ -1372,8 +1384,8 @@
       "description": "Pappus’s parallelogram generalization of the Pythagorean theorem on arbitrary triangles and the five-proposition arbelos tangent circle chain establishing y_n = n d_n.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1_300w_9af84232.webp",
-      "image_alt": "Archival woodcut plate 0242.g1 — Angle trisection chord and conchoid auxiliary diagram (Hultsch III, p. 1230)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0242.g1 — Angle trisection diagram",
       "facets": {
         "author": "Pappus of Alexandria",
         "year": "c. 340 CE",
@@ -1394,8 +1406,8 @@
       "description": "In Codex Vaticanus Graecus 218, Book IV begins abruptly with Proposition 1 without an address to Hermodorus or Pandrosion. Philologists (Hultsch 1876, Vol. I, p. 176) conclude that the introductory folio was lost prior to the 10th century.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1_300w_9af84232.webp",
-      "image_alt": "Archival woodcut plate 0242.g1 — Angle trisection chord and conchoid auxiliary diagram (Hultsch III, p. 1230)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0242.g1 — Angle trisection diagram",
       "labels": [
         "synagoge-b4-notes"
       ]
@@ -1451,7 +1463,7 @@
       "title": "Proposition 1 · Historical & Modern Affine Commentary",
       "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_01_area_theorem/notes.html",
       "kicker": "GEOMETOR • pappus",
-      "description": "Whereas Elements I.47 requires a right angle and squares, and Elements VI.31 retains the right angle while generalizing to similar figures, Pappus in Book IV.1 drops both restrictions simultaneously.",
+      "description": "Whereas Euclid I.47 requires a right angle and squares, and Elements VI.31 retains the right angle while generalizing to similar figures, Pappus in Book IV.1 drops both restrictions simultaneously.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image": "https://geometor.github.io/pappus/_static/constructions/pappus_area_theorem.svg",
@@ -1624,7 +1636,7 @@
       "title": "Πρότασις ιε΄ · Περὶ ἐφαπτομένων κύκλων",
       "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/el.html",
       "kicker": "GEOMETOR • pappus",
-      "description": "20. ιε΄. Ἔστωσαν δύο κύκλοι οἱ ΖΒ ΒΜ περὶ κέντρα τὰ Α Γ ἐφαπτόμενοι ἀλλήλων κατὰ τὸ Β, καὶ μείζων ἔστω ὁ ΒΜ, ἄλλος δέ τις ἐφαπτόμενος αὐτῶν κατὰ τὰ Κ Λ περὶ κέντρον τὸ Η ὁ ΚΛ, καὶ ἐπεζεύχθωσαν αἱ ΓΗ ΑΗ",
+      "description": "20. ιε΄. Ἔστωσαν δύο κύκλοι οἱ ΖΒ ΒΜ περὶ κέντρα τὰ Α Γ ἐφαπτόμενοι ἀλλήλων κατὰ τὸ Β, καὶ μείζων ἔστω ὁ ΒΜ, ἄλλος δέ τις ἐφαπτόμενος αὐτῶν κατὰ τὰ Κ Λ περὶ κέντρον τὸ Η ὁ ΚΛ, καὶ ἐπεζεύχθωσαν αἱ ΓΗ ΑΗ (πεσοῦνται δὴ διὰ τῶν Κ Λ), καὶ ἡ…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/0238.g1.svg",
@@ -1646,8 +1658,8 @@
       "description": "20. (15) Let there be two circles ZB and BM about centers A and \\Gamma tangent to one another at B, and let BM be greater, and let another circle K\\Lambda about center H touch them at K and \\Lambda, and let \\Gamma H and AH be joined",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/0238.g1_300w_1230e839.webp",
-      "image_alt": "Archival woodcut plate 0238.g1 — Tangent circles and radical chord lemma (Hultsch III, p. 1226)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_15_radical_chord/0238.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0238.g1 — Tangent circles and radical axis",
       "facets": {
         "languages": [
           "English",
@@ -1700,7 +1712,7 @@
       "title": "Πρότασις ιϛ΄ · Περὶ τοῦ ὕψους ἑνὸς ἐγγεγραμμένου κύκλου",
       "url": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_16_single_circle_altitude/el.html",
       "kicker": "GEOMETOR • pappus",
-      "description": "23. ιϛ΄. Δύο ἡμικύκλια τὰ ΒΗΓ ΒΕΔ, καὶ ἐφαπτόμενος αὐτῶν κύκλος ὁ ΕΖΗΘ, ἀπὸ δὲ τοῦ κέντρου αὐτοῦ τοῦ Α κάθετος ἤχθω ἐπὶ τὴν ΒΓ βάσιν τῶν ἡμικυκλίων ἡ ΑΜ· ὅτι ἐστὶν ὡς ἡ ΜΒ πρὸς τὴν ἐκ τοῦ κέντρου τοῦ ΕΖΗΘ",
+      "description": "23. ιϛ΄. Δύο ἡμικύκλια τὰ ΒΗΓ ΒΕΔ, καὶ ἐφαπτόμενος αὐτῶν κύκλος ὁ ΕΖΗΘ, ἀπὸ δὲ τοῦ κέντρου αὐτοῦ τοῦ Α κάθετος ἤχθω ἐπὶ τὴν ΒΓ βάσιν τῶν ἡμικυκλίων ἡ ΑΜ· ὅτι ἐστὶν ὡς ἡ ΜΒ πρὸς τὴν ἐκ τοῦ κέντρου τοῦ ΕΖΗΘ κύκλου, οὕτως ἐπὶ μὲν τῆς πρώτης…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image_alt": "Πρότασις ιϛ΄ · Περὶ τοῦ ὕψους ἑνὸς ἐγγεγραμμένου κύκλου",
@@ -1775,8 +1787,8 @@
       "description": "25. ιζ΄. Τῶν αὐτῶν ὑποκειμένων γεγράφθω κύκλος ὁ ΘΡΤ ἐφαπτόμενος τῶν τε ἐξ ἀρχῆς ἡμικυκλίων καὶ τοῦ ΕΗΘ κύκλου κατὰ τὰ Θ Ρ Τ σημεῖα, καὶ ἀπὸ τῶν Α Π κέντρων κάθετοι ἤχθωσαν ἐπὶ τὴν ΒΓ βάσιν αἱ ΑΜ ΠΝ· λέγω ὅτι ἐστὶν ὡς ἡ ΑΜ μετὰ τῆς…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1_300w_69da0ab1.webp",
-      "image_alt": "Archival woodcut plate 0240.g1 — Adjacent tangent circles auxiliary configuration (Hultsch III, p. 1228)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0240.g1 — Adjacent tangent circles auxiliary configuration",
       "facets": {
         "languages": [
           "English",
@@ -1794,8 +1806,8 @@
       "description": "25. (17) With the same things supposed, let a circle \\Theta PT be described tangent to the original semicircles and to circle EH\\Theta at points \\Theta, P, T, and from centers A and \\Pi let perpendiculars AM and \\Pi N be drawn to base…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1_300w_69da0ab1.webp",
-      "image_alt": "Archival woodcut plate 0240.g1 — Adjacent tangent circles auxiliary configuration (Hultsch III, p. 1228)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0240.g1 — Adjacent tangent circles auxiliary configuration",
       "facets": {
         "languages": [
           "English",
@@ -1813,8 +1825,8 @@
       "description": "Proposition 17 is the deductive heart of Pappus’s synthetic proof: it increments the dimensionless altitude-to-diameter ratio y_n / d_n by exactly +1 at each tangent transition.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1_300w_69da0ab1.webp",
-      "image_alt": "Archival woodcut plate 0240.g1 — Adjacent tangent circles auxiliary configuration (Hultsch III, p. 1228)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0240.g1 — Adjacent tangent circles auxiliary configuration",
       "facets": {
         "languages": [
           "English",
@@ -1832,8 +1844,8 @@
       "description": "Recurrence relation: \\frac{y_{n+1}}{d_{n+1}} = \\frac{y_n}{d_n} + 1.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1_300w_69da0ab1.webp",
-      "image_alt": "Archival woodcut plate 0240.g1 — Adjacent tangent circles auxiliary configuration (Hultsch III, p. 1228)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/prop_14_18_arbelos/prop_17_adjacent_circles_ratio/0240.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0240.g1 — Adjacent tangent circles auxiliary configuration",
       "facets": {
         "languages": [
           "English",
@@ -1946,8 +1958,8 @@
       "description": "Given any triangle ABC and arbitrary parallelograms ABDE and ACFG erected outward on sides AB and AC:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1_300w_9af84232.webp",
-      "image_alt": "Archival woodcut plate 0242.g1 — Angle trisection chord and conchoid auxiliary diagram (Hultsch III, p. 1230)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0242.g1 — Angle trisection diagram",
       "labels": [
         "synagoge-b4-summary"
       ]
@@ -2179,8 +2191,8 @@
       "description": "5. 2. Again, let AB\\Gamma be an equilateral and equiangular polygon having its perimeter equal to the circumference of circle \\Delta EZ; I say that circle \\Delta EZ is greater than polygon AB\\Gamma.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/0170.g1_300w_49085725.webp",
-      "image_alt": "Archival woodcut plate 0170.g1 — Circle and circumscribed regular polygon (Hultsch III, p. 1158 / Anonymi De Figuris)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_02_circle_exceeds_polygons/0170.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0170.g1 — Circle and circumscribed polygon",
       "facets": {
         "languages": [
           "English",
@@ -2233,7 +2245,7 @@
       "title": "Πρότασις γ΄–δ΄ · Τὸ ἐμβαδὸν τοῦ κύκλου καὶ τὸ τριγώνου λῆμμα",
       "url": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/el.html",
       "kicker": "GEOMETOR • pappus",
-      "description": "6. γ΄. Ὅτι μὲν οὖν τὸ ὑπὸ τῆς περιμέτρου τοῦ κύκλου καὶ τῆς ἐκ τοῦ κέντρου διπλάσιόν ἐστι τοῦ κύκλου",
+      "description": "6. γ΄. Ὅτι μὲν οὖν τὸ ὑπὸ τῆς περιμέτρου τοῦ κύκλου καὶ τῆς ἐκ τοῦ κέντρου διπλάσιόν ἐστι τοῦ κύκλου Ἀρχιμήδης ἀπέδειξεν, οὐδὲν δὲ ἧττον καὶ ἑξῆς δειχθήσεται τοῦτο πρὸς τὸ μὴ δεῖσθαι τοῦ Ἀρχιμηδείου συντάγματος ἕνεκεν μόνου τοῦ θεωρήματος…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/0249.g1.svg",
@@ -2255,8 +2267,8 @@
       "description": "6. 3. Now that the rectangle contained by the circumference of the circle and its radius is double the circle",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/0249.g1_300w_c9fd0d6d.webp",
-      "image_alt": "Archival woodcut plate 0249.g1 — Book V Prop. 3 circular sector tangent inequality (Hultsch III, p. 1237)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_03_sector_tangent_inequality/0249.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0249.g1 — Circular sector inequality",
       "facets": {
         "languages": [
           "English",
@@ -2331,8 +2343,8 @@
       "description": "11. 5. Among isoperimetric triangles having the same base, the isosceles triangle is greatest, and the more isosceles is always greater.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/0157.g1_300w_bce56e6f.webp",
-      "image_alt": "Archival woodcut plate 0157.g1 — Isosceles vs scalene triangle of equal perimeter on base AG (Hultsch III, p. 1145 / Anonymi)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_04_isosceles_extremum/0157.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0157.g1 — Isosceles triangle extremum",
       "facets": {
         "languages": [
           "English",
@@ -2407,8 +2419,8 @@
       "description": "12. 6. Again, let AB\\Gamma and \\Delta EZ be two similar right-angled triangles having angles \\Gamma and Z equal; I say that the square on A\\Gamma and \\Delta Z as one line equals both the square on B\\Gamma and EZ as one line and the square…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/0154.g1_300w_b68a5d41.webp",
-      "image_alt": "Archival woodcut plate 0154.g1 — Equal-perimeter regular vs non-regular polygon comparison (Hultsch III, p. 1142 / Anonymi)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_06_equilateral_extremum/0154.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0154.g1 — Equal-perimeter polygon comparison",
       "facets": {
         "languages": [
           "English",
@@ -2483,8 +2495,8 @@
       "description": "15. 8. Let AEB and \\Gamma\\Delta Z be isosceles triangles upon unequal bases AB and \\Gamma\\Delta, let AE equal \\Gamma Z, and let AB be greater than \\Delta\\Gamma (so the triangles are dissimilar); it is required to construct upon AB and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/0250.g1_300w_8210ed10.webp",
-      "image_alt": "Archival woodcut plate 0250.g1 — Equiangular pentagon extremum diagram (Hultsch III, p. 1238)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_05/prop_10_equiangular_extremum/0250.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0250.g1 — Equiangular pentagon extremum",
       "facets": {
         "languages": [
           "English",
@@ -2590,7 +2602,7 @@
       "title": "Τὸ κεντροβαρικὸν θεώρημα (Πάππου–Γουλδίνου)",
       "url": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/el.html",
       "kicker": "GEOMETOR • pappus",
-      "description": "βλέποντες ἥκιστα ἐπαίρονται, καθάπερ οἱ πάλαι καὶ τῶν κρείττονα γραψάντων ἕκαστοι· ἐγὼ δὲ καὶ πρὸς ἀρχαῖς τῶν μαθημάτων καὶ τῆς ὑπὸ φύσεως προκειμένης ζητημάτων ὕλης κινουμένους ὁρῶν ἅπαντας, αἰδούμενος ἐγὼ δείξας γε πολλῷ κρείσσονα καὶ…",
+      "description": "41. [ταῦθʼ οἱ βλέποντες ἥκιστα ἐπαίρονται, καθάπερ οἱ πάλαι καὶ τῶν κρείττονα γραψάντων ἕκαστοι· ἐγὼ δὲ καὶ πρὸς ἀρχαῖς τῶν μαθημάτων καὶ τῆς ὑπὸ φύσεως προκειμένης ζητημάτων ὕλης κινουμένους ὁρῶν ἅπαντας, αἰδούμενος ἐγὼ δείξας γε πολλῷ…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/0271.g1.svg",
@@ -2615,8 +2627,8 @@
       "description": "Universal centroid theorem computing the volume and surface area of solids of revolution from compound ratios of revolving areas and centroid path lengths.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/0271.g1_300w_fd233aa7.webp",
-      "image_alt": "Archival woodcut plate 0271.g1 — Linear segment ratio diagram (Hultsch III, p. 1259)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/pappus_guldinus_centroid/0271.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0271.g1 — Segment ratio diagram",
       "facets": {
         "languages": [
           "English",
@@ -2772,8 +2784,8 @@
       "description": "196 (Lemma III, Prop. 129). Into three straight lines AB, \\Gamma A, \\Delta A let two straight lines \\Theta E, \\Theta\\Delta be drawn across; to show that as the rectangle contained by \\Theta E, HZ is to that contained by \\Theta H, ZE, so…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/0276.g1_300w_7a35088d.webp",
-      "image_alt": "Archival woodcut plate 0276.g1 — Concurrent ray pencil and transversal (Hultsch III, p. 1264)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_07/prop_129_cross_ratio/0276.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0276.g1 — Concurrent ray pencil",
       "facets": {
         "languages": [
           "English",
@@ -3175,8 +3187,8 @@
       "description": "Pappus’s purely geometric suspension definition of the center of gravity (Ch. 5) and Proposition 1 proving centroid properties via triangle medians.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/0045.g1_300w_3e493b10.webp",
-      "image_alt": "Archival woodcut plate 0045.g1 — Triangle medians and center of gravity diagram (Hultsch III, p. 1036)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/center_of_gravity/0045.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0045.g1 — Triangle medians centroid diagram",
       "facets": {
         "languages": [
           "English",
@@ -3254,8 +3266,8 @@
       "description": "Instrumental geometry in Book VIII: restoring cylinder diameters (Prop. 13), five-point conics on cylindrical sections (Prop. 14), and constructions executed with a single fixed compass opening (heni diastemati).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/0083.g1_300w_96f01aa9.webp",
-      "image_alt": "Archival woodcut plate 0083.g1 — Elliptical cylindrical sections for broken-column reconstruction (Hultsch III, p. 1074)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/heni_diastemati/0083.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0083.g1 — Elliptical cylindrical sections for broken-column reconstruction",
       "facets": {
         "languages": [
           "English",
@@ -3446,8 +3458,8 @@
       "description": "Proof that subdividing the three sides of any triangle in the same cyclic ratio produces an inscribed triangle sharing the identical center of gravity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/0048.g1_300w_c962c9bb.webp",
-      "image_alt": "Archival woodcut plate 0048.g1 — Cyclic triangle centroid invariance diagram (Hultsch III, p. 1039)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_02_cyclic_centroid/0048.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0048.g1 — Cyclic centroid invariance",
       "facets": {
         "languages": [
           "English",
@@ -3521,8 +3533,8 @@
       "description": "11. (V) The remaining one of the deferred theorems. Let ΑΒ be parallel to ΓΔ, and as ΑΖ is to ΖΒ, so ΓΘ to ΘΔ, and let ΑΓ and ΒΔ be joined cutting one another at point Ε; [to prove] that the line through Ζ, Ε, Θ is straight.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/0049.g1_300w_c4581b2e.webp",
-      "image_alt": "Archival woodcut plate 0049.g1 — Similar triangles centroid proportionality (Hultsch III, p. 1040)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_03_similar_centroid/0049.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0049.g1 — Similar centroid triangles",
       "facets": {
         "languages": [
           "English",
@@ -3578,8 +3590,8 @@
       "description": "17. ι΄. Βάρους δοθέντος ὑπὸ δοθείσης ἀγομένου δυνάμεως ἐν τῷ παρὰ τὸν ὁρίζοντα ἐπιπέδῳ καὶ ἑτέρου ἐπιπέδου κεκλιμένου πρὸς τὸ ὑποκείμενον δοθεῖσαν γωνίαν ὑποτιθέντος, εὑρεῖν τὴν δύναμιν ὑφ᾽ ἧς ἀχθήσεται τὸ βάρος ἐν τῷ κεκλιμένῳ ἐπιπέδῳ.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp",
-      "image_alt": "Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0063.g1 — Book VIII Proposition 9 weight and reference segments",
       "facets": {
         "languages": [
           "English",
@@ -3597,8 +3609,8 @@
       "description": "17 (Prop. 9). Given a weight drawn by a given power in a plane parallel to the horizon, and another plane being supposed inclined to the underlying plane at a given angle, to find the power by which the weight shall be drawn in the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp",
-      "image_alt": "Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0063.g1 — Book VIII Proposition 9 weight and reference segments",
       "facets": {
         "languages": [
           "English",
@@ -3616,8 +3628,8 @@
       "description": "Pappus VIII.9 differs from the exact frictionless sine law (F = W \\sin\\alpha) established by Jordanus de Nemore, Simon Stevin (1586, Clootcrans), and Galileo (Le Meccaniche, c. 1600), yet it was directly through critiquing Commandino’s…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp",
-      "image_alt": "Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0063.g1 — Book VIII Proposition 9 weight and reference segments",
       "facets": {
         "languages": [
           "English",
@@ -3635,8 +3647,8 @@
       "description": "Pappus equates equilibrium of weight W at slope angle \\alpha with a horizontal lever across sphere radius E L, compounding horizontal traction C with lever arm 1 - \\sin\\alpha.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1_300w_36b07b8f.webp",
-      "image_alt": "Archival woodcut plate 0063.g1 — Book VIII Proposition 9 weight and horizontal/inclined reference (Hultsch III, p. 1054)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_09_inclined_plane/0063.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0063.g1 — Book VIII Proposition 9 weight and reference segments",
       "facets": {
         "languages": [
           "English",
@@ -3654,8 +3666,8 @@
       "description": "19. ια΄. Τῆς αὐτῆς δέ ἐστιν θεωρίας τὸ δοθὲν βάρος τῇ δοθείσῃ δυνάμει κινῆσαι· τοῦτο γὰρ Ἀρχιμήδους μὲν εὕρημα [λέγεται] μηχανικόν, ἐφ᾽ ᾧ λέγεται εἰρηκέναι· δός μοί (φησι) ποῦ στῶ καὶ κινῶ τὴν γῆν. Ἥρων δὲ ὁ Ἀλεξανδρεὺς πάνυ σαφῶς αὐτοῦ…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1_300w_27f1440a.webp",
-      "image_alt": "Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος (διανυσματικὸν σχῆμα)",
       "facets": {
         "languages": [
           "English",
@@ -3673,8 +3685,8 @@
       "description": "19 (Prop. 11). To the same theory belongs also the moving of a given weight by a given power; for this is said to be a mechanical discovery of Archimedes, upon which he is said to have uttered the saying: “Give me,” says he, “where to…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1_300w_27f1440a.webp",
-      "image_alt": "Archival woodcut plate 0071.g1 — Hero's Baroulkos compound cogwheel train perspective engraving (Hultsch III, p. 1062)",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1.svg",
+      "image_alt": "Calibrated interactive vector plate 0071.g1 — Hero's Baroulkos compound cogwheel train",
       "facets": {
         "languages": [
           "English",
@@ -3692,8 +3704,8 @@
       "description": "Because Hero’s three-book Mechanics survives complete only in Qusṭā ibn Lūqā’s Arabic translation, Pappus VIII.10–11 (with its engravings 0071.g1 and 0074.g1) is our most precious extant Greek witness to ancient mechanical engineering and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1_300w_27f1440a.webp",
-      "image_alt": "Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος (διανυσματικὸν σχῆμα)",
       "facets": {
         "languages": [
           "English",
@@ -3711,8 +3723,8 @@
       "description": "Input Power / Output Burden: P = 5 talents lifting W = 1{,}000 talents (200 : 1).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1_300w_27f1440a.webp",
-      "image_alt": "Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος",
+      "image": "https://geometor.github.io/pappus/synagoge/book_08/prop_10_baroulkos/0071.g1.svg",
+      "image_alt": "Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος (διανυσματικὸν σχῆμα)",
       "facets": {
         "languages": [
           "English",
@@ -4377,6 +4389,27 @@
         "person-zenodorus"
       ]
     },
+    "synagoge/summary": {
+      "id": "synagoge/summary",
+      "docname": "synagoge/summary",
+      "type": "summary",
+      "title": "Mathematical Collection — Summary",
+      "url": "https://geometor.github.io/pappus/synagoge/summary.html",
+      "kicker": "GEOMETOR • pappus",
+      "description": "Book-level analytical overview of Pappus of Alexandria’s Synagoge (Books III, IV, V, VII & VIII) linking Hultsch’s Greek text to exact SymPy constructions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
+      "image_alt": "Mathematical Collection — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
+      "labels": [
+        "synagoge-summary"
+      ]
+    },
     "synagoge/title-el": {
       "id": "synagoge/title-el",
       "docname": "synagoge/title-el",
@@ -4615,6 +4648,7 @@
     "person-proclus": "synagoge/people/proclus",
     "person-steiner": "synagoge/people/steiner",
     "person-zenodorus": "synagoge/people/zenodorus",
+    "synagoge-summary": "synagoge/summary",
     "synagoge-title-el": "synagoge/title-el",
     "usage": "usage/index"
   }

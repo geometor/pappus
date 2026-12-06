@@ -4,6 +4,7 @@
 :title: Proposition 18: Induction for the Infinite Circle Chain
 :canonical_id: Syn. IV.18
 :folio: hultsch_1876_vol1:0257
+:folios: hultsch_1876_vol1:0257, hultsch_1876_vol1:0259, hultsch_1876_vol1:0261, hultsch_1876_vol1:0263
 :excerpt: Complete inductive proof of the endless tangent circle chain in the arbelos (y_n = n * d_n), exact rational coordinates for (r1, r2) = (2, 1), and the focal ellipse of centers.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -11,9 +12,6 @@ Proposition 18: Induction for the Infinite Circle Chain
 =======================================================
 
 .. rubric:: *Synagoge* Book IV, Chs. 26–27 / Prop. 18 (:cite:`Hultsch I, pp. 224–230 <hultsch-1876>`) · Original English Translation
-
-.. folio:: hultsch_1876_vol1:0257
-   :page: 224
 
 .. picture:: /_static/constructions/pappus_arbelos_chain.svg
    :alt: Synagoge Book IV Proposition 18 — Pappus's Arbelos Tangent Circle Chain (y_n = n d_n)
@@ -28,9 +26,6 @@ Proposition 18: Induction for the Infinite Circle Chain
 
    Let diameter :math:`\Theta Z` be drawn parallel to :math:`B\Gamma`, and perpendiculars
 
-.. folio:: hultsch_1876_vol1:0259
-   :page: 226
-
 .. step::
 
    :math:`\Theta K` and :math:`Z\Lambda`; then according to what was written before, rectangle :math:`\Gamma B\cdot BK` equals rectangle :math:`\Lambda B\cdot B\Delta`, and rectangle :math:`B\Gamma\cdot \Gamma\Lambda` equals rectangle :math:`K\Gamma\Delta`. And on this account as :math:`BK` is to :math:`K\Lambda`, so :math:`K\Lambda` is to :math:`\Lambda\Gamma`;
@@ -38,9 +33,6 @@ Proposition 18: Induction for the Infinite Circle Chain
    again since rectangle :math:`B\Gamma\cdot \Gamma\Lambda` equals rectangle :math:`K\Gamma\cdot\Gamma\Delta`, therefore as :math:`B\Gamma` is to :math:`\Gamma K`, so :math:`\Gamma\Delta` is to :math:`\Gamma\Lambda`; alternately as :math:`B\Gamma` is to :math:`\Gamma\Delta`, so :math:`K\Gamma` is to :math:`\Gamma\Lambda`; by division therefore as :math:`B\Delta` is to :math:`\Delta\Gamma`, so :math:`K\Lambda` is to :math:`\Lambda\Gamma`;
    and as :math:`B\Delta` is to :math:`\Gamma\Delta`, so also was :math:`BK` to :math:`K\Lambda`; therefore as :math:`BK` is to :math:`K\Lambda`, so :math:`K\Lambda` is to :math:`\Lambda\Gamma`). Therefore rectangle :math:`BK\cdot\Lambda\Gamma` equals the square on :math:`K\Lambda`. But rectangle :math:`BK\cdot\Lambda\Gamma` was also shown equal to the square on :math:`AM`; therefore :math:`AM` equals :math:`K\Lambda`, that is, diameter :math:`Z\Theta` of the circle about :math:`A`.
    And since this too
-
-.. folio:: hultsch_1876_vol1:0261
-   :page: 228
 
 .. step::
 
@@ -52,9 +44,6 @@ Proposition 18: Induction for the Infinite Circle Chain
 
    **27.** And if instead of the circumferences :math:`BH\Gamma` and :math:`\Delta Y\Gamma` there be straight lines perpendicular to :math:`B\Delta`, as holds in the third figure, the same things will occur for the inscribed circles; for directly the perpendicular from center :math:`A` upon :math:`B\Delta` becomes equal to the diameter of the circle about :math:`A`.
    And if circumferences :math:`BH\Gamma` and :math:`BE\Delta` remain, while instead of circumference :math:`\Delta Y\Gamma` there be supposed a straight line :math:`\Delta Z` perpendicular to :math:`B\Gamma` (as holds in the fourth figure), then when :math:`B\Gamma` has to :math:`\Gamma\Delta` a square ratio in numbers, the perpendicular from :math:`A` will be commensurable with
-
-.. folio:: hultsch_1876_vol1:0263
-   :page: 230
 
 .. step::
 

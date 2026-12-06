@@ -4,15 +4,13 @@
 :title: Proposition 18 · Exact Rational Coordinates & Focal Ellipse
 :canonical_id: Syn. IV.18.summary
 :folio: hultsch_1876_vol1:0257
+:folios: hultsch_1876_vol1:0257, hultsch_1876_vol1:0259, hultsch_1876_vol1:0261, hultsch_1876_vol1:0263
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Proposition 18 · Exact Rational Coordinates & Focal Ellipse
 ===========================================================
 
 .. rubric:: Complete Arbelos Chain Verification
-
-.. folio:: hultsch_1876_vol1:0257
-   :page: 224
 
 Constructed in :func:`geometor.pappus.construct_pappus_arbelos_chain` for :math:`(r_1, r_2) = (2, 1)`:
 

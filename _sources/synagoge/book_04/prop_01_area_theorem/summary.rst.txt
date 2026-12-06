@@ -4,6 +4,7 @@
 :title: Proposition 1 · Exact Symbolic Invariants & 10-Variable Ring
 :canonical_id: Syn. IV.1.summary
 :folio: hultsch_1876_vol1:0209
+:folios: hultsch_1876_vol1:0209, hultsch_1876_vol1:0211
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Proposition 1 · Exact Symbolic Invariants & 10-Variable Ring
@@ -11,11 +12,8 @@ Proposition 1 · Exact Symbolic Invariants & 10-Variable Ring
 
 .. rubric:: Algebraic Geometry & Exact Shear Verification
 
-.. folio:: hultsch_1876_vol1:0209
-   :page: 176
-
-1. Elements 2.0 Structural Decomposition
-----------------------------------------
+1. Constructive Structural Decomposition (Given / Construct / Demonstrate)
+--------------------------------------------------------------------------
 
 * **Given**: Arbitrary triangle :math:`\triangle ABC` with vertices :math:`A, B, C` and arbitrary lateral vectors :math:`\vec{u}, \vec{w}` defining parallelograms :math:`ABDE` and :math:`ACFG`.
 * **Construct**: Intersection :math:`H = DE \cap FG`, apex vector :math:`\vec{v} = A - H`, and base parallelogram :math:`BCML` with :math:`L = B + \vec{v}`, :math:`M = C + \vec{v}`.

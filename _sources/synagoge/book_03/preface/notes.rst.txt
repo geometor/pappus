@@ -4,15 +4,13 @@
 :title: Address to Pandrosion · Philological & Textual Notes
 :canonical_id: Syn. III.1.notes
 :folio: hultsch_1876_vol1:0063
+:folios: hultsch_1876_vol1:0063, hultsch_1876_vol1:0065
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 Address to Pandrosion · Philological & Textual Notes
 ====================================================
 
 .. rubric:: Manuscript Transmission & Historical Persona
-
-.. folio:: hultsch_1876_vol1:0063
-   :page: 30
 
 1. Pandrosion of Alexandria
 ---------------------------
@@ -24,3 +22,7 @@ The addressee of Book III, :person:`Pandrosion <pandrosion>`, is addressed in *C
 
 * :cite:`Heath's History of Greek Mathematics <heath:1921>`, Vol. II, pp. 357–361.
 * Cross-referenced in :doc:`concordance <../../concordance>` under locus ``synagoge:iii:pandrosion``.
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0063``–``0065`` (pp. 30–32) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/pappus/tree/main/resources/hultsch_1876_vol1/folios>`_ · `Edit this unit <https://github.com/geometor/pappus/tree/main/docsrc/synagoge/book_03/preface>`_.

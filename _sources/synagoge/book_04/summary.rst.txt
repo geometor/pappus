@@ -1,7 +1,8 @@
 :layout: book
 :title: Book IV · Analytical Summary & Invariant Audit
 :order: 90
-:folio: 0242
+:folio: hultsch_1876_vol1:0209
+:folios: hultsch_1876_vol1:0209, synagoge:0235, synagoge:0242
 
 .. _synagoge-b4-summary:
 
@@ -9,9 +10,6 @@ Book IV · Summary & Exact Symbolic Audit
 ========================================
 
 .. rubric:: Structural Decomposition & Symbolic Verification
-
-.. folio:: 0242
-   :page: 1230
 
 1. Pappus's Parallelogram Area Theorem (*Prop. 1, Hultsch I pp. 176–179*)
 -------------------------------------------------------------------------

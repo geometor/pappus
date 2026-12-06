@@ -4,26 +4,24 @@
 :title: Πρότασις α΄ · Καθολικὸν θεώρημα τῶν παραλληλογράμμων
 :canonical_id: Syn. IV.1.el
 :folio: hultsch_1876_vol1:0209
+:folios: hultsch_1876_vol1:0209, hultsch_1876_vol1:0211
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b4-el-area-theorem:
 
 Πρότασις α΄ · Καθολικὸν θεώρημα τῶν παραλληλογράμμων
-======================================================
+====================================================
 
 .. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. α΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 176–178 <hultsch-1876>`)
-
-.. folio:: hultsch_1876_vol1:0209
-   :page: 176
 
 .. picture:: /_static/constructions/pappus_area_theorem.svg
    :alt: Πάππου Συναγωγῆς Δ΄ α΄ — Καθολικὸν θεώρημα τῶν παραλληλογράμμων
 
-.. note::
-
-   In Hultsch's Greek lettering the apex angle is at :math:`B` with base :math:`A\Gamma` and meeting apex :math:`\Theta`; in the interactive diagram above, the vertex is labeled :g:`A <g1:A>` on base :math:`BC` with meeting apex :g:`H <g1:H>`.
-
 .. container:: greek-text
+
+   .. note::
+
+      In Hultsch's Greek lettering the apex angle is at :math:`B` with base :math:`A\Gamma` and meeting apex :math:`\Theta`; in the interactive diagram above, the vertex is labeled :g:`A <g1:A>` on base :math:`BC` with meeting apex :g:`H <g1:H>`.
 
    **1. α΄.** Ἐὰν ᾖ τρίγωνον τὸ ΑΒΓ (:g:`ABC <g1:< A B C >>`), καὶ ἀπὸ τῶν ΑΒ ΒΓ ἀναγραφῇ τυχόντα παραλληλόγραμμα τὰ ΑΒΔΕ (:g:`ABDE <g1:< A B D E >>`) ΒΓΖΗ (:g:`ACFG <g1:< A C F G >>`),
    καὶ αἱ ΔΕ (:g:`DE <g1:[ D E ]>`) ΖΗ (:g:`FG <g1:[ F G ]>`) ἐκβληθῶσιν ἐπὶ τὸ Θ (:g:`H <g1:H>`), καὶ ἐπιζευχθῇ ἡ ΘΒ (:g:`HA <g1:[ H A ]>`), γίνεται τὰ ΑΒΔΕ ΒΓΖΗ παραλληλόγραμμα ἴσα
@@ -32,12 +30,7 @@
    Ἐκβεβλήσθω γὰρ ἡ ΘΒ (:g:`HA <g1:[ H A ]>`) ἐπὶ τὸ Κ (:g:`J <g1:J>`),
    καὶ διὰ τῶν Α Γ τῇ ΘΚ παράλληλοι ἤχθωσαν αἱ ΑΛ (:g:`BL <g1:[ B L ]>`) ΓΜ (:g:`CM <g1:[ C M ]>`), καὶ ἐπεζεύχθω ἡ ΛΜ. ἐπεὶ παραλληλόγραμμόν ἐστιν τὸ ΑΛΘΒ, αἱ ΑΛ ΘΒ
    ἴσαι τέ εἰσιν καὶ παράλληλοι. ὁμοίως καὶ αἱ ΜΓ ΘΒ ἴσαι τέ εἰσιν καὶ παράλληλοι, ὥστε καὶ αἱ ΛΑ ΜΓ ἴσαι τέ εἰσιν καὶ παράλληλοι (:just:`I.30`).
-   καὶ αἱ ΛΜ ΑΓ ἄρα ἴσαι τε καὶ παράλληλοί εἰσιν (:just:`I.33`)· παραλληλόγραμμον ἄρα ἐστὶν τὸ ΑΛΜΓ (:g:`BCML <g1:< B C M L >>`) ἐν γωνίᾳ τῇ ὑπὸ ΛΑΓ, τουτέστιν συναμφοτέρῳ
-
-   .. folio:: hultsch_1876_vol1:0211
-      :page: 178
-
-   τῇ τε ὑπὸ ΒΑΓ καὶ ὑπὸ ΔΘΒ·
+   καὶ αἱ ΛΜ ΑΓ ἄρα ἴσαι τε καὶ παράλληλοί εἰσιν (:just:`I.33`)· παραλληλόγραμμον ἄρα ἐστὶν τὸ ΑΛΜΓ (:g:`BCML <g1:< B C M L >>`) ἐν γωνίᾳ τῇ ὑπὸ ΛΑΓ, τουτέστιν συναμφοτέρῳ τῇ τε ὑπὸ ΒΑΓ καὶ ὑπὸ ΔΘΒ·
    ἴση γάρ ἐστιν ἡ ὑπὸ ΔΘΒ τῇ ὑπὸ ΛΑΒ. καὶ ἐπεὶ τὸ ΔΑΒΕ (:g:`ABDE <g1:< A B D E >>`) παραλληλόγραμμον τῷ ΛΑΒΘ ἴσον ἐστίν
    (ἐπί τε γὰρ τῆς αὐτῆς βάσεώς ἐστιν τῆς ΑΒ καὶ ἐν ταῖς αὐταῖς παραλλήλοις ταῖς ΑΒ ΔΘ, :just:`I.35`), ἀλλὰ τὸ ΛΑΒΘ τῷ ΛΑΚΝ ἴσον ἐστίν
    (ἐπί τε γὰρ τῆς αὐτῆς βάσεώς ἐστιν τῆς ΛΑ καὶ ἐν ταῖς αὐταῖς παραλλήλοις ταῖς ΛΑ ΘΚ), καὶ τὸ ΑΔΕΒ ἄρα τῷ ΛΑΚΝ ἴσον ἐστίν.

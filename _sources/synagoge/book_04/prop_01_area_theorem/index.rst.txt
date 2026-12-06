@@ -4,6 +4,7 @@
 :title: Proposition 1: Generalized Parallelogram Area Theorem
 :canonical_id: Syn. IV.1
 :folio: hultsch_1876_vol1:0209
+:folios: hultsch_1876_vol1:0209, hultsch_1876_vol1:0211
 :excerpt: Universal affine area theorem erecting arbitrary parallelograms on two sides of an arbitrary triangle, proving their areas sum to the base parallelogram determined by the outer intersection apex.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -13,9 +14,6 @@ Proposition 1: Generalized Parallelogram Area Theorem
 =====================================================
 
 .. rubric:: *Synagoge* Book IV, Ch. 1 / Prop. 1 (:cite:`Hultsch I, pp. 176–178 <hultsch-1876>`) · Original English Translation
-
-.. folio:: hultsch_1876_vol1:0209
-   :page: 176
 
 .. picture:: /_static/constructions/pappus_area_theorem.svg
    :alt: Synagoge Book IV Proposition 1 — Pappus's Parallelogram Area Theorem on a Scalene Triangle
@@ -29,9 +27,6 @@ Proposition 1: Generalized Parallelogram Area Theorem
 
    For let :g:`HA <g1:[ H A ]>` be produced to :g:`J <g1:J>`, and through :g:`B <g1:B>` and :g:`C <g1:C>` let :g:`BL <g1:[ B L ]>` and :g:`CM <g1:[ C M ]>` be drawn parallel to :math:`HJ`, and let :math:`LM` be joined. Since :math:`BLHA` is a parallelogram, :math:`BL` and :math:`HA` are both equal and parallel.
    Likewise :math:`MC` and :math:`HA` are both equal and parallel, so that :math:`LB` and :math:`MC` are also equal and parallel (:just:`I.30`). Therefore :math:`LM` and :math:`BC` are also equal and parallel (:just:`I.33`); thus :g:`BCML <g1:< B C M L >>` is a parallelogram in the angle :math:`\angle LBC`, that is,
-
-.. folio:: hultsch_1876_vol1:0211
-   :page: 178
 
 .. step::
 

@@ -4,6 +4,7 @@
 :title: Propositions 3–4: Area of the Circle & Triangle Construction Lemma
 :canonical_id: Syn. V.3
 :folio: hultsch_1876_vol1:0345
+:folios: hultsch_1876_vol1:0345, hultsch_1876_vol1:0347, hultsch_1876_vol1:0349, hultsch_1876_vol1:0351, synagoge:0249
 :excerpt: Independent exhaustion proof that a circle equals half the rectangle of its circumference and radius, followed by the triangle construction lemma for non-regular polygons.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
@@ -12,15 +13,9 @@ Propositions 3–4: Area of the Circle & Triangle Construction Lemma
 
 .. rubric:: *Synagoge* Book V, Chs. 6–10 (:cite:`Hultsch I, pp. 312–318 <hultsch-1876>`) · Original English Translation
 
-.. folio:: hultsch_1876_vol1:0345
-   :page: 312
-
 .. enunciation::
 
    **6. 3.** Now that the rectangle contained by the circumference of the circle and its radius is double the circle
-
-.. folio:: hultsch_1876_vol1:0347
-   :page: 314
 
 .. step::
 
@@ -40,9 +35,6 @@ Propositions 3–4: Area of the Circle & Triangle Construction Lemma
    **8.** I say further that neither is it less. For if possible, let it be less; then it is possible to circumscribe a polygon about circle :math:`AB\Gamma\Delta` such that region :math:`Z` is greater than the circumscribed polygon,
    if a square be first circumscribed about the circle and, the remaining arcs being continually bisected, tangents be drawn
 
-.. folio:: hultsch_1876_vol1:0349
-   :page: 316
-
 .. step::
 
    until segments of the outer figures be left over that are less than the excess by which region :math:`Z` exceeds circle :math:`AB\Gamma\Delta`; for that this is possible has been proved.
@@ -59,19 +51,12 @@ Propositions 3–4: Area of the Circle & Triangle Construction Lemma
 
    **10.** Let :math:`AB\Gamma` be a triangle having :math:`AB` greater than :math:`B\Gamma`, and let :math:`E` be a straight line which is less than :math:`AB` and greater than :math:`B\Gamma`: it is possible to construct upon :math:`A\Gamma` two straight lines such that both together equal :math:`AB` and :math:`B\Gamma`, and one of them equals :math:`E`.
 
-.. folio:: hultsch_1876_vol1:0351
-   :page: 318
-
 .. step::
 
    For let :math:`Z` be the amount by which :math:`AB` and :math:`B\Gamma` exceed :math:`E`; then :math:`Z` is less than :math:`AB` (because :math:`AB` and :math:`B\Gamma` together equal :math:`E` and :math:`Z`, of which :math:`E` is greater than :math:`\Gamma B`),
    and greater than :math:`\Gamma B` (since again :math:`AB` and :math:`B\Gamma` together equal :math:`E` and :math:`Z`, of which :math:`E` is less than :math:`AB`). Since, then, :math:`AB` and :math:`B\Gamma` are greater than :math:`A\Gamma`, :math:`E` and :math:`Z` are therefore also greater than :math:`A\Gamma`.
    And since :math:`A\Gamma` and :math:`\Gamma B` are greater than :math:`AB`, and :math:`E` is greater than :math:`\Gamma B` while :math:`Z` is less than :math:`AB`, far more are :math:`A\Gamma` and :math:`E` greater than :math:`Z`. Likewise, since :math:`A\Gamma` and :math:`\Gamma B` are greater than :math:`AB`,
    while :math:`Z` is greater than :math:`\Gamma B` and :math:`E` is less than :math:`AB`, far more are :math:`A\Gamma` and :math:`Z` greater than :math:`E`. Therefore it is possible to construct a triangle from :math:`A\Gamma`, :math:`E`, and :math:`Z`. Let :math:`A\Gamma\Delta` be constructed [lacuna] [and it is manifest that if :math:`E` and :math:`Z` are equal, triangle :math:`A\Gamma\Delta` will be isosceles, while if unequal, the greater of them will equal :math:`\Gamma\Delta`].
-
-.. picture:: 0249.g1.png
-   :alt: Archival woodcut plate 0249.g1 — Book V Prop. 3 circular sector tangent inequality (Hultsch III, p. 1237)
-   :caption: Original Hultsch bitmap (folio 0249, p. 1237): tangent and chord right-triangle sector comparison.
 
 .. picture:: 0249.g1.svg
    :alt: Calibrated interactive vector plate 0249.g1 — Circular sector inequality
