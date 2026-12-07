@@ -1,7 +1,7 @@
-Proposition 138: Pappus Hexagon on Parallel Carriers
-====================================================
+Lemma XII
+=========
 
-.. rubric:: *Synagoge* Book VII, Proposition 138 / Ch. 206 (:cite:`Hultsch II, p. 884 <hultsch-1877>`, Lemma XII to Euclid's *Porisms*) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapter 206, Lemma XII to Euclid's *Porisms* / Proposition 138 (:cite:`Hultsch II, p. 884 <hultsch-1877>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_parallel_steiner.svg
    :alt: Synagoge Book VII Proposition 138 — Parallel Carriers and Even Steiner Point S+ = (90/73, 38/73)

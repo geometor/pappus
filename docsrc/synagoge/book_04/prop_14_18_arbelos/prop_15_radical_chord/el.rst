@@ -1,16 +1,16 @@
 :order: 2
 :layout: book
 :type: book
-:title: Πρότασις ιε΄ · Περὶ ἐφαπτομένων κύκλων
+:title: Πρότασις ιεʹ
 :canonical_id: Syn. IV.15.el
 :folio: hultsch_1876_vol1:0241
 :folios: hultsch_1876_vol1:0241, hultsch_1876_vol1:0243, hultsch_1876_vol1:0245, synagoge:0238
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ιε΄ · Περὶ ἐφαπτομένων κύκλων
-======================================
+Πρότασις ιεʹ
+============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. κ΄–κβ΄ · Πρότασις ιε΄ (:cite:`Hultsch I, pp. 208–212 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δʹ, κεφ. κʹ–κβʹ (:cite:`Hultsch I, 208–212 <hultsch-1876>`)
 
 .. picture:: 0238.g1.svg
    :alt: Πάππου Συναγωγῆς Δ΄ ιε΄ — Ἐφαπτόμενοι κύκλοι

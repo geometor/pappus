@@ -1,7 +1,7 @@
-Proposition 16: Altitude Relation for an Inscribed Circle
-=========================================================
+Proposition 16
+==============
 
-.. rubric:: *Synagoge* Book IV, Chs. 23–24 / Prop. 16 (:cite:`Hultsch I, pp. 212–218 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapters 23–24, Proposition 16 (:cite:`Hultsch I, pp. 212–218 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

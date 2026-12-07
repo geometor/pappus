@@ -1,7 +1,7 @@
-Cube Duplication · Summary of Mechanical Methods
-================================================
+Chapters 22–27 — Summary
+========================
 
-.. rubric:: Equivalence to Cubic Root Extraction (:math:`x^3 = a^2 b`)
+.. rubric:: Four Constructions for Two Mean Proportionals (Delian Cube Duplication)
 
 Inserting :math:`x, y` in continued proportion :math:`a : x = x : y = y : b` reduces cube duplication (:math:`b = 2a \implies x^3 = 2a^3`) to an algebraic degree-3 problem:
 

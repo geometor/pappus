@@ -1,9 +1,9 @@
 .. _sec-b5-en-bees-preface:
 
-Preface to Megethius: On the Sagacity of Bees
-=============================================
+Book V — Preface
+================
 
-.. rubric:: *Synagoge* Book V, Chs. 1–3 (:cite:`Hultsch I, pp. 304–308 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapters 1–3 (:cite:`Hultsch I, pp. 304–308 <hultsch-1876>`) · Original English Translation
 
 *Collection of Pappus of Alexandria, Book V. It contains comparisons of plane figures having equal perimeter with one another and with the circle, and comparisons of solid figures having equal surface with one another and with the sphere.*
 

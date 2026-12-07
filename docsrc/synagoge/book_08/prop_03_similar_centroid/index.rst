@@ -1,17 +1,17 @@
 :order: 4
 :layout: book
 :type: book
-:title: Proposition 3: Similar Centroid Triangles
+:title: Propositions 5–8
 :canonical_id: Syn. VIII.prop3
 :folio: synagoge:0049
 :folios: synagoge:0049, synagoge:0051, synagoge:0053, synagoge:0055
-:excerpt: Auxiliary similarity and proportional centroid lemma (Props. 3–4) for unequal-parallel triangles sharing collinear centroids.
+:excerpt: Auxiliary similarity, suspended-trapezium equilibrium, and proportional centroid locus lemmas (Hultsch Props. 5–8 / Commandino Props. 4–7).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 3: Similar Centroid Triangles
-=========================================
+Propositions 5–8
+================
 
-.. rubric:: *Synagoge* Book VIII, Propositions 3–4 (:cite:`Hultsch III, pp. 1040–1048 <hultsch-1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 11–15, Propositions 5–8 / Commandino Props. 4–7 (:cite:`Hultsch III, pp. 1040–1046 <hultsch-1878>`) · Original English Translation
 
 .. enunciation::
 

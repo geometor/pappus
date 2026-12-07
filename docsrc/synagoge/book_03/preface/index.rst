@@ -1,17 +1,17 @@
 :order: 1
 :layout: book
 :type: book
-:title: Address to Pandrosion: Theorem, Problem, and Diorismos
+:title: Book III — Preface
 :canonical_id: Syn. III.1
 :folio: hultsch_1876_vol1:0063
 :folios: hultsch_1876_vol1:0063, hultsch_1876_vol1:0065
-:excerpt: Pappus's methodological prologue to Pandrosion distinguishing theorems from problems, introducing the diorismos, and critiquing attempted plane solutions to solid problems.
+:excerpt: Address to Pandrosion distinguishing theorems from problems, introducing the diorismos, and critiquing attempted plane solutions to solid problems.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b3-en-pandrosion-hierarchy:
 
-Address to Pandrosion: Theorem, Problem, and Diorismos
-======================================================
+Book III — Preface
+==================
 
 .. rubric:: *Synagoge* Book III, Chapter 1 (:cite:`Hultsch I, pp. 30–32 <hultsch-1876>`) · Original English Translation
 

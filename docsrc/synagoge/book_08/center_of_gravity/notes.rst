@@ -1,14 +1,14 @@
 :order: 2
 :layout: book
 :type: book
-:title: Center of Gravity & Prop. 1 · Archimedean Notes
+:title: Propositions 1–3 — Notes
 :canonical_id: Syn. VIII.5-10.notes
 :folio: synagoge:0039
 :folios: synagoge:0039, synagoge:0041, synagoge:0043, synagoge:0045, synagoge:0047
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Center of Gravity & Prop. 1 · Archimedean Notes
-===============================================
+Propositions 1–3 — Notes
+========================
 
 .. rubric:: Relation to Archimedes's *On the Equilibrium of Planes*
 

@@ -1,7 +1,7 @@
-Address to Pandrosion · Methodological Summary
-==============================================
+Book III — Preface · Summary
+============================
 
-.. rubric:: Theorem vs. Problem & the Role of Diorismos
+.. rubric:: Address to Pandrosion: Theorem, Problem, and Diorismos — Methodological Summary
 
 * **Theorem** (*θεώρημα*): Demonstrates a necessary consequence from given hypotheses.
 * **Problem** (*πρόβλημα*): Demands the construction of an entity not yet brought into view, requiring a :term:`diorismos <diorismos>` specifying existence conditions, limits, and multiplicity.

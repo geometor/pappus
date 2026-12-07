@@ -1,7 +1,7 @@
 :order: 8
 :layout: book
 :type: book
-:title: Πρότασις κγ΄ · Ἑπτὰ ἑξάγωνα εἰς κύκλον
+:title: Προτάσεις κγʹ–κδʹ
 :canonical_id: Syn. VIII.23.el
 :folio: synagoge:0107
 :folios: synagoge:0107, synagoge:0109, synagoge:0113, synagoge:0115, synagoge:0108
@@ -9,10 +9,10 @@
 
 .. _sec-b8-el-seven-hexagons:
 
-Πρότασις κγ΄ · Ἑπτὰ ἑξάγωνα εἰς κύκλον
-======================================
+Προτάσεις κγʹ–κδʹ
+=================
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, κεφ. μβ΄–μδ΄ (:cite:`Hultsch III, pp. 1096–1102 <hultsch-1878>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ηʹ, κεφ. μβʹ–μδʹ (:cite:`Hultsch III, 1096–1102 <hultsch-1878>`)
 
 .. picture:: /_static/constructions/honeycomb_isoperimetry.svg
    :alt: Πάππου Συναγωγῆς Η΄ κγ΄ — Εἰς τὸν δοθέντα κύκλον ἑπτὰ ἑξάγωνα ἰσόπλευρα ἐγγράψαι

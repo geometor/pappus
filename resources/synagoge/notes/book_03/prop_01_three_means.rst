@@ -1,7 +1,7 @@
-The Three Means · Philological & Cross-Corpus Notes
-===================================================
+Chapters 31–32, 42–44 — Notes
+=============================
 
-.. rubric:: Historical Reception & Projective Connections
+.. rubric:: The Three Means — Historical Reception & Projective Connections
 
 1. The Neo-Pythagorean Medieties
 --------------------------------

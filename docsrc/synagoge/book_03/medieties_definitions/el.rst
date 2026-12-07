@@ -1,16 +1,16 @@
 :order: 4
 :layout: book
 :type: book
-:title: Περὶ τῶν τριῶν πρώτων μεσοτήτων · Ὅροι
+:title: Περὶ τῶν τριῶν μεσοτήτων
 :canonical_id: Syn. III.28-30.el
 :folio: hultsch_1876_vol1:0101
 :folios: hultsch_1876_vol1:0101, hultsch_1876_vol1:0103, hultsch_1876_vol1:0105
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Περὶ τῶν τριῶν πρώτων μεσοτήτων · Ὅροι
-======================================
+Περὶ τῶν τριῶν μεσοτήτων
+========================
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Γ΄, κεφ. κη΄–λ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 68–72 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Γʹ, κεφ. κηʹ–λʹ (:cite:`Hultsch I, 68–72 <hultsch-1876>`)
 
 .. container:: greek-text
 

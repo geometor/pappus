@@ -1,5 +1,5 @@
-The Threefold Hierarchy of Loci: Plane, Solid, and Linear
-=========================================================
+Chapters 20–21
+==============
 
 .. rubric:: *Synagoge* Book III, Chapters 20–21 (:cite:`Hultsch I, pp. 54–56 <hultsch-1876>`) · Original English Translation
 

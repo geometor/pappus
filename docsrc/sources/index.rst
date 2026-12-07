@@ -16,9 +16,9 @@ Sources
 Specimen Pages
 --------------
 
-* :doc:`Three Classical Means in a Single Semicircle </synagoge/book_03/prop_01_three_means/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
-* :doc:`Four Constructions for Two Mean Proportionals </synagoge/book_03/cube_duplication/index>` — Opening unit of the compiled Book Codex.
-* :doc:`Golden-Section Specialization in Q(φ) </synagoge/book_03/golden_means/index>` — Synchronized parallel reading unit.
+* :doc:`Book III, Chapters 31–32, 42–44 </synagoge/book_03/prop_01_three_means/index>` — Three classical means in a single semicircle with calibrated ``.euclid-graphic`` vector diagram and interactive element highlights.
+* :doc:`Book III — Preface </synagoge/book_03/preface/index>` — Opening unit of the compiled Book Codex addressed to Pandrosion.
+* :doc:`Book VII, Lemma XIII </synagoge/book_07/prop_139_intersecting_hexagon/index>` — Synchronized four-track reading unit on Pappus's Hexagon Theorem (Proposition 139).
 
 Apparatus Scope
 ---------------

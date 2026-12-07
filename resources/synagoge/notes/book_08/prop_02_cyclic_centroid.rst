@@ -1,6 +1,6 @@
-Proposition 2 · Historical Reception Notes
-==========================================
+Proposition 4 — Notes
+=====================
 
-.. rubric:: Barycentric & Triangle Geometry Significance
+.. rubric:: Barycentric & Triangle Geometry Significance (Commandino Prop. 3)
 
 Prop. 2 is one of the most celebrated invariant theorems of triangle geometry, standing at the foundation of affine centroid preservation and Möbius's barycentric calculus (see ``geometor/etc``).

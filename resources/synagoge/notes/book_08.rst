@@ -1,7 +1,7 @@
 .. _synagoge-b8-notes:
 
-Book VIII · Philological & Mathematical Notes
-=============================================
+Book VIII — Notes
+=================
 
 .. rubric:: Inclined-Plane Statics, Fixed-Aperture Constructions & Alexandrian Engineering
 

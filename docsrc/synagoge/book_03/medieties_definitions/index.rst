@@ -1,15 +1,15 @@
 :order: 4
 :layout: book
 :type: book
-:title: Critique of the Semicircle Claim and Definitions of the Three Medieties
+:title: On the Three Medieties
 :canonical_id: Syn. III.28-30
 :folio: hultsch_1876_vol1:0101
 :folios: hultsch_1876_vol1:0101, hultsch_1876_vol1:0103, hultsch_1876_vol1:0105
-:excerpt: Pappus's critique of an incomplete semicircle construction of the three means, followed by his formal definitions of the arithmetic, geometric, and harmonic medieties.
+:excerpt: Critique of an incomplete semicircle construction of the three means (Chs. 28–29), followed by Pappus's formal definitions of the arithmetic, geometric, and harmonic medieties (Ch. 30).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Critique of the Semicircle Claim and Definitions of the Three Medieties
-=======================================================================
+On the Three Medieties
+======================
 
 .. rubric:: *Synagoge* Book III, Chapters 28–30 (:cite:`Hultsch I, pp. 68–72 <hultsch-1876>`) · Original English Translation
 

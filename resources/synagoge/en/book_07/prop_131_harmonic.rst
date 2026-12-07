@@ -1,7 +1,7 @@
-Proposition 131: Complete-Quadrilateral Harmonic Conjugates
-===========================================================
+Lemma V
+=======
 
-.. rubric:: *Synagoge* Book VII, Proposition 131 / Ch. 199 (:cite:`Hultsch II, pp. 874–876 <hultsch-1877>`, Lemma V to Euclid's *Porisms*) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapter 199, Lemma V to Euclid's *Porisms* / Proposition 131 (:cite:`Hultsch II, pp. 874–876 <hultsch-1877>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_harmonics.svg
    :alt: Synagoge Book VII Proposition 131 — Emergent Harmonic Ranges in the Pappus Configuration

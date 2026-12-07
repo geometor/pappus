@@ -1,19 +1,19 @@
 :order: 3
 :layout: book
 :type: book
-:title: Pappus–Guldinus Centroid Theorem for Solids of Revolution
+:title: Chapters 41–42
 :canonical_id: Syn. VII.40-42
 :folio: hultsch_1877_vol2:0225
 :folios: hultsch_1877_vol2:0225, hultsch_1877_vol2:0227, synagoge:0271
-:excerpt: Universal centroid theorem computing the volume and surface area of solids of revolution from compound ratios of revolving areas and centroid path lengths.
+:excerpt: Pappus–Guldinus centroid theorem computing the volume and surface area of solids of revolution from compound ratios of revolving areas and centroid path lengths.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b7-en-locus-guldin:
 
-Pappus–Guldinus Centroid Theorem for Solids of Revolution
-=========================================================
+Chapters 41–42
+==============
 
-.. rubric:: *Synagoge* Book VII, Chs. 41–42 (:cite:`Hultsch II, pp. 680–682 <hultsch-1877>`) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapters 41–42 (:cite:`Hultsch II, pp. 680–682 <hultsch-1877>`) · Original English Translation
 
 **41.** [Those who look upon these things are in no way puffed up, as were each of the ancients and those who wrote better things; yet I, seeing everyone busied with the rudiments of mathematics and with the matter of inquiries set before them by nature,
 feeling ashamed when I have shown things far superior and bringing much benefit, in order that I may not **42.** depart from the discourse having uttered this with empty hands, will give these things to my readers:

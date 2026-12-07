@@ -1,7 +1,7 @@
-Proposition 2: Cyclic Triangle Centroid Invariance
-==================================================
+Proposition 4
+=============
 
-.. rubric:: *Synagoge* Book VIII, Proposition 2 (:cite:`Hultsch III, pp. 1038–1040 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapter 10, Proposition 4 / Commandino Prop. 3 (:cite:`Hultsch III, pp. 1038–1040 <hultsch:1878>`) · Original English Translation
 
 **10. (IV)** What was deferred shall now be proved. For let ΓΔ be to ΔΘ as ΓΕ is to ΕΚ, and let ΔΕ and ΘΚ be joined cutting each other at :g:`Λ <0048.g1:L>`; [we must prove] that ΘΛ is equal to ΚΛ, and that the ratio of ΔΛ to ΛΕ is compounded of that of ΔΘ to ΘΓ and that of ΓΚ to ΚΕ.
 

@@ -1,17 +1,17 @@
 :order: 5
 :layout: book
 :type: book
-:title: Proposition 9: Equilibrium on the Inclined Plane
+:title: Proposition 10
 :canonical_id: Syn. VIII.9
 :folio: synagoge:0063
 :folios: synagoge:0063, synagoge:0065, synagoge:0067
-:excerpt: Antiquity's sole surviving geometric analysis of equilibrium on an inclined plane, modeling the weight as an overhanging sphere and reducing it to an equivalent lever.
+:excerpt: Equilibrium on the inclined plane (Hultsch Prop. 10 / Commandino Prop. 9): antiquity's sole surviving geometric analysis modeling the weight as an overhanging sphere reduced to an equivalent lever.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 9: Equilibrium on the Inclined Plane
-================================================
+Proposition 10
+==============
 
-.. rubric:: *Synagoge* Book VIII, Proposition 9 (:cite:`Hultsch III, pp. 1054–1058 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 17–18, Proposition 10 / Commandino Prop. 9 (:cite:`Hultsch III, pp. 1054–1058 <hultsch:1878>`) · Original English Translation
 
 .. enunciation::
 

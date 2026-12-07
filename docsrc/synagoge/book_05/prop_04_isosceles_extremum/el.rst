@@ -1,16 +1,16 @@
 :order: 5
 :layout: book
 :type: book
-:title: Πρότασις ε΄ · Τὸ ἰσοσκελὲς τρίγωνον μέγιστον ἐπὶ τῆς αὐτῆς βάσεως
+:title: Πρότασις εʹ
 :canonical_id: Syn. V.4.el
 :folio: hultsch_1876_vol1:0351
 :folios: hultsch_1876_vol1:0351, hultsch_1876_vol1:0353, hultsch_1876_vol1:0355, synagoge:0157
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ε΄ · Τὸ ἰσοσκελὲς τρίγωνον μέγιστον ἐπὶ τῆς αὐτῆς βάσεως
-=================================================================
+Πρότασις εʹ
+===========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ια΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 318–322 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Εʹ, κεφ. ιαʹ (:cite:`Hultsch I, 318–322 <hultsch-1876>`)
 
 .. picture:: 0157.g1.svg
    :alt: Πάππου Συναγωγῆς Ε΄ δ΄ — Τὸ ἰσοσκελὲς τρίγωνον μέγιστον

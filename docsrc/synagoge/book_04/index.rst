@@ -3,8 +3,8 @@
 :navigation: header
 :order: 4
 :nav_title: Book IV
-:breadcrumb_title: Book IV · Area & Arbelos
-:title: Book IV · Generalized Area Theorem & The Arbelos Circle Chain
+:breadcrumb_title: Book IV
+:title: Book IV
 :book_subtitle: Pappus of Alexandria · Synagoge IV (ed. Hultsch I, pp. 176–232; App. IV, pp. 1223–1230)
 :author: Pappus of Alexandria
 :year: c. 340 CE
@@ -14,14 +14,14 @@
 
 .. _synagoge-b4-en:
 
-Book IV · Generalized Area Theorem & The Arbelos Circle Chain
-=============================================================
+Book IV
+=======
 
-.. rubric:: *Μαθηματικὴ Συναγωγή* Δ΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, pp. 176–179, 208–232)
+.. rubric:: *Πάππου Ἀλεξανδρέως Συναγωγῆς Δʹ* — :person:`Pappus of Alexandria <pappus>` (:cite:`Hultsch I, pp. 176–179, 208–232 <hultsch:1876>`)
 
 .. container:: title-page
 
-   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Δ΄**
+   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Δʹ**
    | *PAPPI ALEXANDRINI COLLECTIONIS LIBER QUARTUS*
    |
    | **Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)

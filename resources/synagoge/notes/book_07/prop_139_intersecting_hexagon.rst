@@ -1,7 +1,7 @@
-Proposition 139 · Pascal & Hilbert Commutativity Notes
-======================================================
+Lemma XIII — Notes
+==================
 
-.. rubric:: Philological & Foundational Commentary
+.. rubric:: Proposition 139 — Pascal's Conic Generalization & Hilbert Commutativity
 
 1. Blaise Pascal and the Conic Generalization (1640)
 ----------------------------------------------------

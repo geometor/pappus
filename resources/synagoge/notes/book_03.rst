@@ -1,7 +1,7 @@
 .. _synagoge-b3-notes:
 
-Book III · Philological & Mathematical Notes
-============================================
+Book III — Notes
+================
 
 .. rubric:: Textual Transmission, Reception & Cross-Corpus Commentary
 
@@ -18,8 +18,8 @@ As :cite:`Heath (1921, Vol. II, pp. 367–369) <heath:1921>` and ``geometor/eucl
 1. **Pappus's Canonical Three-in-One Semicircle** (*Chs. 40–43, Hultsch I pp. 80–84*, modeled in :func:`~geometor.pappus.construct_three_means`): Given :math:`AD = a` and :math:`DC = b` contiguous along diameter :math:`AC`, a single perpendicular :math:`DB` and a single altitude :math:`DF \perp OB` exhibit :math:`A = OB`, :math:`G = DB`, and :math:`H = BF` simultaneously on one diagram.
 2. **The Anonymous Craftsman's Tangential Variant** (*Ch. 39, Hultsch I pp. 70–72*): A geometer (*τις*) proposed exhibiting the three means using an external secant and tangent, which Pappus critiques because the presenter omitted the proof of :math:`(a - H) : (H - b) = a : b`.
 
-3. Coordinate Check on the External Harmonic Conjugate :math:`T`
-----------------------------------------------------------------
+3. Coordinate Check on the External Harmonic Conjugate T
+--------------------------------------------------------
 
 With :math:`A = (0, 0)`, :math:`D = (a, 0)`, and :math:`C = (a + b, 0)` (:math:`a < b`), center :math:`O = \left(\frac{a+b}{2}, 0\right)` and :math:`B = (a, \sqrt{ab})`. Since :math:`OB` has vector :math:`\left(\frac{a - b}{2}, \sqrt{ab}\right)`, the circle tangent at :math:`B` perpendicular to :math:`OB` meets :math:`y = 0` at :math:`x_T = -\frac{a(a + b)}{b - a}`. For :math:`(a, b) = (9, 16)`, :math:`x_T = -\frac{225}{7}`, yielding :math:`\operatorname{CR}(A, C; D, T) = -1`.
 

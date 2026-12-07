@@ -1,9 +1,9 @@
 .. _sec-b8-en-inclined-baroulkos:
 
-Center of Gravity and Proposition 1: Triangle Medians
-=====================================================
+Propositions 1–3
+================
 
-.. rubric:: *Synagoge* Book VIII, Chapter 5 & Proposition 1 (:cite:`Hultsch III, pp. 1030–1038 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 5–9, Propositions 1–3 (:cite:`Hultsch III, pp. 1030–1038 <hultsch:1878>`) · Original English Translation
 
 **5.** What the heavy and the light are, and what is the cause of the upward and downward motion of bodies, and what notion "up" and "down" convey and by what boundaries they are defined, need not be stated by us at present, since these matters have been made clear in the mathematical writings by Ptolemy;
 but what the center of gravity of each body is and what it signifies, which is the principle and element of the centrobaric treatise, from which the remaining parts of mechanics also depend, must be stated; for from this, I think, the remaining things studied in the treatise will also be clear.

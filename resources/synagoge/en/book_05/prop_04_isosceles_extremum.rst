@@ -1,7 +1,7 @@
-Proposition 4: Isosceles Triangle Area Extremum
-===============================================
+Proposition 5
+=============
 
-.. rubric:: *Synagoge* Book V, Ch. 11 / Prop. 5 (:cite:`Hultsch I, pp. 318–322 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapter 11, Proposition 5 (:cite:`Hultsch I, pp. 318–322 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

@@ -1,16 +1,16 @@
 :order: 3
 :layout: book
 :type: book
-:title: Proposition 2 · Affine Barycentric Invariance
+:title: Proposition 4 — Summary
 :canonical_id: Syn. VIII.prop2.summary
 :folio: synagoge:0047
 :folios: synagoge:0047, synagoge:0049, synagoge:0048
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 2 · Affine Barycentric Invariance
-=============================================
+Proposition 4 — Summary
+=======================
 
-.. rubric:: Closed-Form Barycentric Identity
+.. rubric:: Deferred Compound-Ratio Lemma for Cyclic Triangle Centroid Invariance
 
 .. math::
 

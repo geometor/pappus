@@ -1,16 +1,16 @@
 :order: 6
 :layout: book
 :type: book
-:title: Golden Means · Algebraic Invariants & SymPy Closure
+:title: Chapter 43 — Corollary · Summary
 :canonical_id: Syn. III.phi.summary
 :folio: hultsch_1876_vol1:0115
 :folios: hultsch_1876_vol1:0115
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Golden Means · Algebraic Invariants & SymPy Closure
-===================================================
+Chapter 43 — Corollary · Summary
+================================
 
-.. rubric:: Symbolic Verification in the Quadratic Field :math:`\mathbb{Q}(\phi)`
+.. rubric:: Golden-Section Specialization in :math:`\mathbb{Q}(\phi)` — Algebraic Invariants & SymPy Closure
 
 In :func:`geometor.pappus.construct_three_means` with parameters :math:`a = 1` and :math:`b = \phi^2`:
 

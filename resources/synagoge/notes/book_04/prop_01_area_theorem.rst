@@ -1,7 +1,7 @@
-Proposition 1 · Historical & Modern Affine Commentary
-=====================================================
+Proposition 1 — Notes
+=====================
 
-.. rubric:: The Evolution from Pythagorean Metric to Affine Area
+.. rubric:: Generalized Area Theorem — Evolution from Pythagorean Metric to Affine Area
 
 1. Generalization Beyond the Pythagorean Theorem
 ------------------------------------------------

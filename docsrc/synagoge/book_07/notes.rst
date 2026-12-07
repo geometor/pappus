@@ -1,13 +1,13 @@
 :layout: book
-:title: Book VII · Philological & Mathematical Notes
+:title: Book VII — Notes
 :order: 91
 :folio: hultsch_1877_vol2:0179
 :folios: hultsch_1877_vol2:0179, synagoge:0269, synagoge:0278
 
 .. _synagoge-b7-notes:
 
-Book VII · Philological & Mathematical Notes
-============================================
+Book VII — Notes
+================
 
 .. rubric:: Textual History & Projective Axiomatics
 

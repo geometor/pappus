@@ -1,7 +1,7 @@
-The Three Means · Symbolic Invariants & Algebraic Decomposition
-===============================================================
+Chapters 31–32, 42–44 — Summary
+===============================
 
-.. rubric:: Structural Decomposition & Model Verification
+.. rubric:: Three Classical Means in a Single Semicircle — Symbolic Invariants & Algebraic Decomposition
 
 1. Constructive Structural Decomposition (Given / Construct / Demonstrate)
 --------------------------------------------------------------------------

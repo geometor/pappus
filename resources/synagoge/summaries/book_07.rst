@@ -1,9 +1,9 @@
 .. _synagoge-b7-summary:
 
-Book VII · Summary & Exact Symbolic Audit
-=========================================
+Book VII — Summary
+==================
 
-.. rubric:: Epistemological Framework & Projective Geometry
+.. rubric:: The Treasury of Analysis & Projective Lemmas — Exact Symbolic Audit
 
 1. Analysis vs. Synthesis (*Hultsch II pp. 634–636*)
 ----------------------------------------------------

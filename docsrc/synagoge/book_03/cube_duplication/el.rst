@@ -1,16 +1,16 @@
 :order: 3
 :layout: book
 :type: book
-:title: Τῶν δύο μέσων ἀνάλογον εὕρεσις · Ἐρατοσθένης, Νικομήδης, Ἥρων καὶ Πάππος
+:title: Κεφάλαια κβʹ–κζʹ
 :canonical_id: Syn. III.22-27.el
 :folio: hultsch_1876_vol1:0089
 :folios: hultsch_1876_vol1:0089, hultsch_1876_vol1:0091, hultsch_1876_vol1:0093, hultsch_1876_vol1:0095, hultsch_1876_vol1:0097, hultsch_1876_vol1:0099, hultsch_1876_vol1:0101
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Τῶν δύο μέσων ἀνάλογον εὕρεσις · Ἐρατοσθένης, Νικομήδης, Ἥρων καὶ Πάππος
-========================================================================
+Κεφάλαια κβʹ–κζʹ
+================
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Γ΄, κεφ. κβ΄–κζ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 56–68 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Γʹ, κεφ. κβʹ–κζʹ (:cite:`Hultsch I, 56–68 <hultsch-1876>`)
 
 .. container:: greek-text
 

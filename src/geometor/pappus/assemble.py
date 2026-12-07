@@ -35,7 +35,7 @@ try:
         FolioRecord,
         audit_edition_structure,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -46,7 +46,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         FolioRecord,
         audit_edition_structure,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
@@ -711,8 +711,8 @@ def assemble_edition(
         canon_not = str(umeta.get("canonical_id_notes") or f"{canon_id}.notes")
         title_en = str(umeta.get("title_en") or canon_id)
         title_el = str(umeta.get("title_el") or title_en)
-        title_sum = str(umeta.get("title_summary") or f"{title_en} · Summary")
-        title_not = str(umeta.get("title_notes") or f"{title_en} · Notes")
+        title_sum = str(umeta.get("title_summary") or f"{title_en} — Summary")
+        title_not = str(umeta.get("title_notes") or f"{title_en} — Notes")
         rubric_el = str(umeta.get("rubric_el") or "")
         excerpt = str(umeta.get("excerpt") or "")
         pages_str = str(umeta.get("pages") or "")
@@ -815,7 +815,7 @@ def assemble_edition(
 
         # Track 4: Scholarly Notes + deterministic GitHub provenance colophon -> notes.rst
         folio_records = _build_folio_records(fids, folios_dir, smap_folios)
-        colophon = render_provenance_table(
+        colophon = render_provenance_colophon(
             folio_records,
             repo_root=root,
             gh_org=GH_ORG,

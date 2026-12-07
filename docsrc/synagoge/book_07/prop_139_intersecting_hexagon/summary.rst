@@ -1,16 +1,16 @@
 :order: 7
 :layout: book
 :type: book
-:title: Proposition 139 · Intersecting Carriers Summary
+:title: Lemma XIII — Summary
 :canonical_id: Syn. VII.139.summary
 :folio: hultsch_1877_vol2:0432
 :folios: hultsch_1877_vol2:0432, synagoge:0415
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 139 · Intersecting Carriers Summary
-===============================================
+Lemma XIII — Summary
+====================
 
-.. rubric:: Exact Symbolic Audit & ``geometor.pappus`` Verification
+.. rubric:: Proposition 139 — Pappus's General Hexagon Collinearity Theorem
 
 .. picture:: /_static/constructions/pappus_hexagon.svg
    :alt: Synagoge Book VII Proposition 139 — Pappus's General Intersecting-Carrier Hexagon Theorem
@@ -28,8 +28,8 @@ Verified identically in :func:`geometor.pappus.verify_pappus_symbolic` over :mat
 
 For canonical carriers :math:`A_0 = (0, 0), A_1 = (2, 0), A_2 = (5, 0)` and :math:`B_0 = (0, 2), B_1 = (2, 3), B_2 = (6, 5)` meeting at :math:`O = (-4, 0)`, the intersections :math:`M_{01} = \left(\frac{4}{5}, \frac{6}{5}\right)`, :math:`M_{20} = \left(\frac{60}{37}, \frac{50}{37}\right)`, and :math:`M_{12} = \left(\frac{10}{3}, \frac{5}{3}\right)` lie on :math:`-7x + 38y = 40`.
 
-2. The Six-Line Steiner Web (:math:`S_3`)
------------------------------------------
+2. The Six-Line Steiner Web (S3)
+--------------------------------
 
 .. picture:: /_static/constructions/pappus_steiner.svg
    :alt: Six S_3 Pappus Lines Concurring at Steiner Star Points S+ and S-

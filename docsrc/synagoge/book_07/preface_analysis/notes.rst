@@ -1,14 +1,14 @@
 :order: 1
 :layout: book
 :type: book
-:title: Preface to Hermodorus · Historical & Canon Notes
+:title: Book VII — Preface · Notes
 :canonical_id: Syn. VII.preface.notes
 :folio: hultsch_1877_vol2:0179
 :folios: hultsch_1877_vol2:0179, hultsch_1877_vol2:0181
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Preface to Hermodorus · Historical & Canon Notes
-================================================
+Book VII — Preface · Notes
+==========================
 
 .. rubric:: The Transmission of Hellenistic Higher Geometry
 

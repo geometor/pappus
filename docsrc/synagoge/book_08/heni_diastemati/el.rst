@@ -1,16 +1,16 @@
 :order: 7
 :layout: book
 :type: book
-:title: Προβλήματα ὀργανικὰ καὶ τὰ ἑνὶ διαστήματι γραφόμενα
+:title: Πρόβλημα ὀργανικὸν ἐπὶ κυλίνδρου
 :canonical_id: Syn. VIII.13-22.el
 :folio: synagoge:0081
 :folios: synagoge:0081, synagoge:0083, synagoge:0085, synagoge:0087, synagoge:0089, synagoge:0091, synagoge:0093, synagoge:0095, synagoge:0099, synagoge:0101, synagoge:0103, synagoge:0105, synagoge:0107
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Προβλήματα ὀργανικὰ καὶ τὰ ἑνὶ διαστήματι γραφόμενα
-===================================================
+Πρόβλημα ὀργανικὸν ἐπὶ κυλίνδρου
+================================
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, κεφ. κζ΄–μα΄ (:cite:`Hultsch III, pp. 1072–1096 <hultsch-1878>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ηʹ, κεφ. κζʹ–μαʹ · Προτάσεις ιγʹ–κβʹ (:cite:`Hultsch III, 1072–1096 <hultsch-1878>`)
 
 .. container:: greek-text
 

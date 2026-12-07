@@ -1,5 +1,5 @@
-Center of Gravity & Prop. 1 · Archimedean Notes
-===============================================
+Propositions 1–3 — Notes
+========================
 
 .. rubric:: Relation to Archimedes's *On the Equilibrium of Planes*
 

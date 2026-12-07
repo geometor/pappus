@@ -1,9 +1,9 @@
 .. _sec-b8-en-preface-gravity:
 
-Preface to Hermodorus: Architectonic Mechanics
-==============================================
+Book VIII — Preface
+===================
 
-.. rubric:: *Synagoge* Book VIII, Preface to Hermodorus, Chapters 1–4 (:cite:`Hultsch III, pp. 1022–1028 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 1–4 (:cite:`Hultsch III, pp. 1022–1028 <hultsch:1878>`) · Original English Translation
 
 *It contains varied and choice mechanical problems.*
 

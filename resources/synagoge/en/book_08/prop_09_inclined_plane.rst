@@ -1,7 +1,7 @@
-Proposition 9: Equilibrium on the Inclined Plane
-================================================
+Proposition 10
+==============
 
-.. rubric:: *Synagoge* Book VIII, Proposition 9 (:cite:`Hultsch III, pp. 1054–1058 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 17–18, Proposition 10 / Commandino Prop. 9 (:cite:`Hultsch III, pp. 1054–1058 <hultsch:1878>`) · Original English Translation
 
 .. enunciation::
 

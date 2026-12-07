@@ -1,14 +1,14 @@
 :order: 6
 :layout: book
 :type: book
-:title: Propositions 6–7 · Commentary Notes
+:title: Propositions 6–7 — Notes
 :canonical_id: Syn. V.6.notes
 :folio: hultsch_1876_vol1:0355
 :folios: hultsch_1876_vol1:0355, hultsch_1876_vol1:0357, hultsch_1876_vol1:0359, hultsch_1876_vol1:0361, synagoge:0154
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Propositions 6–7 · Commentary Notes
-===================================
+Propositions 6–7 — Notes
+========================
 
 .. rubric:: Preparation for Equiangularity (Prop. 10)
 

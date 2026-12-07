@@ -1,9 +1,9 @@
 .. _synagoge-b8-summary:
 
-Book VIII · Summary & Exact Symbolic Audit
-==========================================
+Book VIII — Summary
+===================
 
-.. rubric:: Structural Division of Book VIII & ``geometor.pappus`` Symbolic Audit
+.. rubric:: Architectonic Mechanics & Inscribed Hexagons — Exact Symbolic Audit
 
 * **Architectonic Division (*Hultsch III pp. 1022–1028*)**: Mechanics unifies theoretical geometry (*λογικόν*) and manual fabrication (*χειρουργικόν*).
 * **Centers of Gravity & Centroid Invariance (*Hultsch III pp. 1030–1048*)**: Intrinsic mechanical suspension definition and cyclic side-subdivision invariance (Prop. 2).

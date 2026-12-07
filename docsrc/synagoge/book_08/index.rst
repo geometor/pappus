@@ -3,8 +3,8 @@
 :navigation: header
 :order: 8
 :nav_title: Book VIII
-:breadcrumb_title: Book VIII · Architectonic Mechanics
-:title: Book VIII · Architectonic Mechanics & Inscribed Hexagons
+:breadcrumb_title: Book VIII
+:title: Book VIII
 :book_subtitle: Pappus of Alexandria · Synagoge VIII (ed. Hultsch III, pp. 1022–1102)
 :author: Pappus of Alexandria
 :year: c. 340 CE
@@ -14,14 +14,14 @@
 
 .. _synagoge-b8-en:
 
-Book VIII · Architectonic Mechanics & Inscribed Hexagons
-========================================================
+Book VIII
+=========
 
-.. rubric:: *Μαθηματικὴ Συναγωγή* Η΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1878>` (Vol. III, pp. 1022–1102)
+.. rubric:: *Πάππου Ἀλεξανδρέως Συναγωγῆς Ηʹ* — “Contains varied and choice mechanical problems” (:cite:`Hultsch III, pp. 1022–1102 <hultsch:1878>`)
 
 .. container:: title-page
 
-   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Η΄**
+   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ηʹ**
    | *PAPPI ALEXANDRINI COLLECTIONIS LIBER OCTAVUS*
    |
    | **Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)
@@ -37,7 +37,7 @@ Book VIII · Architectonic Mechanics & Inscribed Hexagons
 
 .. note::
 
-   **Edition Track (English)**: Complete critical English edition of Book VIII's mechanical and instrumental treatises: the Preface to Hermodorus, Center of Gravity & Triangle Medians (Prop. 1), Cyclic Centroid Invariance (Prop. 2), Similar Centroid Triangles (Prop. 3), the Inclined Plane (Prop. 9), Hero's *Baroulkos* gear train (Props. 10–11), Single-Compass Constructions, and Seven Congruent Regular Hexagons in a Circle (Prop. 23). Switch tracks above for **Greek (Hultsch 1878)**, **Summary**, or **Notes**.
+   **Edition Track (English)**: Complete critical English edition of Book VIII's mechanical and instrumental treatises: the Preface to Hermodorus (Chs. 1–4), Center of Gravity & Triangle Centroid Invariance (Ch. 5, Props. 1–3), Compound-Ratio Lemma (Prop. 4 / Commandino Prop. 3), Polygon Statics (Props. 5–8), the Inclined Plane (Prop. 10 / Commandino Prop. 9), Hero's *Baroulkos* gear train and Instrumental Cube Duplication (Props. 11–12 / Commandino Props. 10–11), Instrumental Problem on a Cylinder and Single-Compass Constructions (Props. 13–22), and Seven Congruent Regular Hexagons in a Circle (Props. 23–24). Switch tracks above for **Greek (Hultsch 1878)**, **Summary**, or **Notes**.
 
 ----
 

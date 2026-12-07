@@ -1,17 +1,17 @@
 :order: 6
 :layout: book
 :type: book
-:title: Propositions 6–7: Similar Right & Isosceles Triangle Sums
+:title: Propositions 6–7
 :canonical_id: Syn. V.6
 :folio: hultsch_1876_vol1:0355
 :folios: hultsch_1876_vol1:0355, hultsch_1876_vol1:0357, hultsch_1876_vol1:0359, hultsch_1876_vol1:0361, synagoge:0154
-:excerpt: Lemma on the sum of similar right-angled triangles and proof that two similar isosceles triangles exceed two dissimilar isoperimetric isosceles triangles on the same bases.
+:excerpt: Lemma on the sum of similar right-angled triangles (Prop. 6) and proof that two similar isosceles triangles exceed two dissimilar isoperimetric isosceles triangles on the same bases (Prop. 7).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Propositions 6–7: Similar Right & Isosceles Triangle Sums
-=========================================================
+Propositions 6–7
+================
 
-.. rubric:: *Synagoge* Book V, Chs. 12–14 (:cite:`Hultsch I, pp. 322–328 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapters 12–14, Propositions 6–7 (:cite:`Hultsch I, pp. 322–328 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

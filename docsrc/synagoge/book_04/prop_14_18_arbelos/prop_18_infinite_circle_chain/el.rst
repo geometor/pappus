@@ -1,16 +1,16 @@
 :order: 5
 :layout: book
 :type: book
-:title: Πρότασις ιη΄ · Ἡ ἐπὶ τὸ ἄπειρον ἐπαγωγὴ τῶν κύκλων
+:title: Πρότασις ιηʹ
 :canonical_id: Syn. IV.18.el
 :folio: hultsch_1876_vol1:0257
 :folios: hultsch_1876_vol1:0257, hultsch_1876_vol1:0259, hultsch_1876_vol1:0261, hultsch_1876_vol1:0263
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ιη΄ · Ἡ ἐπὶ τὸ ἄπειρον ἐπαγωγὴ τῶν κύκλων
-==================================================
+Πρότασις ιηʹ
+============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. κϛ΄–κζ΄ · Πρότασις ιη΄ (:cite:`Hultsch I, pp. 224–230 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δʹ, κεφ. κϛʹ–κζʹ (:cite:`Hultsch I, 224–230 <hultsch-1876>`)
 
 .. picture:: /_static/constructions/pappus_arbelos_chain.svg
    :alt: Πάππου Συναγωγῆς Δ΄ ιη΄ — Κύκλοι ἐφαπτόμενοι ἐν τῷ ἀρβήλῳ

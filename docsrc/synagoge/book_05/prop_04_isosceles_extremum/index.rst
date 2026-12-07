@@ -1,17 +1,17 @@
 :order: 5
 :layout: book
 :type: book
-:title: Proposition 4: Isosceles Triangle Area Extremum
+:title: Proposition 5
 :canonical_id: Syn. V.4
 :folio: hultsch_1876_vol1:0351
 :folios: hultsch_1876_vol1:0351, hultsch_1876_vol1:0353, hultsch_1876_vol1:0355, synagoge:0157
-:excerpt: Proof that among triangles upon the same base having equal sum of the other two sides, the isosceles triangle is greatest, and the more isosceles is always greater.
+:excerpt: Isosceles triangle area extremum: proof that among triangles upon the same base having equal sum of the other two sides, the isosceles triangle is greatest, and the more isosceles is always greater.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 4: Isosceles Triangle Area Extremum
-===============================================
+Proposition 5
+=============
 
-.. rubric:: *Synagoge* Book V, Ch. 11 / Prop. 5 (:cite:`Hultsch I, pp. 318–322 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapter 11, Proposition 5 (:cite:`Hultsch I, pp. 318–322 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

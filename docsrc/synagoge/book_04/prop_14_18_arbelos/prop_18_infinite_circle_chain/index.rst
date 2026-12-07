@@ -1,17 +1,17 @@
 :order: 5
 :layout: book
 :type: book
-:title: Proposition 18: Induction for the Infinite Circle Chain
+:title: Proposition 18
 :canonical_id: Syn. IV.18
 :folio: hultsch_1876_vol1:0257
 :folios: hultsch_1876_vol1:0257, hultsch_1876_vol1:0259, hultsch_1876_vol1:0261, hultsch_1876_vol1:0263
 :excerpt: Complete inductive proof of the endless tangent circle chain in the arbelos (y_n = n * d_n), exact rational coordinates for (r1, r2) = (2, 1), and the focal ellipse of centers.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 18: Induction for the Infinite Circle Chain
-=======================================================
+Proposition 18
+==============
 
-.. rubric:: *Synagoge* Book IV, Chs. 26–27 / Prop. 18 (:cite:`Hultsch I, pp. 224–230 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapters 26–27, Proposition 18 (:cite:`Hultsch I, pp. 224–230 <hultsch-1876>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_arbelos_chain.svg
    :alt: Synagoge Book IV Proposition 18 — Pappus's Arbelos Tangent Circle Chain (y_n = n d_n)

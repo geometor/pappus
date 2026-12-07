@@ -1,17 +1,17 @@
 :order: 5
 :layout: book
 :type: book
-:title: Proposition 131: Complete-Quadrilateral Harmonic Conjugates
+:title: Lemma V
 :canonical_id: Syn. VII.131
 :folio: hultsch_1877_vol2:0420
 :folios: hultsch_1877_vol2:0420, hultsch_1877_vol2:0422, synagoge:0281
-:excerpt: Lemma V to Euclid's Porisms: straightedge construction of the fourth harmonic conjugate from a complete quadrilateral and the 81 emergent collinear harmonic tetrads.
+:excerpt: Book VII, Proposition 131 (Lemma V to Euclid's Porisms): straightedge construction of the fourth harmonic conjugate from a complete quadrilateral and the 81 emergent collinear harmonic tetrads.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 131: Complete-Quadrilateral Harmonic Conjugates
-===========================================================
+Lemma V
+=======
 
-.. rubric:: *Synagoge* Book VII, Proposition 131 / Ch. 199 (:cite:`Hultsch II, pp. 874–876 <hultsch-1877>`, Lemma V to Euclid's *Porisms*) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapter 199, Lemma V to Euclid's *Porisms* / Proposition 131 (:cite:`Hultsch II, pp. 874–876 <hultsch-1877>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_harmonics.svg
    :alt: Synagoge Book VII Proposition 131 — Emergent Harmonic Ranges in the Pappus Configuration

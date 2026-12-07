@@ -1,7 +1,7 @@
-Proposition 138 · Parallel Hexagon Summary
-==========================================
+Lemma XII — Summary
+===================
 
-.. rubric:: Exact Symbolic Audit & ``geometor.pappus`` Verification
+.. rubric:: Proposition 138 — Pappus Hexagon Theorem on Parallel Carriers
 
 .. picture:: /_static/constructions/pappus_parallel_steiner.svg
    :alt: Synagoge Book VII Proposition 138 — Parallel Carriers and Even Steiner Point S+ = (90/73, 38/73)

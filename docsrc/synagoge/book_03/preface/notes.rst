@@ -1,16 +1,16 @@
 :order: 1
 :layout: book
 :type: book
-:title: Address to Pandrosion · Philological & Textual Notes
+:title: Book III — Preface · Notes
 :canonical_id: Syn. III.1.notes
 :folio: hultsch_1876_vol1:0063
 :folios: hultsch_1876_vol1:0063, hultsch_1876_vol1:0065
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Address to Pandrosion · Philological & Textual Notes
-====================================================
+Book III — Preface · Notes
+==========================
 
-.. rubric:: Manuscript Transmission & Historical Persona
+.. rubric:: Address to Pandrosion — Manuscript Transmission & Historical Persona
 
 1. Pandrosion of Alexandria
 ---------------------------

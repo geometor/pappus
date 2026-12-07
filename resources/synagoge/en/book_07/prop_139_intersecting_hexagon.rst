@@ -1,9 +1,9 @@
 .. _sec-b7-en-hexagon-theorems:
 
-Proposition 139: Pappus's General Hexagon Collinearity Theorem
-==============================================================
+Lemma XIII
+==========
 
-.. rubric:: *Synagoge* Book VII, Proposition 139 / Ch. 207 (:cite:`Hultsch II, p. 886 <hultsch-1877>`, Lemma XIII to Euclid's *Porisms*) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapter 207, Lemma XIII to Euclid's *Porisms* / Proposition 139 (:cite:`Hultsch II, p. 886 <hultsch-1877>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_hexagon.svg
    :alt: Synagoge Book VII Proposition 139 — Pappus's General Intersecting-Carrier Hexagon Theorem

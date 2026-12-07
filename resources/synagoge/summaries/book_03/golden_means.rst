@@ -1,7 +1,7 @@
-Golden Means · Algebraic Invariants & SymPy Closure
-===================================================
+Chapter 43 — Corollary · Summary
+================================
 
-.. rubric:: Symbolic Verification in the Quadratic Field :math:`\mathbb{Q}(\phi)`
+.. rubric:: Golden-Section Specialization in :math:`\mathbb{Q}(\phi)` — Algebraic Invariants & SymPy Closure
 
 In :func:`geometor.pappus.construct_three_means` with parameters :math:`a = 1` and :math:`b = \phi^2`:
 

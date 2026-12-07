@@ -1,7 +1,7 @@
-Definitions of the Three Medieties · Summary
-============================================
+On the Three Medieties — Summary
+================================
 
-.. rubric:: Characteristic Difference Ratios
+.. rubric:: Critique of the Semicircle Claim & Characteristic Difference Ratios of the Three Medieties
 
 * Arithmetic: :math:`\frac{a - A}{A - b} = \frac{a}{a} \implies A = \frac{a + b}{2}`.
 * Geometric: :math:`\frac{a - G}{G - b} = \frac{a}{G} \implies G = \sqrt{ab}`.

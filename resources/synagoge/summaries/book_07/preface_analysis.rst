@@ -1,7 +1,7 @@
-Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary
-================================================================
+Book VII — Preface · Summary
+============================
 
-.. rubric:: The Alexandrian Analytical Method
+.. rubric:: Preface to Hermodorus: Analysis, Synthesis & The Thirty-Three Books of the Treasury of Analysis
 
 1. The Two Movements of Mathematical Reasoning
 ----------------------------------------------

@@ -1,16 +1,16 @@
 :order: 1
 :layout: book
 :type: book
-:title: Πρότασις ιδ΄ · Ἡ ἀρχαία πρότασις περὶ τοῦ ἀρβήλου
+:title: Πρότασις ιδʹ
 :canonical_id: Syn. IV.14.el
 :folio: hultsch_1876_vol1:0241
 :folios: hultsch_1876_vol1:0241
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ιδ΄ · Ἡ ἀρχαία πρότασις περὶ τοῦ ἀρβήλου
-=================================================
+Πρότασις ιδʹ
+============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. ιθ΄ · Πρότασις ιδ΄ (:cite:`Hultsch I, p. 208 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δʹ, κεφ. ιθʹ (:cite:`Hultsch I, 208 <hultsch-1876>`)
 
 .. container:: greek-text
 

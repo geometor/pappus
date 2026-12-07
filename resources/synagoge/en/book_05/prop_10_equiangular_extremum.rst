@@ -1,7 +1,7 @@
-Propositions 8–10: Equilateral & Equiangular Polygon Extremum
-=============================================================
+Propositions 8–10
+=================
 
-.. rubric:: *Synagoge* Book V, Chs. 15–19 (:cite:`Hultsch I, pp. 328–334 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapters 15–19, Propositions 8–10 (:cite:`Hultsch I, pp. 328–334 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

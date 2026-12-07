@@ -1,16 +1,16 @@
 :order: 6
 :layout: book
 :type: book
-:title: Proposition 138 · Parallel Hexagon Summary
+:title: Lemma XII — Summary
 :canonical_id: Syn. VII.138.summary
 :folio: hultsch_1877_vol2:0430
 :folios: hultsch_1877_vol2:0430, synagoge:0276
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 138 · Parallel Hexagon Summary
-==========================================
+Lemma XII — Summary
+===================
 
-.. rubric:: Exact Symbolic Audit & ``geometor.pappus`` Verification
+.. rubric:: Proposition 138 — Pappus Hexagon Theorem on Parallel Carriers
 
 .. picture:: /_static/constructions/pappus_parallel_steiner.svg
    :alt: Synagoge Book VII Proposition 138 — Parallel Carriers and Even Steiner Point S+ = (90/73, 38/73)

@@ -1,19 +1,19 @@
 :order: 7
 :layout: book
 :type: book
-:title: Proposition 139: Pappus's General Hexagon Collinearity Theorem
+:title: Lemma XIII
 :canonical_id: Syn. VII.139
 :folio: hultsch_1877_vol2:0432
 :folios: hultsch_1877_vol2:0432, synagoge:0415
-:excerpt: Lemma XIII to Euclid's Porisms: the celebrated general Pappus Hexagon Theorem on two intersecting carrier lines, generating the 6-line S_3 Steiner configuration.
+:excerpt: Book VII, Proposition 139 (Lemma XIII to Euclid's Porisms): Pappus's celebrated general Hexagon Collinearity Theorem on two intersecting carrier lines, generating the 6-line S_3 Steiner configuration.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b7-en-hexagon-theorems:
 
-Proposition 139: Pappus's General Hexagon Collinearity Theorem
-==============================================================
+Lemma XIII
+==========
 
-.. rubric:: *Synagoge* Book VII, Proposition 139 / Ch. 207 (:cite:`Hultsch II, p. 886 <hultsch-1877>`, Lemma XIII to Euclid's *Porisms*) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapter 207, Lemma XIII to Euclid's *Porisms* / Proposition 139 (:cite:`Hultsch II, p. 886 <hultsch-1877>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_hexagon.svg
    :alt: Synagoge Book VII Proposition 139 — Pappus's General Intersecting-Carrier Hexagon Theorem

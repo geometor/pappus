@@ -1,19 +1,19 @@
 :order: 4
 :layout: book
 :type: book
-:title: Proposition 129: Cross-Ratio Invariance Across Central Projection
+:title: Lemma III
 :canonical_id: Syn. VII.129
 :folio: hultsch_1877_vol2:0416
 :folios: hultsch_1877_vol2:0416, hultsch_1877_vol2:0418, synagoge:0276, synagoge:0278
-:excerpt: Lemma III to Euclid's Porisms: if four concurrent rays cut two transversals, the compound ratio (cross-ratio) of four collinear points is strictly invariant under central projection.
+:excerpt: Book VII, Proposition 129 (Lemma III to Euclid's Porisms): cross-ratio invariance across central projection — four concurrent rays preserve the compound ratio of four collinear points across any two transversals.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b7-en-cross-ratio:
 
-Proposition 129: Cross-Ratio Invariance Across Central Projection
-=================================================================
+Lemma III
+=========
 
-.. rubric:: *Synagoge* Book VII, Proposition 129 / Chs. 196–197 (:cite:`Hultsch II, pp. 870–872 <hultsch-1877>`, Lemma III to Euclid's *Porisms*) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapters 196–197, Lemma III to Euclid's *Porisms* / Proposition 129 (:cite:`Hultsch II, pp. 870–872 <hultsch-1877>`) · Original English Translation
 
 .. enunciation::
 

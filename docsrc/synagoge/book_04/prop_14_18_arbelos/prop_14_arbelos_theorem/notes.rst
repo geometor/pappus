@@ -1,16 +1,16 @@
 :order: 1
 :layout: book
 :type: book
-:title: Proposition 14 · Historical Provenance Notes
+:title: Proposition 14 — Notes
 :canonical_id: Syn. IV.14.notes
 :folio: hultsch_1876_vol1:0241
 :folios: hultsch_1876_vol1:0241
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 14 · Historical Provenance Notes
-============================================
+Proposition 14 — Notes
+======================
 
-.. rubric:: The Phrase "Arbelos" & Ancient Precedents
+.. rubric:: The Phrase "Arbelos" & Ancient Archimedean Precedents
 
 :person:`Pappus <pappus>` emphasizes the antiquity (*ἐν τισιν ἀρχαία πρότασις*) of the circle-chain theorem on the :term:`arbelos <arbelos>`, pointing back to the Hellenistic tradition of :person:`Archimedes <archimedes>` (:cite:`Book of Lemmas <archimedes-method-spirals>`).
 

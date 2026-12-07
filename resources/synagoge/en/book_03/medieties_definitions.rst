@@ -1,5 +1,5 @@
-Critique of the Semicircle Claim and Definitions of the Three Medieties
-=======================================================================
+On the Three Medieties
+======================
 
 .. rubric:: *Synagoge* Book III, Chapters 28–30 (:cite:`Hultsch I, pp. 68–72 <hultsch-1876>`) · Original English Translation
 

@@ -34,7 +34,7 @@ Mathematical Collection
    | **MATHEMATICAL COLLECTION (SYNAGOGE)**
    | *(Μαθηματικὴ Συναγωγή / Collectio Mathematica)*
    | Books III, IV, V, VII & VIII · 5 Books · 35 Atomic Units
-   | Critical Greek Text of Friedrich Hultsch (:cite:`1876–1878 <hultsch:1876>`) & Commandino Latin Collation (:cite:`1558 <commandino:1588>`)
+   | Critical Greek Text of Friedrich Hultsch (:cite:`1876–1878 <hultsch:1876>`) & Commandino Latin Collation (:cite:`1588 <commandino:1588>`)
    | Original English Translation, Analytical Summaries & Exact Symbolic Models
 
 ----

@@ -1,7 +1,7 @@
-Address to Pandrosion · Philological & Textual Notes
-====================================================
+Book III — Preface · Notes
+==========================
 
-.. rubric:: Manuscript Transmission & Historical Persona
+.. rubric:: Address to Pandrosion — Manuscript Transmission & Historical Persona
 
 1. Pandrosion of Alexandria
 ---------------------------

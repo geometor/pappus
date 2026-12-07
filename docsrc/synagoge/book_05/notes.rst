@@ -1,15 +1,15 @@
 :layout: book
-:title: Book V · Philological & Mathematical Notes
+:title: Book V — Notes
 :order: 91
 :folio: hultsch_1876_vol1:0337
 :folios: hultsch_1876_vol1:0337, synagoge:0246, synagoge:0250
 
 .. _synagoge-b5-notes:
 
-Book V · Philological & Mathematical Notes
-==========================================
+Book V — Notes
+==============
 
-.. rubric:: Historical Reception & Transmission
+.. rubric:: Historical Reception & Transmission of Zenodorus's Isoperimetric Treatise
 
 1. Transmission of Zenodorus's Lost Treatise
 --------------------------------------------

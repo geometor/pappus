@@ -1,19 +1,19 @@
 :order: 2
 :layout: book
 :type: book
-:title: Center of Gravity and Proposition 1: Triangle Medians
+:title: Propositions 1–3
 :canonical_id: Syn. VIII.5-10
 :folio: synagoge:0039
 :folios: synagoge:0039, synagoge:0041, synagoge:0043, synagoge:0045, synagoge:0047
-:excerpt: Pappus's purely geometric suspension definition of the center of gravity (Ch. 5) and Proposition 1 proving centroid properties via triangle medians.
+:excerpt: Geometric suspension definition of the center of gravity (Ch. 5) and Propositions 1–3 (Chs. 6–9) proving centroid existence and cyclic triangle centroid invariance via medians.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b8-en-inclined-baroulkos:
 
-Center of Gravity and Proposition 1: Triangle Medians
-=====================================================
+Propositions 1–3
+================
 
-.. rubric:: *Synagoge* Book VIII, Chapter 5 & Proposition 1 (:cite:`Hultsch III, pp. 1030–1038 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 5–9, Propositions 1–3 (:cite:`Hultsch III, pp. 1030–1038 <hultsch:1878>`) · Original English Translation
 
 **5.** What the heavy and the light are, and what is the cause of the upward and downward motion of bodies, and what notion "up" and "down" convey and by what boundaries they are defined, need not be stated by us at present, since these matters have been made clear in the mathematical writings by Ptolemy;
 but what the center of gravity of each body is and what it signifies, which is the principle and element of the centrobaric treatise, from which the remaining parts of mechanics also depend, must be stated; for from this, I think, the remaining things studied in the treatise will also be clear.

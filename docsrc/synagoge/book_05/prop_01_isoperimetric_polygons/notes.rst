@@ -1,14 +1,14 @@
 :order: 2
 :layout: book
 :type: book
-:title: Proposition 1 · Historical Commentary Notes
+:title: Proposition 1 — Notes
 :canonical_id: Syn. V.1.notes
 :folio: hultsch_1876_vol1:0341
 :folios: hultsch_1876_vol1:0341, hultsch_1876_vol1:0343
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 1 · Historical Commentary Notes
-===========================================
+Proposition 1 — Notes
+=====================
 
 .. rubric:: Zenodorus's Theorem & Apothem Comparison
 

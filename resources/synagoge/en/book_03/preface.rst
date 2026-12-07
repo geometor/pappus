@@ -1,7 +1,7 @@
 .. _sec-b3-en-pandrosion-hierarchy:
 
-Address to Pandrosion: Theorem, Problem, and Diorismos
-======================================================
+Book III — Preface
+==================
 
 .. rubric:: *Synagoge* Book III, Chapter 1 (:cite:`Hultsch I, pp. 30–32 <hultsch-1876>`) · Original English Translation
 

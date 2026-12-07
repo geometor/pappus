@@ -1,7 +1,7 @@
-Proposition 1 · Exact Symbolic Invariants & 10-Variable Ring
-============================================================
+Proposition 1 — Summary
+=======================
 
-.. rubric:: Algebraic Geometry & Exact Shear Verification
+.. rubric:: Generalized Parallelogram Area Theorem — Exact Symbolic Invariants & 10-Variable Ring
 
 1. Constructive Structural Decomposition (Given / Construct / Demonstrate)
 --------------------------------------------------------------------------

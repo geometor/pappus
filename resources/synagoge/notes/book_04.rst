@@ -1,7 +1,7 @@
 .. _synagoge-b4-notes:
 
-Book IV · Philological & Mathematical Notes
-===========================================
+Book IV — Notes
+===============
 
 .. rubric:: Historical Reception, Transmission & Higher Curves
 

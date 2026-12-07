@@ -1,16 +1,16 @@
 :order: 5
 :layout: book
 :type: book
-:title: Πρότασις ρλα΄ · Ἁρμονικὴ τομὴ ἐπὶ τετραπλεύρου
+:title: Λῆμμα εʹ
 :canonical_id: Syn. VII.131.el
 :folio: hultsch_1877_vol2:0420
 :folios: hultsch_1877_vol2:0420, hultsch_1877_vol2:0422, synagoge:0281
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ρλα΄ · Ἁρμονικὴ τομὴ ἐπὶ τετραπλεύρου
-==============================================
+Λῆμμα εʹ
+========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. ρϟθ΄, Πρότασις ρλα΄ (:cite:`Hultsch II, pp. 874–876 <hultsch-1877>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. ρϟθʹ · Εἰς τὰ Εὐκλείδου πορίσματα (:cite:`Hultsch II, 874–876 <hultsch-1877>`)
 
 .. picture:: 0281.g1.svg
    :alt: Πάππου Συναγωγῆς Ζ΄ ρλα΄ — Εὐθεῖαι ἁρμονικῶς τεμνόμεναι

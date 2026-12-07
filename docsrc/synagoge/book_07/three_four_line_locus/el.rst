@@ -1,16 +1,16 @@
 :order: 2
 :layout: book
 :type: book
-:title: Ὁ ἐπὶ τρεῖς, τέσσαρας καὶ πλείους γραμμὰς τόπος
+:title: Κεφάλαια λγʹ–μʹ
 :canonical_id: Syn. VII.36-39.el
 :folio: hultsch_1877_vol2:0221
 :folios: hultsch_1877_vol2:0221, hultsch_1877_vol2:0223, hultsch_1877_vol2:0225
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Ὁ ἐπὶ τρεῖς, τέσσαρας καὶ πλείους γραμμὰς τόπος
-===============================================
+Κεφάλαια λγʹ–μʹ
+===============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. λγ΄–μ΄ (:cite:`Hultsch II, pp. 676–680 <hultsch-1877>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. λγʹ–μʹ (:cite:`Hultsch II, 676–680 <hultsch-1877>`)
 
 .. container:: greek-text
 

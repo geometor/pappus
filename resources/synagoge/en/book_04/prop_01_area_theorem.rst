@@ -1,9 +1,9 @@
 .. _sec-b4-en-area-theorem:
 
-Proposition 1: Generalized Parallelogram Area Theorem
-=====================================================
+Proposition 1
+=============
 
-.. rubric:: *Synagoge* Book IV, Ch. 1 / Prop. 1 (:cite:`Hultsch I, pp. 176–178 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapter 1, Proposition 1 (:cite:`Hultsch I, pp. 176–178 <hultsch-1876>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_area_theorem.svg
    :alt: Synagoge Book IV Proposition 1 — Pappus's Parallelogram Area Theorem on a Scalene Triangle

@@ -1,9 +1,9 @@
 .. _sec-b7-en-cross-ratio:
 
-Proposition 129: Cross-Ratio Invariance Across Central Projection
-=================================================================
+Lemma III
+=========
 
-.. rubric:: *Synagoge* Book VII, Proposition 129 / Chs. 196–197 (:cite:`Hultsch II, pp. 870–872 <hultsch-1877>`, Lemma III to Euclid's *Porisms*) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapters 196–197, Lemma III to Euclid's *Porisms* / Proposition 129 (:cite:`Hultsch II, pp. 870–872 <hultsch-1877>`) · Original English Translation
 
 .. enunciation::
 

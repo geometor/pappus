@@ -1,9 +1,9 @@
 .. _synagoge-b5-notes:
 
-Book V · Philological & Mathematical Notes
-==========================================
+Book V — Notes
+==============
 
-.. rubric:: Historical Reception & Transmission
+.. rubric:: Historical Reception & Transmission of Zenodorus's Isoperimetric Treatise
 
 1. Transmission of Zenodorus's Lost Treatise
 --------------------------------------------

@@ -3,8 +3,8 @@
 :navigation: header
 :order: 7
 :nav_title: Book VII
-:breadcrumb_title: Book VII · Treasury of Analysis
-:title: Book VII · The Treasury of Analysis & Projective Lemmas
+:breadcrumb_title: Book VII
+:title: Book VII
 :book_subtitle: Pappus of Alexandria · Synagoge VII (ed. Hultsch II, pp. 634–894; App. IV, pp. 1257–1276)
 :author: Pappus of Alexandria
 :year: c. 340 CE
@@ -14,14 +14,14 @@
 
 .. _synagoge-b7-en:
 
-Book VII · The Treasury of Analysis & Projective Lemmas
-=======================================================
+Book VII
+========
 
-.. rubric:: *Μαθηματικὴ Συναγωγή* Ζ΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1877>` (Vol. II, pp. 634–688, 868–894)
+.. rubric:: *Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ* — “Contains lemmas to the Domain of Analysis” (:cite:`Hultsch II, pp. 634–688, 868–894 <hultsch:1877>`)
 
 .. container:: title-page
 
-   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ζ΄**
+   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ζʹ**
    | *PAPPI ALEXANDRINI COLLECTIONIS LIBER SEPTIMUS*
    |
    | **Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)

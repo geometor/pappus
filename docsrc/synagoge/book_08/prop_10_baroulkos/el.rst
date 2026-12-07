@@ -1,16 +1,16 @@
 :order: 6
 :layout: book
 :type: book
-:title: Προτάσεις ι΄–ια΄ · Ὁ Βαρουλκὸς τοῦ Ἥρωνος καὶ αἱ πέντε δυνάμεις
+:title: Προτάσεις ιαʹ–ιβʹ
 :canonical_id: Syn. VIII.10-11.el
 :folio: synagoge:0069
 :folios: synagoge:0069, synagoge:0071, synagoge:0073, synagoge:0075, synagoge:0077, synagoge:0079, synagoge:0081, synagoge:0065, synagoge:0074
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Προτάσεις ι΄–ια΄ · Ὁ Βαρουλκὸς τοῦ Ἥρωνος καὶ αἱ πέντε δυνάμεις
-===============================================================
+Προτάσεις ιαʹ–ιβʹ
+=================
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, Προτάσεις ι΄–ια΄ (:cite:`Hultsch III, pp. 1060–1068 <hultsch:1878>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ηʹ, κεφ. ιθʹ–κϛʹ (:cite:`Hultsch III, 1060–1072 <hultsch:1878>`)
 
 .. picture:: 0071.g1.svg
    :alt: Πάππου Συναγωγῆς Η΄ ι΄ — Ὁ Βαρουλκὸς τοῦ Ἥρωνος (διανυσματικὸν σχῆμα)

@@ -1,9 +1,9 @@
 .. _sec-b3-en-golden-semicircle:
 
-Golden-Section Specialization in :math:`\mathbb{Q}(\phi)`
-=========================================================
+Chapter 43 — Corollary
+======================
 
-.. rubric:: Modern Geometric Synthesis · Algebraic Invariants in the Golden Field
+.. rubric:: *Synagoge* Book III, Chapter 43 (:cite:`Hultsch I, p. 82 <hultsch-1876>`) · Extreme and Mean Ratio Corollary
 
 When the diameter segments stand in the square of the golden ratio, :math:`a = 1` and :math:`b = \phi^2 = \phi + 1` (where :math:`\phi = \frac{1 + \sqrt{5}}{2}`), the total diameter has length :math:`1 + \phi^2 = \phi + 2 = \sqrt{5}\,\phi`, and Pappus's semicircle exhibits algebraic closure over :math:`\mathbb{Q}(\phi)`:
 
