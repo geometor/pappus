@@ -1,3 +1,10 @@
+0.3.1 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Verified all 35 units and 5 book hubs across Books III, IV, V, VII, and VIII directly against the 300-DPI Hultsch (1876–1878) Vol. I–III Greek/Latin scans, removing ``:math:\mathbb{Q}(\phi)``, invented neo-Greek subtitles, and modern algebraic H1 glosses, standardizing Greek keraia numerals (``ʹ``, U+0374), correcting Book V Prop. 5 and Book VIII Hultsch Greek numbering, restoring authentic Hultsch rubrics (``Περὶ τῶν τριῶν μεσοτήτων``, ``Πρόβλημα ὀργανικὸν ἐπὶ κυλίνδρου``), and moving all scannable mathematical topics into ``:excerpt:`` collection cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/pappus/assemble.py`` to use shared ``render_provenance_colophon``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added ``tests/test_title_parity.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (582/582 badges resolved), ``pytest`` (73 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.3.0 (2026-12-05)
 ------------------
 

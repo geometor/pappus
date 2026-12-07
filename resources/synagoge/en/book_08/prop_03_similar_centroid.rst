@@ -1,7 +1,7 @@
-Proposition 3: Similar Centroid Triangles
-=========================================
+Propositions 5–8
+================
 
-.. rubric:: *Synagoge* Book VIII, Propositions 3–4 (:cite:`Hultsch III, pp. 1040–1048 <hultsch-1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 11–15, Propositions 5–8 / Commandino Props. 4–7 (:cite:`Hultsch III, pp. 1040–1046 <hultsch-1878>`) · Original English Translation
 
 .. enunciation::
 

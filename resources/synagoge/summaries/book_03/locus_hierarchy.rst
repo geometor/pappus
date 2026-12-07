@@ -1,7 +1,7 @@
-Threefold Hierarchy of Loci · Summary Table
-===========================================
+Chapters 20–21 — Summary
+========================
 
-.. rubric:: Plane, Solid & Linear Problem Taxonomy
+.. rubric:: The Threefold Hierarchy of Loci: Plane, Solid, and Linear
 
 .. list-table::
    :header-rows: 1

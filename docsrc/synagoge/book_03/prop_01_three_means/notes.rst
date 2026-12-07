@@ -1,16 +1,16 @@
 :order: 5
 :layout: book
 :type: book
-:title: The Three Means · Philological & Cross-Corpus Notes
+:title: Chapters 31–32, 42–44 — Notes
 :canonical_id: Syn. III.28-30.notes
 :folio: hultsch_1876_vol1:0105
 :folios: hultsch_1876_vol1:0105, hultsch_1876_vol1:0107, hultsch_1876_vol1:0113, hultsch_1876_vol1:0115, hultsch_1876_vol1:0117, synagoge:0232
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-The Three Means · Philological & Cross-Corpus Notes
-===================================================
+Chapters 31–32, 42–44 — Notes
+=============================
 
-.. rubric:: Historical Reception & Projective Connections
+.. rubric:: The Three Means — Historical Reception & Projective Connections
 
 1. The Neo-Pythagorean Medieties
 --------------------------------

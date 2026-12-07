@@ -1,9 +1,9 @@
 .. _synagoge-b5-summary:
 
-Book V · Summary & Exact Symbolic Audit
-=======================================
+Book V — Summary
+================
 
-.. rubric:: Structural Decomposition & Symbolic Verification
+.. rubric:: On the Sagacity of Bees & Planar Isoperimetry — Exact Symbolic Audit
 
 1. Planar Tessellation Constraints (*Ch. 2, Hultsch I p. 306*)
 --------------------------------------------------------------

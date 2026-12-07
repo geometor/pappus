@@ -1,7 +1,7 @@
-Proposition 17: Adjacent Circle Altitude Recurrence
-===================================================
+Proposition 17
+==============
 
-.. rubric:: *Synagoge* Book IV, Ch. 25 / Prop. 17 (:cite:`Hultsch I, pp. 218–224 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapter 25, Proposition 17 (:cite:`Hultsch I, pp. 218–224 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

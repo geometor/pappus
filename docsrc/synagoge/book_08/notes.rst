@@ -1,13 +1,13 @@
 :layout: book
-:title: Book VIII · Philological & Mathematical Notes
+:title: Book VIII — Notes
 :order: 91
 :folio: synagoge:0031
 :folios: synagoge:0031, synagoge:0107
 
 .. _synagoge-b8-notes:
 
-Book VIII · Philological & Mathematical Notes
-=============================================
+Book VIII — Notes
+=================
 
 .. rubric:: Inclined-Plane Statics, Fixed-Aperture Constructions & Alexandrian Engineering
 

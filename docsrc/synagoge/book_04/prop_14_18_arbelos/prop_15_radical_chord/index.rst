@@ -1,17 +1,17 @@
 :order: 2
 :layout: book
 :type: book
-:title: Proposition 15: Tangent Circles and Radical Axis
+:title: Proposition 15
 :canonical_id: Syn. IV.15
 :folio: hultsch_1876_vol1:0241
 :folios: hultsch_1876_vol1:0241, hultsch_1876_vol1:0243, hultsch_1876_vol1:0245, synagoge:0238
-:excerpt: First arbelos lemma proving that the secant chord joining the contact points of a circle tangent to two tangent circles meets their line of centers at the radical tangent pole.
+:excerpt: First arbelos lemma (tangent circles and radical axis) proving that the secant chord joining the contact points meets the line of centers at the radical tangent pole.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 15: Tangent Circles and Radical Axis
-================================================
+Proposition 15
+==============
 
-.. rubric:: *Synagoge* Book IV, Chs. 20–22 / Prop. 15 (:cite:`Hultsch I, pp. 208–212 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapters 20–22, Proposition 15 (:cite:`Hultsch I, pp. 208–212 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

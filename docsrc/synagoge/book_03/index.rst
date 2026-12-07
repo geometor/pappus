@@ -3,8 +3,8 @@
 :navigation: header
 :order: 3
 :nav_title: Book III
-:breadcrumb_title: Book III · Three Means
-:title: Book III · Problem Hierarchy & The Three Means
+:breadcrumb_title: Book III
+:title: Book III
 :book_subtitle: Pappus of Alexandria · Synagoge III (ed. Hultsch I, pp. 30–84; App. IV, pp. 1212–1222)
 :author: Pappus of Alexandria
 :year: c. 340 CE
@@ -14,14 +14,14 @@
 
 .. _synagoge-b3-en:
 
-Book III · Problem Hierarchy & The Three Means
-==============================================
+Book III
+========
 
-.. rubric:: *Μαθηματικὴ Συναγωγή* Γ΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, pp. 30–84)
+.. rubric:: *Πάππου Ἀλεξανδρέως Συναγωγῆς Γʹ* — “Contains geometric problems, both plane and solid” (:cite:`Hultsch I, pp. 30–84 <hultsch:1876>`)
 
 .. container:: title-page
 
-   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Γ΄**
+   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Γʹ**
    | *PAPPI ALEXANDRINI COLLECTIONIS LIBER TERTIUS*
    |
    | **Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)

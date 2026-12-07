@@ -1,7 +1,7 @@
-Pappus–Guldinus Centroid Theorem · Summary
-==========================================
+Chapters 41–42 — Summary
+========================
 
-.. rubric:: Revolution Volume & Surface Formulas
+.. rubric:: Pappus–Guldinus Centroid Theorem — Revolution Volume & Surface Formulas
 
 * **Complete revolution** (:math:`2\pi`): :math:`V = 2\pi \bar{r} A`, :math:`S = 2\pi \bar{r} L`, expressed in Pappus's Greek as the ratio compounded of the revolving figures and the straight lines drawn similarly to the axes from their :term:`centers of gravity <kentron-barous>`.
 * **Partial revolution** (:math:`\theta`): proportional to the circular arc length :math:`\theta \bar{r}` traced by the center of gravity.

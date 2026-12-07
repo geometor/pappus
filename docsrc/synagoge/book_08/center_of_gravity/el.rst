@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: book
-:title: Ὅρος κέντρου βάρους καὶ Πρότασις α΄
+:title: Προτάσεις αʹ–γʹ
 :canonical_id: Syn. VIII.5-10.el
 :folio: synagoge:0039
 :folios: synagoge:0039, synagoge:0041, synagoge:0043, synagoge:0045, synagoge:0047
@@ -9,10 +9,10 @@
 
 .. _sec-b8-el-inclined-baroulkos:
 
-Ὅρος κέντρου βάρους καὶ Πρότασις α΄
-===================================
+Προτάσεις αʹ–γʹ
+===============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, κεφ. ε΄ καὶ Πρότασις α΄ (:cite:`Hultsch III, pp. 1030–1038 <hultsch:1878>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ηʹ, κεφ. εʹ–θʹ (:cite:`Hultsch III, 1030–1038 <hultsch:1878>`)
 
 .. picture:: 0045.g1.svg
    :alt: Πάππου Συναγωγῆς Η΄ α΄ — Κέντρον βάρους τριγώνου

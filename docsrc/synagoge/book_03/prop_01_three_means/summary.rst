@@ -1,16 +1,16 @@
 :order: 5
 :layout: book
 :type: book
-:title: The Three Means · Symbolic Invariants & Algebraic Decomposition
+:title: Chapters 31–32, 42–44 — Summary
 :canonical_id: Syn. III.28-30.summary
 :folio: hultsch_1876_vol1:0105
 :folios: hultsch_1876_vol1:0105, hultsch_1876_vol1:0107, hultsch_1876_vol1:0113, hultsch_1876_vol1:0115, hultsch_1876_vol1:0117, synagoge:0232
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-The Three Means · Symbolic Invariants & Algebraic Decomposition
-===============================================================
+Chapters 31–32, 42–44 — Summary
+===============================
 
-.. rubric:: Structural Decomposition & Model Verification
+.. rubric:: Three Classical Means in a Single Semicircle — Symbolic Invariants & Algebraic Decomposition
 
 1. Constructive Structural Decomposition (Given / Construct / Demonstrate)
 --------------------------------------------------------------------------

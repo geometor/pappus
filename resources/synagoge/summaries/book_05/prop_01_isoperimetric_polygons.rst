@@ -1,7 +1,7 @@
-Proposition 1 · Apothem Monotonicity Summary
-============================================
+Proposition 1 — Summary
+=======================
 
-.. rubric:: Exact Ratios Verified in ``geometor.pappus``
+.. rubric:: Isoperimetric Regular Polygons — Apothem Monotonicity & Exact Ratios
 
 * :math:`a_n = \frac{P}{2n \tan(\pi/n)}` increases monotonically with :math:`n \ge 3`.
 * At :math:`P = 12`: :math:`A_3 = 4\sqrt{3} < A_4 = 9 < A_6 = 6\sqrt{3}`.

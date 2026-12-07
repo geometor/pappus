@@ -1,16 +1,16 @@
 :order: 5
 :layout: book
 :type: book
-:title: Πρότασις θ΄ · Ἐπὶ τοῦ κεκλιμένου ἐπιπέδου
+:title: Πρότασις ιʹ
 :canonical_id: Syn. VIII.9.el
 :folio: synagoge:0063
 :folios: synagoge:0063, synagoge:0065, synagoge:0067
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις θ΄ · Ἐπὶ τοῦ κεκλιμένου ἐπιπέδου
-=========================================
+Πρότασις ιʹ
+===========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, Πρότασις θ΄ (:cite:`Hultsch III, pp. 1054–1058 <hultsch:1878>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ηʹ, κεφ. ιζʹ–ιηʹ (:cite:`Hultsch III, 1054–1058 <hultsch:1878>`)
 
 .. container:: greek-text
 

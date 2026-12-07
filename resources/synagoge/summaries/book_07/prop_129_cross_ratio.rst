@@ -1,7 +1,7 @@
-Proposition 129 · Cross-Ratio Invariance Summary
-================================================
+Lemma III — Summary
+===================
 
-.. rubric:: Exact Symbolic Audit & ``geometor.pappus`` Verification
+.. rubric:: Proposition 129 — Cross-Ratio Invariance Across Central Projection
 
 1. Definition of the Cross-Ratio
 --------------------------------

@@ -1,7 +1,7 @@
-Proposition 2: Circle Exceeds Isoperimetric Regular Polygons
-============================================================
+Proposition 2
+=============
 
-.. rubric:: *Synagoge* Book V, Ch. 5 / Prop. 2 (:cite:`Hultsch I, pp. 310–312 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapter 5, Proposition 2 (:cite:`Hultsch I, pp. 310–312 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

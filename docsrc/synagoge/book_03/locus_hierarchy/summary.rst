@@ -1,16 +1,16 @@
 :order: 2
 :layout: book
 :type: book
-:title: Threefold Hierarchy of Loci · Summary Table
+:title: Chapters 20–21 — Summary
 :canonical_id: Syn. III.20-21.summary
 :folio: hultsch_1876_vol1:0087
 :folios: hultsch_1876_vol1:0087, hultsch_1876_vol1:0089
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Threefold Hierarchy of Loci · Summary Table
-===========================================
+Chapters 20–21 — Summary
+========================
 
-.. rubric:: Plane, Solid & Linear Problem Taxonomy
+.. rubric:: The Threefold Hierarchy of Loci: Plane, Solid, and Linear
 
 .. list-table::
    :header-rows: 1

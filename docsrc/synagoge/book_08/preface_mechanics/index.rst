@@ -1,19 +1,19 @@
 :order: 1
 :layout: book
 :type: book
-:title: Preface to Hermodorus: Architectonic Mechanics
+:title: Book VIII — Preface
 :canonical_id: Syn. VIII.1-4
 :folio: synagoge:0031
 :folios: synagoge:0031, synagoge:0033, synagoge:0035, synagoge:0037
-:excerpt: Pappus's architectural prologue on the rational vs. manual division of mechanics, the defense of Archimedean mechanics by Carpus of Antioch, and the classification of machine-makers.
+:excerpt: Preface to Hermodorus on architectonic mechanics: the rational vs. manual division, the defense of Archimedean mechanics by Carpus of Antioch, and the classification of machine-makers.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b8-en-preface-gravity:
 
-Preface to Hermodorus: Architectonic Mechanics
-==============================================
+Book VIII — Preface
+===================
 
-.. rubric:: *Synagoge* Book VIII, Preface to Hermodorus, Chapters 1–4 (:cite:`Hultsch III, pp. 1022–1028 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 1–4 (:cite:`Hultsch III, pp. 1022–1028 <hultsch:1878>`) · Original English Translation
 
 *It contains varied and choice mechanical problems.*
 

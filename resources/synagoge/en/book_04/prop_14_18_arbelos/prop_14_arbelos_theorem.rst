@@ -1,7 +1,7 @@
-Proposition 14: The Ancient Theorem on the Arbelos
-==================================================
+Proposition 14
+==============
 
-.. rubric:: *Synagoge* Book IV, Ch. 19 / Prop. 14 (:cite:`Hultsch I, p. 208 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapter 19, Proposition 14 (:cite:`Hultsch I, p. 208 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

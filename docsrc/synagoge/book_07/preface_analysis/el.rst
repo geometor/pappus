@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: book
-:title: Προοίμιον πρὸς Ἑρμόδωρον · Ἀνάλυσις καὶ Σύνθεσις
+:title: Βιβλίον Ζʹ — Κεφάλαια αʹ–γʹ
 :canonical_id: Syn. VII.preface.el
 :folio: hultsch_1877_vol2:0179
 :folios: hultsch_1877_vol2:0179, hultsch_1877_vol2:0181
@@ -9,10 +9,10 @@
 
 .. _sec-b7-el-analysis-synthesis:
 
-Προοίμιον πρὸς Ἑρμόδωρον · Ἀνάλυσις καὶ Σύνθεσις
-================================================
+Βιβλίον Ζʹ — Κεφάλαια αʹ–γʹ
+===========================
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. α΄–γ΄ (:cite:`ed. F. Hultsch, Vol. II, pp. 634–636 <hultsch-1877>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. αʹ–γʹ (:cite:`Hultsch II, 634–636 <hultsch-1877>`)
 
 .. container:: greek-text
 

@@ -1,7 +1,7 @@
 .. _synagoge-b7-notes:
 
-Book VII · Philological & Mathematical Notes
-============================================
+Book VII — Notes
+================
 
 .. rubric:: Textual History & Projective Axiomatics
 

@@ -1,7 +1,7 @@
-The Three-, Four-, and Multi-Line Locus Problem
-===============================================
+Chapters 33–40
+==============
 
-.. rubric:: *Synagoge* Book VII, Chs. 33–40 (:cite:`Hultsch II, pp. 676–680 <hultsch-1877>`) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapters 33–40 (:cite:`Hultsch II, pp. 676–680 <hultsch-1877>`) · Original English Translation
 
 **33.** Thus far :person:`Apollonius <apollonius>`. As for the locus on three and four lines which he says in the third book was not completed by :person:`Euclid <euclid>`, neither he himself nor anyone else would have been able [nor even to add a small part to what was written by Euclid] by means of
 only the conics already demonstrated up to the time of Euclid, as he himself bears witness when he says that it is impossible for it to be completed without what he was compelled to set out beforehand. **34.** [Now Euclid, accepting :person:`Aristaeus <aristaeus>` as worthy on account of the conics he had already handed down, and not anticipating or not wishing to lay down the same treatment of them—being most fair and kindly toward all who were able to advance mathematics even to any degree, and in no way quarrelsome, and exact yet not boastful like this man—wrote as much of the locus as was possible by means of Aristaeus's conics, without saying that what was shown was complete;

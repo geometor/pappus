@@ -1,17 +1,17 @@
 :order: 7
 :layout: book
 :type: book
-:title: Single-Compass Constructions and Five-Point Conics
+:title: Instrumental Problem on a Cylinder
 :canonical_id: Syn. VIII.13-22
 :folio: synagoge:0081
 :folios: synagoge:0081, synagoge:0083, synagoge:0085, synagoge:0087, synagoge:0089, synagoge:0091, synagoge:0093, synagoge:0095, synagoge:0099, synagoge:0101, synagoge:0103, synagoge:0105, synagoge:0107
-:excerpt: Instrumental geometry in Book VIII: restoring cylinder diameters (Prop. 13), five-point conics on cylindrical sections (Prop. 14), and constructions executed with a single fixed compass opening (heni diastemati).
+:excerpt: Instrumental geometry in Book VIII (Props. 13–22): restoring mutilated cylinder diameters, five-point conics on cylindrical sections, and constructions executed with a single fixed compass opening (heni diastemati).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Single-Compass Constructions and Five-Point Conics
-==================================================
+Instrumental Problem on a Cylinder
+==================================
 
-.. rubric:: *Synagoge* Book VIII, Chapters 27–41 (:cite:`Hultsch III, pp. 1072–1096 <hultsch-1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 27–41, Propositions 13–22 (:cite:`Hultsch III, pp. 1072–1096 <hultsch-1878>`) · Original English Translation
 
 **Instrumental Problem on a Cylinder.**
 

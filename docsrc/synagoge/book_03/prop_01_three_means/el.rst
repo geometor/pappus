@@ -1,7 +1,7 @@
 :order: 5
 :layout: book
 :type: book
-:title: Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ
+:title: Κεφάλαια λαʹ–λβʹ, μβʹ–μδʹ
 :canonical_id: Syn. III.31-32,42-44.el
 :folio: hultsch_1876_vol1:0105
 :folios: hultsch_1876_vol1:0105, hultsch_1876_vol1:0107, hultsch_1876_vol1:0113, hultsch_1876_vol1:0115, hultsch_1876_vol1:0117, synagoge:0232
@@ -9,10 +9,10 @@
 
 .. _sec-b3-el-semicircle-means:
 
-Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ
-===================================
+Κεφάλαια λαʹ–λβʹ, μβʹ–μδʹ
+=========================
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Γ΄, κεφ. λα΄–λβ΄, μβ΄–μδ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 72, 80–84 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Γʹ, κεφ. λαʹ–λβʹ, μβʹ–μδʹ (:cite:`Hultsch I, 72–74, 80–84 <hultsch-1876>`)
 
 .. picture:: /_static/constructions/synagoge_three_means.svg
    :alt: Πάππου Συναγωγῆς Γ΄ — Αἱ τρεῖς μεσότητες ἐν ἑνὶ ἡμικυκλίῳ

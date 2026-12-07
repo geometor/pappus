@@ -1,7 +1,7 @@
-Single-Compass Constructions and Five-Point Conics
-==================================================
+Instrumental Problem on a Cylinder
+==================================
 
-.. rubric:: *Synagoge* Book VIII, Chapters 27–41 (:cite:`Hultsch III, pp. 1072–1096 <hultsch-1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 27–41, Propositions 13–22 (:cite:`Hultsch III, pp. 1072–1096 <hultsch-1878>`) · Original English Translation
 
 **Instrumental Problem on a Cylinder.**
 

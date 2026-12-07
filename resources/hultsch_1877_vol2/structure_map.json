@@ -4,12 +4,12 @@
   "title": "Pappi Alexandrini Collectionis quae supersunt — Vol. II (Books VI–VII, ed. F. Hultsch, 1877)",
   "books": {
     "book_07": {
-      "summary_title": "Book VII · Analytical Summary & Invariant Audit",
+      "summary_title": "Book VII — Summary",
       "summary_order": "90",
       "summary_anchors": [
         "synagoge-b7-summary"
       ],
-      "notes_title": "Book VII · Philological & Mathematical Notes",
+      "notes_title": "Book VII — Notes",
       "notes_order": "91",
       "notes_anchors": [
         "synagoge-b7-notes"
@@ -26,7 +26,7 @@
         "order": "7",
         "type": "book",
         "nav_title": "Book VII",
-        "breadcrumb_title": "Book VII · Treasury of Analysis",
+        "breadcrumb_title": "Book VII",
         "layout": "book",
         "book_subtitle": "Pappus of Alexandria · Synagoge VII (ed. Hultsch II, pp. 634–894; App. IV, pp. 1257–1276)",
         "author": "Pappus of Alexandria",
@@ -38,13 +38,13 @@
       "anchors": [
         "synagoge-b7-en"
       ],
-      "title": "Book VII · The Treasury of Analysis & Projective Lemmas",
-      "rubric": "*Μαθηματικὴ Συναγωγή* Ζ΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1877>` (Vol. II, pp. 634–688, 868–894)",
+      "title": "Book VII",
+      "rubric": "*Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ* — “Contains lemmas to the Domain of Analysis” (:cite:`Hultsch II, pp. 634–688, 868–894 <hultsch:1877>`)",
       "intro": [
         ".. note::\n\n   **Edition Track (English)**: Complete critical English edition of Book VII: the Preface to Hermodorus on analysis and synthesis, the three- and four-line locus, the Pappus–Guldinus centroid theorem, cross-ratio invariance (VII.129), complete-quadrilateral harmonic conjugates (VII.131), and the hexagon collinearity theorems (VII.138–139). Switch tracks above for **Greek (Hultsch 1877)**, **Summary**, or **Notes**."
       ],
       "title_page_lines": [
-        "**ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ζ΄**",
+        "**ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ζʹ**",
         "*PAPPI ALEXANDRINI COLLECTIONIS LIBER SEPTIMUS*",
         "|",
         "**Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)",
@@ -79,12 +79,12 @@
       "canonical_id_el": "Syn. VII.preface.el",
       "canonical_id_summary": "Syn. VII.preface.summary",
       "canonical_id_notes": "Syn. VII.preface.notes",
-      "title_en": "Preface to Hermodorus: Analysis, Synthesis, and the Thirty-Three Books",
-      "title_el": "Προοίμιον πρὸς Ἑρμόδωρον · Ἀνάλυσις καὶ Σύνθεσις",
-      "title_summary": "Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary",
-      "title_notes": "Preface to Hermodorus · Historical & Canon Notes",
-      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. α΄–γ΄ (:cite:`ed. F. Hultsch, Vol. II, pp. 634–636 <hultsch-1877>`)",
-      "excerpt": "Pappus's masterly definition of mathematical analysis and synthesis and the complete curriculum of the 33 books comprising the ancient Hellenistic Treasury of Analysis.",
+      "title_en": "Book VII — Preface",
+      "title_el": "Βιβλίον Ζʹ — Κεφάλαια αʹ–γʹ",
+      "title_summary": "Book VII — Preface · Summary",
+      "title_notes": "Book VII — Preface · Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. αʹ–γʹ (:cite:`Hultsch II, 634–636 <hultsch-1877>`)",
+      "excerpt": "Preface to Hermodorus defining mathematical analysis and synthesis and cataloging the 33 books comprising the ancient Hellenistic Treasury of Analysis.",
       "folios": [
         "0179",
         "0181"
@@ -112,12 +112,12 @@
       "canonical_id_el": "Syn. VII.36-39.el",
       "canonical_id_summary": "Syn. VII.36-39.summary",
       "canonical_id_notes": "Syn. VII.36-39.notes",
-      "title_en": "The Three-, Four-, and Multi-Line Locus Problem",
-      "title_el": "Ὁ ἐπὶ τρεῖς, τέσσαρας καὶ πλείους γραμμὰς τόπος",
-      "title_summary": "Three- and Multi-Line Locus · Summary",
-      "title_notes": "Multi-Line Locus · Historical Notes on Descartes",
-      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. λγ΄–μ΄ (:cite:`Hultsch II, pp. 676–680 <hultsch-1877>`)",
-      "excerpt": "Pappus's exposition of the three-, four-, and n-line locus problem via compound ratios that launched René Descartes's analytic geometry in 1637.",
+      "title_en": "Chapters 33–40",
+      "title_el": "Κεφάλαια λγʹ–μʹ",
+      "title_summary": "Chapters 33–40 — Summary",
+      "title_notes": "Chapters 33–40 — Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. λγʹ–μʹ (:cite:`Hultsch II, 676–680 <hultsch-1877>`)",
+      "excerpt": "The three-, four-, and n-line locus problem via compound ratios that launched René Descartes's analytic geometry in 1637.",
       "folios": [
         "0221",
         "0223",
@@ -142,12 +142,12 @@
       "canonical_id_el": "Syn. VII.40-42.el",
       "canonical_id_summary": "Syn. VII.40-42.summary",
       "canonical_id_notes": "Syn. VII.40-42.notes",
-      "title_en": "Pappus–Guldinus Centroid Theorem for Solids of Revolution",
-      "title_el": "Τὸ κεντροβαρικὸν θεώρημα (Πάππου–Γουλδίνου)",
-      "title_summary": "Pappus–Guldinus Centroid Theorem · Summary",
-      "title_notes": "Pappus–Guldinus Centroid Theorem · Authenticity Notes",
-      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. μα΄–μβ΄ (:cite:`Hultsch II, pp. 680–682 <hultsch-1877>`)",
-      "excerpt": "Universal centroid theorem computing the volume and surface area of solids of revolution from compound ratios of revolving areas and centroid path lengths.",
+      "title_en": "Chapters 41–42",
+      "title_el": "Κεφάλαια μαʹ–μβʹ",
+      "title_summary": "Chapters 41–42 — Summary",
+      "title_notes": "Chapters 41–42 — Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. μαʹ–μβʹ (:cite:`Hultsch II, 680–682 <hultsch-1877>`)",
+      "excerpt": "Pappus–Guldinus centroid theorem computing the volume and surface area of solids of revolution from compound ratios of revolving areas and centroid path lengths.",
       "folios": [
         "0225",
         "0227"
@@ -181,12 +181,12 @@
       "canonical_id_el": "Syn. VII.129.el",
       "canonical_id_summary": "Syn. VII.129.summary",
       "canonical_id_notes": "Syn. VII.129.notes",
-      "title_en": "Proposition 129: Cross-Ratio Invariance Across Central Projection",
-      "title_el": "Πρότασις ρκθ΄ · Ἀναλλοίωτον τοῦ διπλοῦ λόγου",
-      "title_summary": "Proposition 129 · Cross-Ratio Invariance Summary",
-      "title_notes": "Proposition 129 · Cross-Ratio History Notes",
-      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. ρϟϛ΄–ρϟζ΄, Πρότασις ρκθ΄ (:cite:`Hultsch II, pp. 870–872 <hultsch-1877>`)",
-      "excerpt": "Lemma III to Euclid's Porisms: if four concurrent rays cut two transversals, the compound ratio (cross-ratio) of four collinear points is strictly invariant under central projection.",
+      "title_en": "Lemma III",
+      "title_el": "Λῆμμα γʹ",
+      "title_summary": "Lemma III — Summary",
+      "title_notes": "Lemma III — Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. ρϟϛʹ–ρϟζʹ · Εἰς τὰ Εὐκλείδου πορίσματα (:cite:`Hultsch II, 870–872 <hultsch-1877>`)",
+      "excerpt": "Book VII, Proposition 129 (Lemma III to Euclid's Porisms): cross-ratio invariance across central projection — four concurrent rays preserve the compound ratio of four collinear points across any two transversals.",
       "folios": [
         "0416",
         "0418"
@@ -220,12 +220,12 @@
       "canonical_id_el": "Syn. VII.131.el",
       "canonical_id_summary": "Syn. VII.131.summary",
       "canonical_id_notes": "Syn. VII.131.notes",
-      "title_en": "Proposition 131: Complete-Quadrilateral Harmonic Conjugates",
-      "title_el": "Πρότασις ρλα΄ · Ἁρμονικὴ τομὴ ἐπὶ τετραπλεύρου",
-      "title_summary": "Proposition 131 · Harmonic Conjugates Summary",
-      "title_notes": "Proposition 131 · Non-Metric Projective Notes",
-      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. ρϟθ΄, Πρότασις ρλα΄ (:cite:`Hultsch II, pp. 874–876 <hultsch-1877>`)",
-      "excerpt": "Lemma V to Euclid's Porisms: straightedge construction of the fourth harmonic conjugate from a complete quadrilateral and the 81 emergent collinear harmonic tetrads.",
+      "title_en": "Lemma V",
+      "title_el": "Λῆμμα εʹ",
+      "title_summary": "Lemma V — Summary",
+      "title_notes": "Lemma V — Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. ρϟθʹ · Εἰς τὰ Εὐκλείδου πορίσματα (:cite:`Hultsch II, 874–876 <hultsch-1877>`)",
+      "excerpt": "Book VII, Proposition 131 (Lemma V to Euclid's Porisms): straightedge construction of the fourth harmonic conjugate from a complete quadrilateral and the 81 emergent collinear harmonic tetrads.",
       "folios": [
         "0420",
         "0422"
@@ -255,12 +255,12 @@
       "canonical_id_el": "Syn. VII.138.el",
       "canonical_id_summary": "Syn. VII.138.summary",
       "canonical_id_notes": "Syn. VII.138.notes",
-      "title_en": "Proposition 138: Pappus Hexagon on Parallel Carriers",
-      "title_el": "Πρότασις ρλη΄ · Παράλληλοι εὐθεῖαι",
-      "title_summary": "Proposition 138 · Parallel Hexagon Summary",
-      "title_notes": "Proposition 138 · Affine Limit & Hessenberg Notes",
-      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. σϛ΄, Πρότασις ρλη΄ (:cite:`Hultsch II, p. 884 <hultsch-1877>`)",
-      "excerpt": "Lemma XII to Euclid's Porisms: Pappus's hexagon theorem when the two carrier lines are parallel, yielding the parallel Steiner star point S+ = (90/73, 38/73).",
+      "title_en": "Lemma XII",
+      "title_el": "Λῆμμα ιβʹ",
+      "title_summary": "Lemma XII — Summary",
+      "title_notes": "Lemma XII — Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. σϛʹ · Εἰς τὰ Εὐκλείδου πορίσματα (:cite:`Hultsch II, 884 <hultsch-1877>`)",
+      "excerpt": "Book VII, Proposition 138 (Lemma XII to Euclid's Porisms): Pappus's Hexagon Theorem when the two carrier lines are parallel, yielding the parallel Steiner star point S+ = (90/73, 38/73).",
       "folios": [
         "0430"
       ],
@@ -289,12 +289,12 @@
       "canonical_id_el": "Syn. VII.139.el",
       "canonical_id_summary": "Syn. VII.139.summary",
       "canonical_id_notes": "Syn. VII.139.notes",
-      "title_en": "Proposition 139: Pappus's General Hexagon Collinearity Theorem",
-      "title_el": "Πρότασις ρλθ΄ · Συμπίπτουσαι εὐθεῖαι",
-      "title_summary": "Proposition 139 · Intersecting Carriers Summary",
-      "title_notes": "Proposition 139 · Pascal & Hilbert Commutativity Notes",
-      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. σζ΄, Πρότασις ρλθ΄ (:cite:`Hultsch II, p. 886 <hultsch-1877>`)",
-      "excerpt": "Lemma XIII to Euclid's Porisms: the celebrated general Pappus Hexagon Theorem on two intersecting carrier lines, generating the 6-line S_3 Steiner configuration.",
+      "title_en": "Lemma XIII",
+      "title_el": "Λῆμμα ιγʹ",
+      "title_summary": "Lemma XIII — Summary",
+      "title_notes": "Lemma XIII — Notes",
+      "rubric_el": "Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. σζʹ · Εἰς τὰ Εὐκλείδου πορίσματα (:cite:`Hultsch II, 886 <hultsch-1877>`)",
+      "excerpt": "Book VII, Proposition 139 (Lemma XIII to Euclid's Porisms): Pappus's celebrated general Hexagon Collinearity Theorem on two intersecting carrier lines, generating the 6-line S_3 Steiner configuration.",
       "folios": [
         "0432"
       ],

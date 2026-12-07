@@ -1,17 +1,17 @@
 :order: 4
 :layout: book
 :type: book
-:title: Proposition 17: Adjacent Circle Altitude Recurrence
+:title: Proposition 17
 :canonical_id: Syn. IV.17
 :folio: hultsch_1876_vol1:0251
 :folios: hultsch_1876_vol1:0251, hultsch_1876_vol1:0253, hultsch_1876_vol1:0255, hultsch_1876_vol1:0257, synagoge:0240
 :excerpt: Third arbelos lemma establishing the exact inductive step (y_n + d_n) / d_n = y_{n+1} / d_{n+1} for two mutually tangent circles inside the arbelos.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 17: Adjacent Circle Altitude Recurrence
-===================================================
+Proposition 17
+==============
 
-.. rubric:: *Synagoge* Book IV, Ch. 25 / Prop. 17 (:cite:`Hultsch I, pp. 218–224 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapter 25, Proposition 17 (:cite:`Hultsch I, pp. 218–224 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

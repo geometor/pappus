@@ -1,16 +1,16 @@
 :order: 4
 :layout: book
 :type: book
-:title: Proposition 129 · Cross-Ratio Invariance Summary
+:title: Lemma III — Summary
 :canonical_id: Syn. VII.129.summary
 :folio: hultsch_1877_vol2:0416
 :folios: hultsch_1877_vol2:0416, hultsch_1877_vol2:0418, synagoge:0276, synagoge:0278
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 129 · Cross-Ratio Invariance Summary
-================================================
+Lemma III — Summary
+===================
 
-.. rubric:: Exact Symbolic Audit & ``geometor.pappus`` Verification
+.. rubric:: Proposition 129 — Cross-Ratio Invariance Across Central Projection
 
 1. Definition of the Cross-Ratio
 --------------------------------

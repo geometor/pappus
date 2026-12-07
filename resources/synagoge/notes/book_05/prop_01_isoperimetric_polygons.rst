@@ -1,5 +1,5 @@
-Proposition 1 · Historical Commentary Notes
-===========================================
+Proposition 1 — Notes
+=====================
 
 .. rubric:: Zenodorus's Theorem & Apothem Comparison
 

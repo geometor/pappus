@@ -1,17 +1,17 @@
 :order: 3
 :layout: book
 :type: book
-:title: Proposition 2: Circle Exceeds Isoperimetric Regular Polygons
+:title: Proposition 2
 :canonical_id: Syn. V.2
 :folio: hultsch_1876_vol1:0343
 :folios: hultsch_1876_vol1:0343, hultsch_1876_vol1:0345, synagoge:0170
-:excerpt: Demonstration via Archimedes that a circle strictly exceeds in area any regular polygon of equal perimeter.
+:excerpt: Circle extremum: demonstration via Archimedes that a circle strictly exceeds in area any regular polygon of equal perimeter.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 2: Circle Exceeds Isoperimetric Regular Polygons
-============================================================
+Proposition 2
+=============
 
-.. rubric:: *Synagoge* Book V, Ch. 5 / Prop. 2 (:cite:`Hultsch I, pp. 310–312 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapter 5, Proposition 2 (:cite:`Hultsch I, pp. 310–312 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

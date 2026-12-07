@@ -1,16 +1,16 @@
 :order: 4
 :layout: book
 :type: book
-:title: Proposition 3 · Commentary Notes
+:title: Propositions 5–8 — Notes
 :canonical_id: Syn. VIII.prop3.notes
 :folio: synagoge:0049
 :folios: synagoge:0049, synagoge:0051, synagoge:0053, synagoge:0055
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 3 · Commentary Notes
-================================
+Propositions 5–8 — Notes
+========================
 
-.. rubric:: Transition from Triangle Statics to Inclined Planes
+.. rubric:: Transition from Triangle & Polygon Statics to Inclined Planes
 
 Props. 3–8 complete Pappus's geometric statics of polygons and compound laminas before Proposition 9 introduces equilibrium on an inclined plane.
 

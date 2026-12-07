@@ -1,16 +1,16 @@
 :order: 4
 :layout: book
 :type: book
-:title: Πρότασις ρκθ΄ · Ἀναλλοίωτον τοῦ διπλοῦ λόγου
+:title: Λῆμμα γʹ
 :canonical_id: Syn. VII.129.el
 :folio: hultsch_1877_vol2:0416
 :folios: hultsch_1877_vol2:0416, hultsch_1877_vol2:0418, synagoge:0276, synagoge:0278
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ρκθ΄ · Ἀναλλοίωτον τοῦ διπλοῦ λόγου
-============================================
+Λῆμμα γʹ
+========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. ρϟϛ΄–ρϟζ΄, Πρότασις ρκθ΄ (:cite:`Hultsch II, pp. 870–872 <hultsch-1877>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. ρϟϛʹ–ρϟζʹ · Εἰς τὰ Εὐκλείδου πορίσματα (:cite:`Hultsch II, 870–872 <hultsch-1877>`)
 
 .. picture:: 0278.g1.svg
    :alt: Πάππου Συναγωγῆς Ζ΄ ρκθ΄ — Διπλοῦς λόγος

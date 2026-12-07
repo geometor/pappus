@@ -1,19 +1,19 @@
 :order: 6
 :layout: book
 :type: book
-:title: Golden-Section Specialization in Q(phi)
+:title: Chapter 43 — Corollary
 :canonical_id: Syn. III.phi
 :folio: hultsch_1876_vol1:0115
 :folios: hultsch_1876_vol1:0115
-:excerpt: Algebraic closure and geometric properties of Pappus's semicircle means when diameter segments stand in the ratio of the square of the golden ratio (a = 1, b = phi^2).
+:excerpt: Golden-section specialization of Pappus's semicircle means when diameter segments stand in the square of the golden ratio (a = 1, b = phi^2), exhibiting exact algebraic closure in Q(phi).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b3-en-golden-semicircle:
 
-Golden-Section Specialization in :math:`\mathbb{Q}(\phi)`
-=========================================================
+Chapter 43 — Corollary
+======================
 
-.. rubric:: Modern Geometric Synthesis · Algebraic Invariants in the Golden Field
+.. rubric:: *Synagoge* Book III, Chapter 43 (:cite:`Hultsch I, p. 82 <hultsch-1876>`) · Extreme and Mean Ratio Corollary
 
 When the diameter segments stand in the square of the golden ratio, :math:`a = 1` and :math:`b = \phi^2 = \phi + 1` (where :math:`\phi = \frac{1 + \sqrt{5}}{2}`), the total diameter has length :math:`1 + \phi^2 = \phi + 2 = \sqrt{5}\,\phi`, and Pappus's semicircle exhibits algebraic closure over :math:`\mathbb{Q}(\phi)`:
 

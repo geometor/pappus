@@ -1,16 +1,16 @@
 :order: 3
 :layout: book
 :type: book
-:title: Cube Duplication · Instrumental History Notes
+:title: Chapters 22–27 — Notes
 :canonical_id: Syn. III.22-27.notes
 :folio: hultsch_1876_vol1:0089
 :folios: hultsch_1876_vol1:0089, hultsch_1876_vol1:0091, hultsch_1876_vol1:0093, hultsch_1876_vol1:0095, hultsch_1876_vol1:0097, hultsch_1876_vol1:0099, hultsch_1876_vol1:0101
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Cube Duplication · Instrumental History Notes
-=============================================
+Chapters 22–27 — Notes
+======================
 
-.. rubric:: From Delos to Alexandrian Automata
+.. rubric:: Cube Duplication — Instrumental History from Delos to Alexandrian Automata
 
 :person:`Pappus <pappus>` preserves :person:`Eratosthenes <eratosthenes>`'s famous method alongside :person:`Hero <heron>`'s and :person:`Nicomedes <nicomedes>`'s constructions, noting explicitly that although these constructions use sliding rules and pivoted gauges rather than compasses and straightedges, they achieve the *exact* cubic proportion :math:`x^3 = a^2 b` where :person:`Pandrosion <pandrosion>`'s student had offered only a flawed plane construction.
 

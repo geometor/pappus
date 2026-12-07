@@ -1,7 +1,7 @@
-Proposition 23 · Seven Hexagons Symbolic Summary
-================================================
+Propositions 23–24 — Summary
+============================
 
-.. rubric:: Exact Symbolic Audit over :math:`\mathbb{Q}(\sqrt{3}, \sqrt{7})`
+.. rubric:: Seven Congruent Regular Hexagons Inscribed in a Circle — Exact Audit over :math:`\mathbb{Q}(\sqrt{3}, \sqrt{7})`
 
 In :func:`geometor.pappus.construct_honeycomb_isoperimetry` with hexagon side :math:`s_6 = 2`:
 

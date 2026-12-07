@@ -1,9 +1,9 @@
 .. _sec-b5-en-isoperimetric-propositions:
 
-Proposition 1: Isoperimetric Regular Polygons
-=============================================
+Proposition 1
+=============
 
-.. rubric:: *Synagoge* Book V, Ch. 4 / Prop. 1 (:cite:`Hultsch I, pp. 308–310 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapter 4, Proposition 1 (:cite:`Hultsch I, pp. 308–310 <hultsch-1876>`) · Original English Translation
 
 .. picture:: /_static/constructions/honeycomb_isoperimetry.svg
    :alt: Synagoge Book V Proposition 1 & Book VIII Proposition 23 — Equal-Perimeter Polygons (P = 12) and Seven-Cell Honeycomb Rosette

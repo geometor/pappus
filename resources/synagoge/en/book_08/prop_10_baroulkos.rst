@@ -1,7 +1,7 @@
-Propositions 10–11: Archimedes's Lever Saying and Hero's *Baroulkos*
-====================================================================
+Propositions 11–12
+==================
 
-.. rubric:: *Synagoge* Book VIII, Propositions 10–11 (:cite:`Hultsch III, pp. 1060–1073 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 19–26, Propositions 11–12 / Commandino Props. 10–11 (:cite:`Hultsch III, pp. 1060–1072 <hultsch:1878>`) · Original English Translation
 
 .. enunciation::
 

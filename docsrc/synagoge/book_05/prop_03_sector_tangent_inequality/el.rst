@@ -1,16 +1,16 @@
 :order: 4
 :layout: book
 :type: book
-:title: Πρότασις γ΄–δ΄ · Τὸ ἐμβαδὸν τοῦ κύκλου καὶ τὸ τριγώνου λῆμμα
+:title: Προτάσεις γʹ–δʹ
 :canonical_id: Syn. V.3.el
 :folio: hultsch_1876_vol1:0345
 :folios: hultsch_1876_vol1:0345, hultsch_1876_vol1:0347, hultsch_1876_vol1:0349, hultsch_1876_vol1:0351, synagoge:0249
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις γ΄–δ΄ · Τὸ ἐμβαδὸν τοῦ κύκλου καὶ τὸ τριγώνου λῆμμα
-============================================================
+Προτάσεις γʹ–δʹ
+===============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ϛ΄–ι΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 312–318 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Εʹ, κεφ. ϛʹ–ιʹ (:cite:`Hultsch I, 312–318 <hultsch-1876>`)
 
 .. picture:: 0249.g1.svg
    :alt: Πάππου Συναγωγῆς Ε΄ γ΄ — Λόγος τομέων καὶ γωνιῶν

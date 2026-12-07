@@ -1,16 +1,16 @@
 :order: 4
 :layout: book
 :type: book
-:title: Προτάσεις γ΄–δ΄ · Ὅμοια τρίγωνα καὶ κέντρα βάρους
+:title: Προτάσεις εʹ–ηʹ
 :canonical_id: Syn. VIII.prop3.el
 :folio: synagoge:0049
 :folios: synagoge:0049, synagoge:0051, synagoge:0053, synagoge:0055
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Προτάσεις γ΄–δ΄ · Ὅμοια τρίγωνα καὶ κέντρα βάρους
-=================================================
+Προτάσεις εʹ–ηʹ
+===============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, Προτάσεις γ΄–δ΄ (:cite:`Hultsch III, pp. 1040–1048 <hultsch-1878>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ηʹ, κεφ. ιαʹ–ιεʹ (:cite:`Hultsch III, 1040–1046 <hultsch-1878>`)
 
 .. picture:: 0049.g1.svg
    :alt: Πάππου Συναγωγῆς Η΄ γ΄ — Ὅμοια τρίγωνα

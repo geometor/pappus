@@ -1,7 +1,7 @@
-Proposition 2 · Affine Barycentric Invariance
-=============================================
+Proposition 4 — Summary
+=======================
 
-.. rubric:: Closed-Form Barycentric Identity
+.. rubric:: Deferred Compound-Ratio Lemma for Cyclic Triangle Centroid Invariance
 
 .. math::
 

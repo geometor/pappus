@@ -1,7 +1,7 @@
-Propositions 6–7: Similar Right & Isosceles Triangle Sums
-=========================================================
+Propositions 6–7
+================
 
-.. rubric:: *Synagoge* Book V, Chs. 12–14 (:cite:`Hultsch I, pp. 322–328 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapters 12–14, Propositions 6–7 (:cite:`Hultsch I, pp. 322–328 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

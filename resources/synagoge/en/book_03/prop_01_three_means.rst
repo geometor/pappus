@@ -1,9 +1,9 @@
 .. _sec-b3-en-semicircle-means:
 
-Three Classical Means in a Single Semicircle
-============================================
+Chapters 31–32, 42–44
+=====================
 
-.. rubric:: *Synagoge* Book III, Chapters 31–32, 42–44 (:cite:`Hultsch I, pp. 72, 80–84 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book III, Chapters 31–32, 42–44 (:cite:`Hultsch I, pp. 72–74, 80–84 <hultsch-1876>`) · Original English Translation
 
 .. picture:: /_static/constructions/synagoge_three_means.svg
    :alt: Synagoge Book III — Arithmetic, Geometric, and Harmonic Means in One Semicircle

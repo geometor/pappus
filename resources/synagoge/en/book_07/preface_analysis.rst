@@ -1,9 +1,9 @@
 .. _sec-b7-en-analysis-synthesis:
 
-Preface to Hermodorus: Analysis, Synthesis, and the Thirty-Three Books
-======================================================================
+Book VII — Preface
+==================
 
-.. rubric:: *Synagoge* Book VII, Chs. 1–3 (:cite:`Hultsch II, pp. 634–636 <hultsch-1877>`) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapters 1–3 (:cite:`Hultsch II, pp. 634–636 <hultsch-1877>`) · Original English Translation
 
 **1.** That which is called the :term:`Treasury of Analysis <topos-analyomenos>`, my son :person:`Hermodorus <hermodorus>`, is—to speak concisely—a special body of doctrine prepared after the composition of the common *Elements* for those who wish to acquire in geometric inquiries the power of discovering solutions to the problems proposed to them;
 and being useful for this purpose alone, it was written by three men—:person:`Euclid <euclid>` the writer of the *Elements*, :person:`Apollonius of Perga <apollonius>`, and :person:`Aristaeus the Elder <aristaeus>`—and proceeds by way of :term:`analysis <analysis>` and :term:`synthesis <synthesis>`.

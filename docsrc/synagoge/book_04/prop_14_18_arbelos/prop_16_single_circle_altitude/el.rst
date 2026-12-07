@@ -1,16 +1,16 @@
 :order: 3
 :layout: book
 :type: book
-:title: Πρότασις ιϛ΄ · Περὶ τοῦ ὕψους ἑνὸς ἐγγεγραμμένου κύκλου
+:title: Πρότασις ιϛʹ
 :canonical_id: Syn. IV.16.el
 :folio: hultsch_1876_vol1:0245
 :folios: hultsch_1876_vol1:0245, hultsch_1876_vol1:0247, hultsch_1876_vol1:0249, hultsch_1876_vol1:0251
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ιϛ΄ · Περὶ τοῦ ὕψους ἑνὸς ἐγγεγραμμένου κύκλου
-=======================================================
+Πρότασις ιϛʹ
+============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. κγ΄–κδ΄ · Πρότασις ιϛ΄ (:cite:`Hultsch I, pp. 212–218 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δʹ, κεφ. κγʹ–κδʹ (:cite:`Hultsch I, 212–218 <hultsch-1876>`)
 
 .. container:: greek-text
 

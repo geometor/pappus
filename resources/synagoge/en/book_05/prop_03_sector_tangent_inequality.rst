@@ -1,7 +1,7 @@
-Propositions 3–4: Area of the Circle & Triangle Construction Lemma
-==================================================================
+Propositions 3–4
+================
 
-.. rubric:: *Synagoge* Book V, Chs. 6–10 (:cite:`Hultsch I, pp. 312–318 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapters 6–10, Propositions 3–4 (:cite:`Hultsch I, pp. 312–318 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

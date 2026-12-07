@@ -1,7 +1,7 @@
-Three- and Multi-Line Locus · Summary
-=====================================
+Chapters 33–40 — Summary
+========================
 
-.. rubric:: Algebraic Degree & Compound Ratios
+.. rubric:: The Three-, Four-, and Multi-Line Locus Problem — Algebraic Degree & Compound Ratios
 
 * **3-Line Locus**: :math:`d_1 \cdot d_2 = k \cdot d_3^2` (conic section).
 * **4-Line Locus**: :math:`d_1 \cdot d_2 = k \cdot d_3 \cdot d_4` (conic section).

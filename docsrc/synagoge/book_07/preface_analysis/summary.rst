@@ -1,16 +1,16 @@
 :order: 1
 :layout: book
 :type: book
-:title: Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary
+:title: Book VII — Preface · Summary
 :canonical_id: Syn. VII.preface.summary
 :folio: hultsch_1877_vol2:0179
 :folios: hultsch_1877_vol2:0179, hultsch_1877_vol2:0181
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Preface to Hermodorus · Analysis, Synthesis & Curriculum Summary
-================================================================
+Book VII — Preface · Summary
+============================
 
-.. rubric:: The Alexandrian Analytical Method
+.. rubric:: Preface to Hermodorus: Analysis, Synthesis & The Thirty-Three Books of the Treasury of Analysis
 
 1. The Two Movements of Mathematical Reasoning
 ----------------------------------------------

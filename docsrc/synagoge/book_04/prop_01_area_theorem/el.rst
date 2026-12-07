@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: book
-:title: Πρότασις α΄ · Καθολικὸν θεώρημα τῶν παραλληλογράμμων
+:title: Πρότασις αʹ
 :canonical_id: Syn. IV.1.el
 :folio: hultsch_1876_vol1:0209
 :folios: hultsch_1876_vol1:0209, hultsch_1876_vol1:0211
@@ -9,10 +9,10 @@
 
 .. _sec-b4-el-area-theorem:
 
-Πρότασις α΄ · Καθολικὸν θεώρημα τῶν παραλληλογράμμων
-====================================================
+Πρότασις αʹ
+===========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. α΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 176–178 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δʹ, κεφ. αʹ (:cite:`Hultsch I, 176–178 <hultsch-1876>`)
 
 .. picture:: /_static/constructions/pappus_area_theorem.svg
    :alt: Πάππου Συναγωγῆς Δ΄ α΄ — Καθολικὸν θεώρημα τῶν παραλληλογράμμων

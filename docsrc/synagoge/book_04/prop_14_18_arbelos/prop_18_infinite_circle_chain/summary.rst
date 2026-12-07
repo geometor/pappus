@@ -1,16 +1,16 @@
 :order: 5
 :layout: book
 :type: book
-:title: Proposition 18 · Exact Rational Coordinates & Focal Ellipse
+:title: Proposition 18 — Summary
 :canonical_id: Syn. IV.18.summary
 :folio: hultsch_1876_vol1:0257
 :folios: hultsch_1876_vol1:0257, hultsch_1876_vol1:0259, hultsch_1876_vol1:0261, hultsch_1876_vol1:0263
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 18 · Exact Rational Coordinates & Focal Ellipse
-===========================================================
+Proposition 18 — Summary
+========================
 
-.. rubric:: Complete Arbelos Chain Verification
+.. rubric:: Induction for the Infinite Arbelos Circle Chain — Exact Rational Coordinates & Focal Ellipse
 
 Constructed in :func:`geometor.pappus.construct_pappus_arbelos_chain` for :math:`(r_1, r_2) = (2, 1)`:
 

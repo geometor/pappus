@@ -1,9 +1,9 @@
 .. _synagoge-b3-summary:
 
-Book III · Summary & Exact Symbolic Audit
-=========================================
+Book III — Summary
+==================
 
-.. rubric:: Structural Argument Map & ``geometor.pappus`` Symbolic Verification
+.. rubric:: Problem Hierarchy, Delian Constructions & The Three Means — Exact Symbolic Audit
 
 1. Methodological Architecture (*Hultsch I, pp. 30–68*)
 -------------------------------------------------------

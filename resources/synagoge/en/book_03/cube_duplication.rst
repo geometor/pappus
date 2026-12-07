@@ -1,5 +1,5 @@
-Four Constructions for Two Mean Proportionals
-=============================================
+Chapters 22–27
+==============
 
 .. rubric:: *Synagoge* Book III, Chapters 22–27 (:cite:`Hultsch I, pp. 56–68 <hultsch-1876>`) · Original English Translation
 

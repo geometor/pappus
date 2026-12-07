@@ -1,5 +1,5 @@
-Propositions 6–7 · Commentary Notes
-===================================
+Propositions 6–7 — Notes
+========================
 
 .. rubric:: Preparation for Equiangularity (Prop. 10)
 

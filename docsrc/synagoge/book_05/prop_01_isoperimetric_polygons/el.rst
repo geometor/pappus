@@ -1,7 +1,7 @@
 :order: 2
 :layout: book
 :type: book
-:title: Πρότασις α΄ · Τῶν ἰσοπεριμέτρων πολυγώνων μεῖζον τὸ πολυγωνιώτερον
+:title: Πρότασις αʹ
 :canonical_id: Syn. V.1.el
 :folio: hultsch_1876_vol1:0341
 :folios: hultsch_1876_vol1:0341, hultsch_1876_vol1:0343
@@ -9,10 +9,10 @@
 
 .. _sec-b5-el-isoperimetric-propositions:
 
-Πρότασις α΄ · Τῶν ἰσοπεριμέτρων πολυγώνων μεῖζον τὸ πολυγωνιώτερον
-==================================================================
+Πρότασις αʹ
+===========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. δ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 308–310 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Εʹ, κεφ. δʹ (:cite:`Hultsch I, 308–310 <hultsch-1876>`)
 
 .. picture:: /_static/constructions/honeycomb_isoperimetry.svg
    :alt: Πάππου Συναγωγῆς Ε΄ α΄ & Η΄ κγ΄ — Ἰσοπερίμετρα πολύγωνα

@@ -1,7 +1,7 @@
-Proposition 15: Tangent Circles and Radical Axis
-================================================
+Proposition 15
+==============
 
-.. rubric:: *Synagoge* Book IV, Chs. 20–22 / Prop. 15 (:cite:`Hultsch I, pp. 208–212 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapters 20–22, Proposition 15 (:cite:`Hultsch I, pp. 208–212 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

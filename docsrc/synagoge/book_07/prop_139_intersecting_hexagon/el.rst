@@ -1,7 +1,7 @@
 :order: 7
 :layout: book
 :type: book
-:title: Πρότασις ρλθ΄ · Συμπίπτουσαι εὐθεῖαι
+:title: Λῆμμα ιγʹ
 :canonical_id: Syn. VII.139.el
 :folio: hultsch_1877_vol2:0432
 :folios: hultsch_1877_vol2:0432, synagoge:0415
@@ -9,10 +9,10 @@
 
 .. _sec-b7-el-hexagon-theorems:
 
-Πρότασις ρλθ΄ · Συμπίπτουσαι εὐθεῖαι
-====================================
+Λῆμμα ιγʹ
+=========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. σζ΄, Πρότασις ρλθ΄ (:cite:`Hultsch II, p. 886 <hultsch-1877>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. σζʹ · Εἰς τὰ Εὐκλείδου πορίσματα (:cite:`Hultsch II, 886 <hultsch-1877>`)
 
 .. picture:: /_static/constructions/pappus_hexagon.svg
    :alt: Πάππου Συναγωγῆς Ζ΄ ρλθ΄ — Τὸ τῆς εὐθυγραμμίας θεώρημα ἐπὶ δύο τεμνουσῶν εὐθειῶν

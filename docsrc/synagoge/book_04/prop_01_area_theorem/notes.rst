@@ -1,16 +1,16 @@
 :order: 1
 :layout: book
 :type: book
-:title: Proposition 1 · Historical & Modern Affine Commentary
+:title: Proposition 1 — Notes
 :canonical_id: Syn. IV.1.notes
 :folio: hultsch_1876_vol1:0209
 :folios: hultsch_1876_vol1:0209, hultsch_1876_vol1:0211
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 1 · Historical & Modern Affine Commentary
-=====================================================
+Proposition 1 — Notes
+=====================
 
-.. rubric:: The Evolution from Pythagorean Metric to Affine Area
+.. rubric:: Generalized Area Theorem — Evolution from Pythagorean Metric to Affine Area
 
 1. Generalization Beyond the Pythagorean Theorem
 ------------------------------------------------

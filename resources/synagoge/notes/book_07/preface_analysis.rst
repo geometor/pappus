@@ -1,5 +1,5 @@
-Preface to Hermodorus · Historical & Canon Notes
-================================================
+Book VII — Preface · Notes
+==========================
 
 .. rubric:: The Transmission of Hellenistic Higher Geometry
 

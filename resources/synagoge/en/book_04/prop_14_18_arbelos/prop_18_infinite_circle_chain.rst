@@ -1,7 +1,7 @@
-Proposition 18: Induction for the Infinite Circle Chain
-=======================================================
+Proposition 18
+==============
 
-.. rubric:: *Synagoge* Book IV, Chs. 26–27 / Prop. 18 (:cite:`Hultsch I, pp. 224–230 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapters 26–27, Proposition 18 (:cite:`Hultsch I, pp. 224–230 <hultsch-1876>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_arbelos_chain.svg
    :alt: Synagoge Book IV Proposition 18 — Pappus's Arbelos Tangent Circle Chain (y_n = n d_n)

@@ -1,17 +1,17 @@
 :order: 3
 :layout: book
 :type: book
-:title: Proposition 2: Cyclic Triangle Centroid Invariance
+:title: Proposition 4
 :canonical_id: Syn. VIII.prop2
 :folio: synagoge:0047
 :folios: synagoge:0047, synagoge:0049, synagoge:0048
-:excerpt: Proof that subdividing the three sides of any triangle in the same cyclic ratio produces an inscribed triangle sharing the identical center of gravity.
+:excerpt: Deferred compound-ratio lemma for cyclic triangle centroid invariance (Hultsch Prop. 4 / Commandino Prop. 3), proving segment bisection and proportional division.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 2: Cyclic Triangle Centroid Invariance
-==================================================
+Proposition 4
+=============
 
-.. rubric:: *Synagoge* Book VIII, Proposition 2 (:cite:`Hultsch III, pp. 1038–1040 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapter 10, Proposition 4 / Commandino Prop. 3 (:cite:`Hultsch III, pp. 1038–1040 <hultsch:1878>`) · Original English Translation
 
 **10. (IV)** What was deferred shall now be proved. For let ΓΔ be to ΔΘ as ΓΕ is to ΕΚ, and let ΔΕ and ΘΚ be joined cutting each other at :g:`Λ <0048.g1:L>`; [we must prove] that ΘΛ is equal to ΚΛ, and that the ratio of ΔΛ to ΛΕ is compounded of that of ΔΘ to ΘΓ and that of ΓΚ to ΚΕ.
 
