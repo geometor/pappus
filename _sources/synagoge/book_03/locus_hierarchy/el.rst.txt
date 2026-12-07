@@ -1,16 +1,16 @@
 :order: 2
 :layout: book
 :type: book
-:title: Διαίρεσις τῶν τριῶν γενῶν · Ἐπίπεδα, Στερεὰ καὶ Γραμμικά
+:title: Κεφάλαια κʹ–καʹ
 :canonical_id: Syn. III.20-21.el
 :folio: hultsch_1876_vol1:0087
 :folios: hultsch_1876_vol1:0087, hultsch_1876_vol1:0089
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Διαίρεσις τῶν τριῶν γενῶν · Ἐπίπεδα, Στερεὰ καὶ Γραμμικά
-========================================================
+Κεφάλαια κʹ–καʹ
+===============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Γ΄, κεφ. κ΄–κα΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 54–56 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Γʹ, κεφ. κʹ–καʹ (:cite:`Hultsch I, 54–56 <hultsch-1876>`)
 
 .. container:: greek-text
 

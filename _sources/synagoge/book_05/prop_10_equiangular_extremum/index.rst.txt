@@ -1,17 +1,17 @@
 :order: 7
 :layout: book
 :type: book
-:title: Propositions 8–10: Equilateral & Equiangular Polygon Extremum
+:title: Propositions 8–10
 :canonical_id: Syn. V.10
 :folio: hultsch_1876_vol1:0361
 :folios: hultsch_1876_vol1:0361, hultsch_1876_vol1:0363, hultsch_1876_vol1:0365, hultsch_1876_vol1:0367, synagoge:0250
 :excerpt: Completion of the planar isoperimetric chain proving that among polygons of equal perimeter and equal number of sides, the greatest must be both equilateral and equiangular, and hence exceeded by the circle.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Propositions 8–10: Equilateral & Equiangular Polygon Extremum
-=============================================================
+Propositions 8–10
+=================
 
-.. rubric:: *Synagoge* Book V, Chs. 15–19 (:cite:`Hultsch I, pp. 328–334 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapters 15–19, Propositions 8–10 (:cite:`Hultsch I, pp. 328–334 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

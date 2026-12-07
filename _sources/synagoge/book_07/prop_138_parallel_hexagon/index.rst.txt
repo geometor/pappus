@@ -1,17 +1,17 @@
 :order: 6
 :layout: book
 :type: book
-:title: Proposition 138: Pappus Hexagon on Parallel Carriers
+:title: Lemma XII
 :canonical_id: Syn. VII.138
 :folio: hultsch_1877_vol2:0430
 :folios: hultsch_1877_vol2:0430, synagoge:0276
-:excerpt: Lemma XII to Euclid's Porisms: Pappus's hexagon theorem when the two carrier lines are parallel, yielding the parallel Steiner star point S+ = (90/73, 38/73).
+:excerpt: Book VII, Proposition 138 (Lemma XII to Euclid's Porisms): Pappus's Hexagon Theorem when the two carrier lines are parallel, yielding the parallel Steiner star point S+ = (90/73, 38/73).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 138: Pappus Hexagon on Parallel Carriers
-====================================================
+Lemma XII
+=========
 
-.. rubric:: *Synagoge* Book VII, Proposition 138 / Ch. 206 (:cite:`Hultsch II, p. 884 <hultsch-1877>`, Lemma XII to Euclid's *Porisms*) · Original English Translation
+.. rubric:: *Synagoge* Book VII, Chapter 206, Lemma XII to Euclid's *Porisms* / Proposition 138 (:cite:`Hultsch II, p. 884 <hultsch-1877>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_parallel_steiner.svg
    :alt: Synagoge Book VII Proposition 138 — Parallel Carriers and Even Steiner Point S+ = (90/73, 38/73)

@@ -1,16 +1,16 @@
 :order: 3
 :layout: book
 :type: book
-:title: Πρότασις β΄ · Ταὐτότης τοῦ κέντρου βάρους ἐγγεγραμμένου τριγώνου
+:title: Πρότασις δʹ
 :canonical_id: Syn. VIII.prop2.el
 :folio: synagoge:0047
 :folios: synagoge:0047, synagoge:0049, synagoge:0048
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις β΄ · Ταὐτότης τοῦ κέντρου βάρους ἐγγεγραμμένου τριγώνου
-================================================================
+Πρότασις δʹ
+===========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, Πρότασις β΄ (:cite:`Hultsch III, pp. 1038–1040 <hultsch:1878>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ηʹ, κεφ. ιʹ (:cite:`Hultsch III, 1038–1040 <hultsch:1878>`)
 
 .. picture:: 0048.g1.svg
    :alt: Πάππου Συναγωγῆς Η΄ β΄ — Ταὐτότης κέντρου βάρους

@@ -1,19 +1,19 @@
 :order: 1
 :layout: book
 :type: book
-:title: Preface to Megethius: On the Sagacity of Bees
+:title: Book V — Preface
 :canonical_id: Syn. V.preface
 :folio: hultsch_1876_vol1:0337
 :folios: hultsch_1876_vol1:0337, hultsch_1876_vol1:0339, hultsch_1876_vol1:0341
-:excerpt: Pappus's prologue to Megethius on the geometric forethought of bees, proving why only equilateral triangles, squares, and hexagons tile the plane.
+:excerpt: Preface to Megethius on the sagacity of bees and regular planar tessellations, proving why only equilateral triangles, squares, and hexagons tile the plane.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b5-en-bees-preface:
 
-Preface to Megethius: On the Sagacity of Bees
-=============================================
+Book V — Preface
+================
 
-.. rubric:: *Synagoge* Book V, Chs. 1–3 (:cite:`Hultsch I, pp. 304–308 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapters 1–3 (:cite:`Hultsch I, pp. 304–308 <hultsch-1876>`) · Original English Translation
 
 *Collection of Pappus of Alexandria, Book V. It contains comparisons of plane figures having equal perimeter with one another and with the circle, and comparisons of solid figures having equal surface with one another and with the sphere.*
 

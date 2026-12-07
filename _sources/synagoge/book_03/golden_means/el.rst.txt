@@ -1,16 +1,16 @@
 :order: 6
 :layout: book
 :type: book
-:title: Ἡ τοῦ χρυσοῦ λόγου ἰδιότης ἐν τῷ ἡμικυκλίῳ
+:title: Κεφάλαιον μγʹ — Πόρισμα
 :canonical_id: Syn. III.phi.el
 :folio: hultsch_1876_vol1:0115
 :folios: hultsch_1876_vol1:0115
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Ἡ τοῦ χρυσοῦ λόγου ἰδιότης ἐν τῷ ἡμικυκλίῳ
-==========================================
+Κεφάλαιον μγʹ — Πόρισμα
+=======================
 
-.. rubric:: Πάππου Συναγωγῆς Γ΄ · Ὁ χρυσοῦς λόγος :math:`\phi` ἐν ταῖς μεσότησιν
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Γʹ, κεφ. μγʹ (:cite:`Hultsch I, 82 <hultsch-1876>`)
 
 .. picture:: /_static/constructions/synagoge_three_means_golden.svg
    :alt: Πάππου Συναγωγῆς Γ΄ — Ὁ χρυσοῦς λόγος ἐν τῷ ἡμικυκλίῳ

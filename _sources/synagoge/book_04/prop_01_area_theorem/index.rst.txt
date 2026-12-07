@@ -1,19 +1,19 @@
 :order: 1
 :layout: book
 :type: book
-:title: Proposition 1: Generalized Parallelogram Area Theorem
+:title: Proposition 1
 :canonical_id: Syn. IV.1
 :folio: hultsch_1876_vol1:0209
 :folios: hultsch_1876_vol1:0209, hultsch_1876_vol1:0211
-:excerpt: Universal affine area theorem erecting arbitrary parallelograms on two sides of an arbitrary triangle, proving their areas sum to the base parallelogram determined by the outer intersection apex.
+:excerpt: Generalized parallelogram area theorem erecting arbitrary parallelograms on two sides of an arbitrary triangle, proving their areas sum to the base parallelogram determined by the outer intersection apex.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b4-en-area-theorem:
 
-Proposition 1: Generalized Parallelogram Area Theorem
-=====================================================
+Proposition 1
+=============
 
-.. rubric:: *Synagoge* Book IV, Ch. 1 / Prop. 1 (:cite:`Hultsch I, pp. 176–178 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapter 1, Proposition 1 (:cite:`Hultsch I, pp. 176–178 <hultsch-1876>`) · Original English Translation
 
 .. picture:: /_static/constructions/pappus_area_theorem.svg
    :alt: Synagoge Book IV Proposition 1 — Pappus's Parallelogram Area Theorem on a Scalene Triangle

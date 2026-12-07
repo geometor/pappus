@@ -1,7 +1,7 @@
 :order: 1
 :layout: book
 :type: book
-:title: Προοίμιον πρὸς Ἑρμόδωρον · Μηχανικὴ θεωρία
+:title: Βιβλίον Ηʹ — Κεφάλαια αʹ–δʹ
 :canonical_id: Syn. VIII.1-4.el
 :folio: synagoge:0031
 :folios: synagoge:0031, synagoge:0033, synagoge:0035, synagoge:0037
@@ -9,10 +9,10 @@
 
 .. _sec-b8-el-preface-gravity:
 
-Προοίμιον πρὸς Ἑρμόδωρον · Μηχανικὴ θεωρία
-==========================================
+Βιβλίον Ηʹ — Κεφάλαια αʹ–δʹ
+===========================
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Η΄, κεφ. α΄–δ΄ (:cite:`Hultsch III, pp. 1022–1028 <hultsch:1878>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ηʹ, κεφ. αʹ–δʹ (:cite:`Hultsch III, 1022–1028 <hultsch:1878>`)
 
 .. container:: greek-text
 

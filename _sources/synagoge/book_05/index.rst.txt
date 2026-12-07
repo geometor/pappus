@@ -3,8 +3,8 @@
 :navigation: header
 :order: 5
 :nav_title: Book V
-:breadcrumb_title: Book V · Bees & Isoperimetry
-:title: Book V · On the Geometric Forethought of Bees & Isoperimetry
+:breadcrumb_title: Book V
+:title: Book V
 :book_subtitle: Pappus of Alexandria · Synagoge V (ed. Hultsch I, pp. 304–336; App. IV, pp. 1234–1240)
 :author: Pappus of Alexandria
 :year: c. 340 CE
@@ -14,14 +14,14 @@
 
 .. _synagoge-b5-en:
 
-Book V · On the Geometric Forethought of Bees & Isoperimetry
-============================================================
+Book V
+======
 
-.. rubric:: *Μαθηματικὴ Συναγωγή* Ε΄ — :person:`Pappus of Alexandria <pappus>`, ed. :cite:`Friedrich Hultsch <hultsch:1876>` (Vol. I, pp. 304–336)
+.. rubric:: *Πάππου Ἀλεξανδρέως Συναγωγῆς Εʹ* — “Contains comparisons of plane figures having equal perimeter with one another and with the circle, and of solid figures having equal surface with one another and with the sphere” (:cite:`Hultsch I, pp. 304–336 <hultsch:1876>`)
 
 .. container:: title-page
 
-   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Ε΄**
+   | **ΠΑΠΠΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΣΥΝΑΓΩΓΗΣ Εʹ**
    | *PAPPI ALEXANDRINI COLLECTIONIS LIBER QUINTUS*
    |
    | **Author**: :person:`Pappus of Alexandria <pappus>` (fl. c. 320–340 CE)

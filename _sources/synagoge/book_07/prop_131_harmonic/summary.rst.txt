@@ -1,16 +1,16 @@
 :order: 5
 :layout: book
 :type: book
-:title: Proposition 131 · Harmonic Conjugates Summary
+:title: Lemma V — Summary
 :canonical_id: Syn. VII.131.summary
 :folio: hultsch_1877_vol2:0420
 :folios: hultsch_1877_vol2:0420, hultsch_1877_vol2:0422, synagoge:0281
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 131 · Harmonic Conjugates Summary
-=============================================
+Lemma V — Summary
+=================
 
-.. rubric:: Exact Symbolic Audit & ``geometor.pappus`` Verification
+.. rubric:: Proposition 131 — Complete-Quadrilateral Harmonic Conjugates
 
 .. picture:: /_static/constructions/harmonic_fourth.svg
    :alt: Complete Quadrilateral Straightedge Construction of Fourth Harmonic Conjugate D (Synagoge VII.131)

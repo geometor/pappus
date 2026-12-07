@@ -1,16 +1,16 @@
 :order: 3
 :layout: book
 :type: book
-:title: Proposition 16 · Commentary Notes
+:title: Proposition 16 — Notes
 :canonical_id: Syn. IV.16.notes
 :folio: hultsch_1876_vol1:0245
 :folios: hultsch_1876_vol1:0245, hultsch_1876_vol1:0247, hultsch_1876_vol1:0249, hultsch_1876_vol1:0251
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 16 · Commentary Notes
-=================================
+Proposition 16 — Notes
+======================
 
-.. rubric:: Role in the Synthetical Chain
+.. rubric:: Role of the Single-Circle Altitude Lemma in the Synthetic Chain
 
 While Prop. 15 handles collinearity of tangency chords and power of a point, Prop. 16 (Chs. 23–24) translates tangency geometry into the exact proportional ratio between center abscissa, altitude, and circle diameter.
 

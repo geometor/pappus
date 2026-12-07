@@ -1,16 +1,16 @@
 :order: 2
 :layout: book
 :type: book
-:title: Three- and Multi-Line Locus · Summary
+:title: Chapters 33–40 — Summary
 :canonical_id: Syn. VII.36-39.summary
 :folio: hultsch_1877_vol2:0221
 :folios: hultsch_1877_vol2:0221, hultsch_1877_vol2:0223, hultsch_1877_vol2:0225
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Three- and Multi-Line Locus · Summary
-=====================================
+Chapters 33–40 — Summary
+========================
 
-.. rubric:: Algebraic Degree & Compound Ratios
+.. rubric:: The Three-, Four-, and Multi-Line Locus Problem — Algebraic Degree & Compound Ratios
 
 * **3-Line Locus**: :math:`d_1 \cdot d_2 = k \cdot d_3^2` (conic section).
 * **4-Line Locus**: :math:`d_1 \cdot d_2 = k \cdot d_3 \cdot d_4` (conic section).

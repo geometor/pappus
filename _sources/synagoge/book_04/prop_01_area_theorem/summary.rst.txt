@@ -1,16 +1,16 @@
 :order: 1
 :layout: book
 :type: book
-:title: Proposition 1 · Exact Symbolic Invariants & 10-Variable Ring
+:title: Proposition 1 — Summary
 :canonical_id: Syn. IV.1.summary
 :folio: hultsch_1876_vol1:0209
 :folios: hultsch_1876_vol1:0209, hultsch_1876_vol1:0211
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 1 · Exact Symbolic Invariants & 10-Variable Ring
-============================================================
+Proposition 1 — Summary
+=======================
 
-.. rubric:: Algebraic Geometry & Exact Shear Verification
+.. rubric:: Generalized Parallelogram Area Theorem — Exact Symbolic Invariants & 10-Variable Ring
 
 1. Constructive Structural Decomposition (Given / Construct / Demonstrate)
 --------------------------------------------------------------------------

@@ -1,16 +1,16 @@
 :order: 8
 :layout: book
 :type: book
-:title: Proposition 23 · Seven Hexagons Symbolic Summary
+:title: Propositions 23–24 — Summary
 :canonical_id: Syn. VIII.23.summary
 :folio: synagoge:0107
 :folios: synagoge:0107, synagoge:0109, synagoge:0113, synagoge:0115, synagoge:0108
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 23 · Seven Hexagons Symbolic Summary
-================================================
+Propositions 23–24 — Summary
+============================
 
-.. rubric:: Exact Symbolic Audit over :math:`\mathbb{Q}(\sqrt{3}, \sqrt{7})`
+.. rubric:: Seven Congruent Regular Hexagons Inscribed in a Circle — Exact Audit over :math:`\mathbb{Q}(\sqrt{3}, \sqrt{7})`
 
 In :func:`geometor.pappus.construct_honeycomb_isoperimetry` with hexagon side :math:`s_6 = 2`:
 

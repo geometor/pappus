@@ -1,16 +1,16 @@
 :order: 6
 :layout: book
 :type: book
-:title: Πρότασις ϛ΄–ζ΄ · Ὅμοια ὀρθογώνια καὶ ἰσοσκελῆ τρίγωνα
+:title: Προτάσεις ϛʹ–ζʹ
 :canonical_id: Syn. V.6.el
 :folio: hultsch_1876_vol1:0355
 :folios: hultsch_1876_vol1:0355, hultsch_1876_vol1:0357, hultsch_1876_vol1:0359, hultsch_1876_vol1:0361, synagoge:0154
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ϛ΄–ζ΄ · Ὅμοια ὀρθογώνια καὶ ἰσοσκελῆ τρίγωνα
-=====================================================
+Προτάσεις ϛʹ–ζʹ
+===============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ιβ΄–ιδ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 322–328 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Εʹ, κεφ. ιβʹ–ιδʹ (:cite:`Hultsch I, 322–328 <hultsch-1876>`)
 
 .. picture:: 0154.g1.svg
    :alt: Πάππου Συναγωγῆς Ε΄ ϛ΄ — Ἰσόπλευρον πολύγωνον

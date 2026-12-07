@@ -1,17 +1,17 @@
 :order: 6
 :layout: book
 :type: book
-:title: Propositions 10–11: Archimedes's Lever Saying and Hero's Baroulkos
+:title: Propositions 11–12
 :canonical_id: Syn. VIII.10-11
 :folio: synagoge:0069
 :folios: synagoge:0069, synagoge:0071, synagoge:0073, synagoge:0075, synagoge:0077, synagoge:0079, synagoge:0081, synagoge:0065, synagoge:0074
-:excerpt: Archimedes's famous lever boast preserved in Greek alongside Hero of Alexandria's compound toothed-wheel Baroulkos lifting 1,000 talents with 5 talents and reducing the five simple machines.
+:excerpt: Archimedes's lever saying preserved in Greek alongside Hero's compound toothed-wheel Baroulkos lifting 1,000 talents with 5 talents, the five simple machines, and instrumental cube duplication (Hultsch Props. 11–12 / Commandino Props. 10–11).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Propositions 10–11: Archimedes's Lever Saying and Hero's *Baroulkos*
-====================================================================
+Propositions 11–12
+==================
 
-.. rubric:: *Synagoge* Book VIII, Propositions 10–11 (:cite:`Hultsch III, pp. 1060–1073 <hultsch:1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 19–26, Propositions 11–12 / Commandino Props. 10–11 (:cite:`Hultsch III, pp. 1060–1072 <hultsch:1878>`) · Original English Translation
 
 .. enunciation::
 

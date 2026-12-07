@@ -1,16 +1,16 @@
 :order: 7
 :layout: book
 :type: book
-:title: Πρότασις η΄–ι΄ · Τὸ ἰσόπλευρον καὶ ἰσογώνιον πολύγωνον μέγιστον
+:title: Προτάσεις ηʹ–ιʹ
 :canonical_id: Syn. V.10.el
 :folio: hultsch_1876_vol1:0361
 :folios: hultsch_1876_vol1:0361, hultsch_1876_vol1:0363, hultsch_1876_vol1:0365, hultsch_1876_vol1:0367, synagoge:0250
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις η΄–ι΄ · Τὸ ἰσόπλευρον καὶ ἰσογώνιον πολύγωνον μέγιστον
-===============================================================
+Προτάσεις ηʹ–ιʹ
+===============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ιε΄–ιθ΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 328–334 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Εʹ, κεφ. ιεʹ–ιθʹ (:cite:`Hultsch I, 328–334 <hultsch-1876>`)
 
 .. picture:: 0250.g1.svg
    :alt: Πάππου Συναγωγῆς Ε΄ ι΄ — Τὸ ἰσογώνιον πεντάγωνον

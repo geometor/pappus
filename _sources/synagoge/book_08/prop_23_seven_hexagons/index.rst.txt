@@ -1,19 +1,19 @@
 :order: 8
 :layout: book
 :type: book
-:title: Proposition 23: Seven Congruent Regular Hexagons Inscribed in a Circle
+:title: Propositions 23–24
 :canonical_id: Syn. VIII.23
 :folio: synagoge:0107
 :folios: synagoge:0107, synagoge:0109, synagoge:0113, synagoge:0115, synagoge:0108
-:excerpt: Proposition 23: geometric analysis and synthesis inscribing seven congruent regular hexagons in a circle with exact circumradius relation R^2 = 7 s_6^2.
+:excerpt: Seven congruent regular hexagons inscribed in a circle (Hultsch Props. 23–24 / Commandino Props. 19–20): geometric analysis and synthesis with exact circumradius relation R^2 = 7 s_6^2.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b8-en-rusty-seven-hexagons:
 
-Proposition 23: Seven Regular Hexagons Inscribed in a Circle
-============================================================
+Propositions 23–24
+==================
 
-.. rubric:: *Synagoge* Book VIII, Chapters 42–44, Proposition 23 (:cite:`Hultsch III, pp. 1096–1102 <hultsch-1878>`) · Critical English Edition
+.. rubric:: *Synagoge* Book VIII, Chapters 42–44, Propositions 23–24 / Commandino Props. 19–20 (:cite:`Hultsch III, pp. 1096–1102 <hultsch-1878>`) · Original English Translation
 
 .. picture:: /_static/constructions/honeycomb_isoperimetry.svg
    :alt: Synagoge Book VIII Proposition 23 — Seven Congruent Regular Hexagons Inscribed in a Given Circle (R = s_6 * sqrt(7))

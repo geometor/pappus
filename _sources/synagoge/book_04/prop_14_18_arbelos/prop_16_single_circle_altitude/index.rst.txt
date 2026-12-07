@@ -1,17 +1,17 @@
 :order: 3
 :layout: book
 :type: book
-:title: Proposition 16: Altitude Relation for an Inscribed Circle
+:title: Proposition 16
 :canonical_id: Syn. IV.16
 :folio: hultsch_1876_vol1:0245
 :folios: hultsch_1876_vol1:0245, hultsch_1876_vol1:0247, hultsch_1876_vol1:0249, hultsch_1876_vol1:0251
 :excerpt: Second arbelos lemma expressing the perpendicular height of a circle tangent to two nested semicircles in terms of the intercepted base segments.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Proposition 16: Altitude Relation for an Inscribed Circle
-=========================================================
+Proposition 16
+==============
 
-.. rubric:: *Synagoge* Book IV, Chs. 23–24 / Prop. 16 (:cite:`Hultsch I, pp. 212–218 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book IV, Chapters 23–24, Proposition 16 (:cite:`Hultsch I, pp. 212–218 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

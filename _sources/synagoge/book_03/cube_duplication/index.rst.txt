@@ -1,15 +1,15 @@
 :order: 3
 :layout: book
 :type: book
-:title: Four Constructions for Two Mean Proportionals
+:title: Chapters 22–27
 :canonical_id: Syn. III.22-27
 :folio: hultsch_1876_vol1:0089
 :folios: hultsch_1876_vol1:0089, hultsch_1876_vol1:0091, hultsch_1876_vol1:0093, hultsch_1876_vol1:0095, hultsch_1876_vol1:0097, hultsch_1876_vol1:0099, hultsch_1876_vol1:0101
-:excerpt: Pappus's complete presentation of four instrumental constructions for inserting two mean proportionals: Eratosthenes's mesolabe, Nicomedes's conchoid, Hero's rule, and Pappus's own semicircle method.
+:excerpt: Four instrumental constructions for inserting two mean proportionals (Delian cube duplication): Eratosthenes's mesolabe, Nicomedes's conchoid, Hero's rule, and Pappus's own semicircle method.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Four Constructions for Two Mean Proportionals
-=============================================
+Chapters 22–27
+==============
 
 .. rubric:: *Synagoge* Book III, Chapters 22–27 (:cite:`Hultsch I, pp. 56–68 <hultsch-1876>`) · Original English Translation
 

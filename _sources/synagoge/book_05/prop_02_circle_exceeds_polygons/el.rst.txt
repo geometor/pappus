@@ -1,16 +1,16 @@
 :order: 3
 :layout: book
 :type: book
-:title: Πρότασις β΄ · Κύκλος παντὸς ἰσοπεριμέτρου πολυγώνου μείζων
+:title: Πρότασις βʹ
 :canonical_id: Syn. V.2.el
 :folio: hultsch_1876_vol1:0343
 :folios: hultsch_1876_vol1:0343, hultsch_1876_vol1:0345, synagoge:0170
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις β΄ · Κύκλος παντὸς ἰσοπεριμέτρου πολυγώνου μείζων
-==========================================================
+Πρότασις βʹ
+===========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ε΄, κεφ. ε΄ (:cite:`ed. F. Hultsch, Vol. I, pp. 310–312 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Εʹ, κεφ. εʹ (:cite:`Hultsch I, 310–312 <hultsch-1876>`)
 
 .. picture:: 0170.g1.svg
    :alt: Πάππου Συναγωγῆς Ε΄ β΄ — Κύκλος καὶ περιγεγραμμένον πολύγωνον

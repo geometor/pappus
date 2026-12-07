@@ -1,19 +1,19 @@
 :order: 5
 :layout: book
 :type: book
-:title: Three Classical Means in a Single Semicircle
+:title: Chapters 31–32, 42–44
 :canonical_id: Syn. III.31-32,42-44
 :folio: hultsch_1876_vol1:0105
 :folios: hultsch_1876_vol1:0105, hultsch_1876_vol1:0107, hultsch_1876_vol1:0113, hultsch_1876_vol1:0115, hultsch_1876_vol1:0117, synagoge:0232
-:excerpt: Pappus's preliminary geometric-mean lemmas, minimal integer ratios, and unified semicircle construction exhibiting the arithmetic, geometric, and harmonic means together.
+:excerpt: Three classical means in a single semicircle: preliminary geometric-mean lemmas (Chs. 31–32), minimal integer ratios (Ch. 42), and the unified semicircle exhibiting arithmetic, geometric, and harmonic means together (Chs. 43–44).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
 .. _sec-b3-en-semicircle-means:
 
-Three Classical Means in a Single Semicircle
-============================================
+Chapters 31–32, 42–44
+=====================
 
-.. rubric:: *Synagoge* Book III, Chapters 31–32, 42–44 (:cite:`Hultsch I, pp. 72, 80–84 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book III, Chapters 31–32, 42–44 (:cite:`Hultsch I, pp. 72–74, 80–84 <hultsch-1876>`) · Original English Translation
 
 .. picture:: /_static/constructions/synagoge_three_means.svg
    :alt: Synagoge Book III — Arithmetic, Geometric, and Harmonic Means in One Semicircle

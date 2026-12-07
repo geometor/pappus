@@ -1,17 +1,17 @@
 :order: 4
 :layout: book
 :type: book
-:title: Propositions 3–4: Area of the Circle & Triangle Construction Lemma
+:title: Propositions 3–4
 :canonical_id: Syn. V.3
 :folio: hultsch_1876_vol1:0345
 :folios: hultsch_1876_vol1:0345, hultsch_1876_vol1:0347, hultsch_1876_vol1:0349, hultsch_1876_vol1:0351, synagoge:0249
-:excerpt: Independent exhaustion proof that a circle equals half the rectangle of its circumference and radius, followed by the triangle construction lemma for non-regular polygons.
+:excerpt: Independent exhaustion proof that a circle equals half the rectangle of its circumference and radius (Prop. 3), followed by the triangle construction lemma for non-regular polygons (Prop. 4).
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Propositions 3–4: Area of the Circle & Triangle Construction Lemma
-==================================================================
+Propositions 3–4
+================
 
-.. rubric:: *Synagoge* Book V, Chs. 6–10 (:cite:`Hultsch I, pp. 312–318 <hultsch-1876>`) · Original English Translation
+.. rubric:: *Synagoge* Book V, Chapters 6–10, Propositions 3–4 (:cite:`Hultsch I, pp. 312–318 <hultsch-1876>`) · Original English Translation
 
 .. enunciation::
 

@@ -1,13 +1,13 @@
 :layout: book
-:title: Book IV · Philological & Mathematical Notes
+:title: Book IV — Notes
 :order: 91
 :folio: hultsch_1876_vol1:0209
 :folios: hultsch_1876_vol1:0209, synagoge:0235, synagoge:0242
 
 .. _synagoge-b4-notes:
 
-Book IV · Philological & Mathematical Notes
-===========================================
+Book IV — Notes
+===============
 
 .. rubric:: Historical Reception, Transmission & Higher Curves
 

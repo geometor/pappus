@@ -1,16 +1,16 @@
 :order: 6
 :layout: book
 :type: book
-:title: Πρότασις ρλη΄ · Παράλληλοι εὐθεῖαι
+:title: Λῆμμα ιβʹ
 :canonical_id: Syn. VII.138.el
 :folio: hultsch_1877_vol2:0430
 :folios: hultsch_1877_vol2:0430, synagoge:0276
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ρλη΄ · Παράλληλοι εὐθεῖαι
-==================================
+Λῆμμα ιβʹ
+=========
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζ΄, κεφ. σϛ΄, Πρότασις ρλη΄ (:cite:`Hultsch II, p. 884 <hultsch-1877>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Ζʹ, κεφ. σϛʹ · Εἰς τὰ Εὐκλείδου πορίσματα (:cite:`Hultsch II, 884 <hultsch-1877>`)
 
 .. picture:: /_static/constructions/pappus_parallel_steiner.svg
    :alt: Πάππου Συναγωγῆς Ζ΄ ρλη΄ — Παράλληλοι εὐθεῖαι καὶ σημεῖον Στάινερ S+

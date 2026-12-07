@@ -1,15 +1,15 @@
 :order: 2
 :layout: book
 :type: book
-:title: The Threefold Hierarchy of Loci: Plane, Solid, and Linear
+:title: Chapters 20–21
 :canonical_id: Syn. III.20-21
 :folio: hultsch_1876_vol1:0087
 :folios: hultsch_1876_vol1:0087, hultsch_1876_vol1:0089
-:excerpt: Pappus's authoritative taxonomy dividing all geometric problems into plane (line and circle), solid (conic sections), and linear (higher curves), and prohibiting cross-genus solutions.
+:excerpt: The threefold hierarchy of geometric loci dividing all problems into plane (line and circle), solid (conic sections), and linear (higher curves), and prohibiting cross-genus solutions.
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-The Threefold Hierarchy of Loci: Plane, Solid, and Linear
-=========================================================
+Chapters 20–21
+==============
 
 .. rubric:: *Synagoge* Book III, Chapters 20–21 (:cite:`Hultsch I, pp. 54–56 <hultsch-1876>`) · Original English Translation
 

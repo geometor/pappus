@@ -1,16 +1,16 @@
 :order: 4
 :layout: book
 :type: book
-:title: Πρότασις ιζ΄ · Ἀναλογία τῶν ἐφεξῆς ἐφαπτομένων κύκλων
+:title: Πρότασις ιζʹ
 :canonical_id: Syn. IV.17.el
 :folio: hultsch_1876_vol1:0251
 :folios: hultsch_1876_vol1:0251, hultsch_1876_vol1:0253, hultsch_1876_vol1:0255, hultsch_1876_vol1:0257, synagoge:0240
 :tracks: English: index | Greek: el | Summary: summary | Notes: notes
 
-Πρότασις ιζ΄ · Ἀναλογία τῶν ἐφεξῆς ἐφαπτομένων κύκλων
-=====================================================
+Πρότασις ιζʹ
+============
 
-.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δ΄, κεφ. κε΄ · Πρότασις ιζ΄ (:cite:`Hultsch I, pp. 218–224 <hultsch-1876>`)
+.. rubric:: Πάππου Ἀλεξανδρέως Συναγωγῆς Δʹ, κεφ. κεʹ (:cite:`Hultsch I, 218–224 <hultsch-1876>`)
 
 .. container:: greek-text
 
