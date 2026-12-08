@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: On the Three Medieties — Summary
 :canonical_id: Syn. III.28-31.summary
 :folio: hultsch_1876_vol1:0101

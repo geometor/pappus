@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Πρότασις δʹ
 :canonical_id: Syn. VIII.prop2.el
 :folio: synagoge:0047

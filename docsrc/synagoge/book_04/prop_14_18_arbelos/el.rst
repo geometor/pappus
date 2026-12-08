@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Προτάσεις ιδʹ–ιηʹ
 :canonical_id: Syn. IV.14-18.el
 :folio: hultsch_1876_vol1:0241

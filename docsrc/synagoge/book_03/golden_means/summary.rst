@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Chapter 43 — Corollary · Summary
 :canonical_id: Syn. III.phi.summary
 :folio: hultsch_1876_vol1:0115

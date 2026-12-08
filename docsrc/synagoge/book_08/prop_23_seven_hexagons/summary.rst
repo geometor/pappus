@@ -1,6 +1,6 @@
 :order: 8
 :layout: book
-:type: book
+:type: section
 :title: Propositions 23–24 — Summary
 :canonical_id: Syn. VIII.23.summary
 :folio: synagoge:0107

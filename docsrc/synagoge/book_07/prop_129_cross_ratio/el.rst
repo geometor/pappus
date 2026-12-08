@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Λῆμμα γʹ
 :canonical_id: Syn. VII.129.el
 :folio: hultsch_1877_vol2:0416

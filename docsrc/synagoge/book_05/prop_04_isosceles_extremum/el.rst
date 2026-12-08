@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Πρότασις εʹ
 :canonical_id: Syn. V.4.el
 :folio: hultsch_1876_vol1:0351

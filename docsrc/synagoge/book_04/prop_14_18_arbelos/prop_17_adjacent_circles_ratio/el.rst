@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Πρότασις ιζʹ
 :canonical_id: Syn. IV.17.el
 :folio: hultsch_1876_vol1:0251

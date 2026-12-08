@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Propositions 3–4 — Summary
 :canonical_id: Syn. V.3.summary
 :folio: hultsch_1876_vol1:0345

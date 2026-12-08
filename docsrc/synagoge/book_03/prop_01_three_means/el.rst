@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Κεφάλαια λαʹ–λβʹ, μβʹ–μδʹ
 :canonical_id: Syn. III.31-32,42-44.el
 :folio: hultsch_1876_vol1:0105

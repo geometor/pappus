@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Lemma V — Notes
 :canonical_id: Syn. VII.131.notes
 :folio: hultsch_1877_vol2:0420

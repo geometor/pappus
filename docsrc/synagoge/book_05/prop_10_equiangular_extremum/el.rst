@@ -1,6 +1,6 @@
 :order: 7
 :layout: book
-:type: book
+:type: section
 :title: Προτάσεις ηʹ–ιʹ
 :canonical_id: Syn. V.10.el
 :folio: hultsch_1876_vol1:0361

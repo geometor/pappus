@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Propositions 11–12 — Notes
 :canonical_id: Syn. VIII.10-11.notes
 :folio: synagoge:0069

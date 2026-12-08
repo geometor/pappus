@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Κεφάλαια μαʹ–μβʹ
 :canonical_id: Syn. VII.40-42.el
 :folio: hultsch_1877_vol2:0225

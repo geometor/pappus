@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Chapters 33–40
 :canonical_id: Syn. VII.36-39
 :folio: hultsch_1877_vol2:0221

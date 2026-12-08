@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Proposition 1
 :canonical_id: Syn. IV.1
 :folio: hultsch_1876_vol1:0209

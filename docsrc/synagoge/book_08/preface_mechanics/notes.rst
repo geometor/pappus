@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Book VIII — Preface · Notes
 :canonical_id: Syn. VIII.1-4.notes
 :folio: synagoge:0031

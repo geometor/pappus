@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Προτάσεις αʹ–γʹ
 :canonical_id: Syn. VIII.5-10.el
 :folio: synagoge:0039

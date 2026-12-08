@@ -1,6 +1,6 @@
 :order: 7
 :layout: book
-:type: book
+:type: section
 :title: Lemma XIII — Summary
 :canonical_id: Syn. VII.139.summary
 :folio: hultsch_1877_vol2:0432

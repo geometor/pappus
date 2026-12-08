@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Proposition 4 — Notes
 :canonical_id: Syn. VIII.prop2.notes
 :folio: synagoge:0047

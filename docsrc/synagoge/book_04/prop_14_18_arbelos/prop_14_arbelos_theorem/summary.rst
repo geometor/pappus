@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Proposition 14 — Summary
 :canonical_id: Syn. IV.14.summary
 :folio: hultsch_1876_vol1:0241

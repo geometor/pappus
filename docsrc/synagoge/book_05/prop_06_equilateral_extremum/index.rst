@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Propositions 6–7
 :canonical_id: Syn. V.6
 :folio: hultsch_1876_vol1:0355

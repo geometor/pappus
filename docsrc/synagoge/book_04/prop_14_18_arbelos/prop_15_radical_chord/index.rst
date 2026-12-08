@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Proposition 15
 :canonical_id: Syn. IV.15
 :folio: hultsch_1876_vol1:0241

@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Βιβλίον Γʹ — Κεφάλαιον αʹ
 :canonical_id: Syn. III.1.el
 :folio: hultsch_1876_vol1:0063

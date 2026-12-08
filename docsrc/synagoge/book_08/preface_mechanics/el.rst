@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Βιβλίον Ηʹ — Κεφάλαια αʹ–δʹ
 :canonical_id: Syn. VIII.1-4.el
 :folio: synagoge:0031

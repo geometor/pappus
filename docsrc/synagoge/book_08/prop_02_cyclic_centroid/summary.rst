@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Proposition 4 — Summary
 :canonical_id: Syn. VIII.prop2.summary
 :folio: synagoge:0047

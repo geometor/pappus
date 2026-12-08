@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Λῆμμα εʹ
 :canonical_id: Syn. VII.131.el
 :folio: hultsch_1877_vol2:0420

@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Propositions 11–12
 :canonical_id: Syn. VIII.10-11
 :folio: synagoge:0069

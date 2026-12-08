@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Βιβλίον Ζʹ — Κεφάλαια αʹ–γʹ
 :canonical_id: Syn. VII.preface.el
 :folio: hultsch_1877_vol2:0179

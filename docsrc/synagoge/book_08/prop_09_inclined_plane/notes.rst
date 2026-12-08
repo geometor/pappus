@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Proposition 10 — Notes
 :canonical_id: Syn. VIII.9.notes
 :folio: synagoge:0063

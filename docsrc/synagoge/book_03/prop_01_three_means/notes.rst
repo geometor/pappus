@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Chapters 31–32, 42–44 — Notes
 :canonical_id: Syn. III.28-30.notes
 :folio: hultsch_1876_vol1:0105

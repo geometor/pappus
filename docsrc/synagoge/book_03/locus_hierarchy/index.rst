@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Chapters 20–21
 :canonical_id: Syn. III.20-21
 :folio: hultsch_1876_vol1:0087

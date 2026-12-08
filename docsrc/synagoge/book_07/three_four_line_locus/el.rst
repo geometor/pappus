@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Κεφάλαια λγʹ–μʹ
 :canonical_id: Syn. VII.36-39.el
 :folio: hultsch_1877_vol2:0221

@@ -1,6 +1,6 @@
 :order: 7
 :layout: book
-:type: book
+:type: section
 :title: Instrumental Problem on a Cylinder — Notes
 :canonical_id: Syn. VIII.13-22.notes
 :folio: synagoge:0081

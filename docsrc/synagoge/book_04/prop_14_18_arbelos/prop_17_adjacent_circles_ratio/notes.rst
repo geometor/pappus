@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Proposition 17 — Notes
 :canonical_id: Syn. IV.17.notes
 :folio: hultsch_1876_vol1:0251

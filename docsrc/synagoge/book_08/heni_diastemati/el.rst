@@ -1,6 +1,6 @@
 :order: 7
 :layout: book
-:type: book
+:type: section
 :title: Πρόβλημα ὀργανικὸν ἐπὶ κυλίνδρου
 :canonical_id: Syn. VIII.13-22.el
 :folio: synagoge:0081

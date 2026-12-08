@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Προτάσεις εʹ–ηʹ
 :canonical_id: Syn. VIII.prop3.el
 :folio: synagoge:0049

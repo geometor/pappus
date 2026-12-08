@@ -1,6 +1,6 @@
 :order: 7
 :layout: book
-:type: book
+:type: section
 :title: Propositions 8–10 — Notes
 :canonical_id: Syn. V.10.notes
 :folio: hultsch_1876_vol1:0361
