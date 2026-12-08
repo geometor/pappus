@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Chapters 22–27
 :canonical_id: Syn. III.22-27
 :folio: hultsch_1876_vol1:0089

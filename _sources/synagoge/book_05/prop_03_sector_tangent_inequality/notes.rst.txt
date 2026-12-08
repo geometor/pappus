@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Propositions 3–4 — Notes
 :canonical_id: Syn. V.3.notes
 :folio: hultsch_1876_vol1:0345

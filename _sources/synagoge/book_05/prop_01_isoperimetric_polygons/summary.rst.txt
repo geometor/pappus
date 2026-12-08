@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Proposition 1 — Summary
 :canonical_id: Syn. V.1.summary
 :folio: hultsch_1876_vol1:0341

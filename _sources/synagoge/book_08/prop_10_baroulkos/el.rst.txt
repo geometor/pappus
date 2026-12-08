@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Προτάσεις ιαʹ–ιβʹ
 :canonical_id: Syn. VIII.10-11.el
 :folio: synagoge:0069

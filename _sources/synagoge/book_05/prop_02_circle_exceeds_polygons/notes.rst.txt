@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Proposition 2 — Notes
 :canonical_id: Syn. V.2.notes
 :folio: hultsch_1876_vol1:0343

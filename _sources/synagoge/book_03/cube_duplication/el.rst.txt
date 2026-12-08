@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Κεφάλαια κβʹ–κζʹ
 :canonical_id: Syn. III.22-27.el
 :folio: hultsch_1876_vol1:0089

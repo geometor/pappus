@@ -18,6 +18,7 @@
 :description: Surveys classical geometry and mechanics from Friedrich Hultsch's Greek text and Federico Commandino's Latin edition: semicircle means, the arbelos circle chain, honeycomb isoperimetry, the…
 :excerpt: Pappus's late-antique Alexandrian compendium synthesizing the Greek Treasury of Analysis, projective cross-ratio and hexagon lemmas, semicircle means, arbelos circle chains, and architectonic mechanics.
 :card_image: _static/constructions/pappus_arbelos_chain.svg
+:media_style: vector
 
 .. _synagoge-codex:
 

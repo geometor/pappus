@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Book III — Preface · Summary
 :canonical_id: Syn. III.1.summary
 :folio: hultsch_1876_vol1:0063

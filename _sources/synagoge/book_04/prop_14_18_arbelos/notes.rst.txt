@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Propositions 14–18 — Notes
 :canonical_id: Syn. IV.14-18.notes
 :folio: hultsch_1876_vol1:0241

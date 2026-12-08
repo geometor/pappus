@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Lemma III — Summary
 :canonical_id: Syn. VII.129.summary
 :folio: hultsch_1877_vol2:0416

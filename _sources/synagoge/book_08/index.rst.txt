@@ -1,5 +1,5 @@
 :layout: book
-:type: book
+:type: section
 :navigation: header
 :order: 8
 :nav_title: Book VIII

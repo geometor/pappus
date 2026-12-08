@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Πρότασις ιʹ
 :canonical_id: Syn. VIII.9.el
 :folio: synagoge:0063

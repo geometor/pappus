@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Chapters 41–42 — Summary
 :canonical_id: Syn. VII.40-42.summary
 :folio: hultsch_1877_vol2:0225

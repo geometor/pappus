@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Κεφάλαιον μγʹ — Πόρισμα
 :canonical_id: Syn. III.phi.el
 :folio: hultsch_1876_vol1:0115

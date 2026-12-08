@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Προτάσεις γʹ–δʹ
 :canonical_id: Syn. V.3.el
 :folio: hultsch_1876_vol1:0345

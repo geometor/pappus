@@ -1,6 +1,6 @@
 :order: 8
 :layout: book
-:type: book
+:type: section
 :title: Προτάσεις κγʹ–κδʹ
 :canonical_id: Syn. VIII.23.el
 :folio: synagoge:0107

@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Πρότασις ιϛʹ
 :canonical_id: Syn. IV.16.el
 :folio: hultsch_1876_vol1:0245

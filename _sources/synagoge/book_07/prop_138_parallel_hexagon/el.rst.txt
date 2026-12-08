@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Λῆμμα ιβʹ
 :canonical_id: Syn. VII.138.el
 :folio: hultsch_1877_vol2:0430

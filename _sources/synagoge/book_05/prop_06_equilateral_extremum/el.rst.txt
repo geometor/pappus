@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Προτάσεις ϛʹ–ζʹ
 :canonical_id: Syn. V.6.el
 :folio: hultsch_1876_vol1:0355

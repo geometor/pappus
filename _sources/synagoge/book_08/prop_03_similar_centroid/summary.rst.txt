@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Propositions 5–8 — Summary
 :canonical_id: Syn. VIII.prop3.summary
 :folio: synagoge:0049

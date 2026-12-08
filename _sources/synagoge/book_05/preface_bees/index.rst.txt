@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Book V — Preface
 :canonical_id: Syn. V.preface
 :folio: hultsch_1876_vol1:0337

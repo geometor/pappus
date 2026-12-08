@@ -3891,6 +3891,7 @@
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
       "image": "https://geometor.github.io/pappus/_static/constructions/pappus_arbelos_chain.svg",
       "image_alt": "Mathematical Collection",
+      "media_style": "vector",
       "facets": {
         "author": "Pappus of Alexandria",
         "year": "340",

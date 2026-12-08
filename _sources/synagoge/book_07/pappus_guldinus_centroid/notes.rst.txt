@@ -1,6 +1,6 @@
 :order: 3
 :layout: book
-:type: book
+:type: section
 :title: Chapters 41–42 — Notes
 :canonical_id: Syn. VII.40-42.notes
 :folio: hultsch_1877_vol2:0225

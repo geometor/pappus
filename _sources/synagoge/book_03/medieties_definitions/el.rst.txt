@@ -1,6 +1,6 @@
 :order: 4
 :layout: book
-:type: book
+:type: section
 :title: Περὶ τῶν τριῶν μεσοτήτων
 :canonical_id: Syn. III.28-30.el
 :folio: hultsch_1876_vol1:0101

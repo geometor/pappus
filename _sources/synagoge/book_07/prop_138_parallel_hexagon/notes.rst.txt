@@ -1,6 +1,6 @@
 :order: 6
 :layout: book
-:type: book
+:type: section
 :title: Lemma XII — Notes
 :canonical_id: Syn. VII.138.notes
 :folio: hultsch_1877_vol2:0430

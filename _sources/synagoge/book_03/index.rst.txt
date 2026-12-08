@@ -1,5 +1,5 @@
 :layout: book
-:type: book
+:type: section
 :navigation: header
 :order: 3
 :nav_title: Book III

@@ -1,6 +1,6 @@
 :order: 5
 :layout: book
-:type: book
+:type: section
 :title: Proposition 18
 :canonical_id: Syn. IV.18
 :folio: hultsch_1876_vol1:0257

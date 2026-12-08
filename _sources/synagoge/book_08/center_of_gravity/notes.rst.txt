@@ -1,6 +1,6 @@
 :order: 2
 :layout: book
-:type: book
+:type: section
 :title: Propositions 1–3 — Notes
 :canonical_id: Syn. VIII.5-10.notes
 :folio: synagoge:0039

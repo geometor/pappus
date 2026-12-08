@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:type: book
+:type: section
 :title: Book VII — Preface · Summary
 :canonical_id: Syn. VII.preface.summary
 :folio: hultsch_1877_vol2:0179
