@@ -1384,8 +1384,8 @@
       "description": "Pappus’s parallelogram generalization of the Pythagorean theorem on arbitrary triangles and the five-proposition arbelos tangent circle chain establishing y_n = n d_n.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1.svg",
-      "image_alt": "Calibrated interactive vector plate 0242.g1 — Angle trisection diagram",
+      "image": "https://geometor.github.io/pappus/_static/constructions/pappus_area_theorem.svg",
+      "image_alt": "Πάππου Συναγωγῆς Δ΄ α΄ — Καθολικὸν θεώρημα τῶν παραλληλογράμμων",
       "facets": {
         "author": "Pappus of Alexandria",
         "year": "c. 340 CE",
@@ -1958,8 +1958,7 @@
       "description": "Given any triangle ABC and arbitrary parallelograms ABDE and ACFG erected outward on sides AB and AC:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/pappus/_static/medallion.svg",
-      "image": "https://geometor.github.io/pappus/synagoge/book_04/0242.g1.svg",
-      "image_alt": "Calibrated interactive vector plate 0242.g1 — Angle trisection diagram",
+      "image_alt": "Book IV — Summary",
       "labels": [
         "synagoge-b4-summary"
       ]
